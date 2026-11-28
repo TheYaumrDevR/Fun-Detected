@@ -1,0 +1,27 @@
+.confirmation-dialog-window {
+    width: 400px;
+}
+
+.confirmation-dialog-content {
+    flex-direction: column;
+    padding: 18px;
+}
+
+.confirmation-dialog-text {
+    color: #ffffff;
+    font-size: 18px;
+    white-space: normal;
+    margin-bottom: 18px;
+}
+
+.confirmation-dialog-buttons {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.confirmation-dialog-button {
+    flex-grow: 1;
+    height: 48px;
+    margin-left: 6px;
+    margin-right: 6px;
+}

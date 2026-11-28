@@ -1,3 +1,5 @@
+using System;
+
 namespace Org.Ethasia.Fundetected.Ioadapters.Technical
 {
     public interface IGuiWindowsController
@@ -11,5 +13,6 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
         void ShowDeathOverlay(int lostExperiencePoints);
         void HideDeathOverlay();
         bool IsDeathOverlayVisible();
+        void OpenConfirmationDialog(string title, string text, Action onConfirm);
     }
 }

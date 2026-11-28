@@ -22,6 +22,7 @@ namespace Org.Ethasia.Fundetected.Technical
         private VisualElement mapSelectionWindow;     
         private InventoryWindow inventoryWindow;
         private MainMenuWindow mainMenuWindow;
+        private ConfirmationDialog confirmationDialog;
         private DeathScreenOverlay deathScreenOverlay;
         private NormalItemTooltip itemTooltip;
         private Button mapSelectionWindowCloseButton;
@@ -51,6 +52,9 @@ namespace Org.Ethasia.Fundetected.Technical
             mapSelectionWindow.visible = false;
             inventoryWindow.IsOpen = false;
             mainMenuWindow.IsOpen = false;
+            confirmationDialog.IsOpen = false;
+
+            confirmationDialog.Closed += EnablePlayerInputIfAllWindowsAreClosed;
 
             SetupMapSelectionList();
             inventoryDisplayInteractor = new InventoryDisplayInteractor();
@@ -80,6 +84,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
         public void CloseCurrentlyOpenWindow()
         {
+            CloseConfirmationDialogWindow();
             CloseMapSelectionWindow();
             CloseInventoryWindow();
             CloseMainMenuWindow();
@@ -87,7 +92,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
         public bool IsAnyWindowOpen()
         {
-            return mapSelectionWindow.visible || inventoryWindow.IsOpen || mainMenuWindow.IsOpen;
+            return mapSelectionWindow.visible || inventoryWindow.IsOpen || mainMenuWindow.IsOpen || confirmationDialog.IsOpen;
         }
 
         public void ToggleInventoryWindow()
@@ -105,6 +110,18 @@ namespace Org.Ethasia.Fundetected.Technical
         public void OpenInventoryWindow(InventoryRenderContext context)
         {
             inventoryWindow.Open(context);
+            PlayerInputHandler.GetInstance().DisableInput();
+            SoundPlayer.GetInstance().PlayUiWindowOpenSound();
+        }
+
+        public void OpenConfirmationDialog(string title, string text, Action onConfirm)
+        {
+            if (confirmationDialog.IsOpen)
+            {
+                return;
+            }
+
+            confirmationDialog.Open(title, text, onConfirm);
             PlayerInputHandler.GetInstance().DisableInput();
             SoundPlayer.GetInstance().PlayUiWindowOpenSound();
         }
@@ -159,7 +176,7 @@ namespace Org.Ethasia.Fundetected.Technical
         {
             PlayerInputHandler playerInputHandler = PlayerInputHandler.GetInstance();
 
-            if (!mapSelectionWindow.visible && !inventoryWindow.IsOpen && !mainMenuWindow.IsOpen)
+            if (!mapSelectionWindow.visible && !inventoryWindow.IsOpen && !mainMenuWindow.IsOpen && !confirmationDialog.IsOpen)
             {
                 playerInputHandler.EnableInput();
             }
@@ -179,6 +196,7 @@ namespace Org.Ethasia.Fundetected.Technical
             itemTooltip = rootElement.Q<NormalItemTooltip>("item-tooltip");
 
             mainMenuWindow = rootElement.Q<MainMenuWindow>("MainMenuWindow");
+            confirmationDialog = rootElement.Q<ConfirmationDialog>("ConfirmationDialog");
         }        
 
         private void SetupMapSelectionList()
@@ -308,6 +326,16 @@ namespace Org.Ethasia.Fundetected.Technical
                 mainMenuWindow.IsOpen = false;
                 EnablePlayerInputIfAllWindowsAreClosed();
                 SoundPlayer.GetInstance().PlayUiWindowOpenSound();
+            }
+        }
+
+        private void CloseConfirmationDialogWindow()
+        {
+            if (confirmationDialog.IsOpen)
+            {
+                confirmationDialog.Close();
+                SoundPlayer.GetInstance().PlayUiWindowOpenSound();
+                return;
             }
         }
 

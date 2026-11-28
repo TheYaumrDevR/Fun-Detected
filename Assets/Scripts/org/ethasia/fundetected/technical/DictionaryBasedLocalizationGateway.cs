@@ -13,6 +13,8 @@ namespace Org.Ethasia.Fundetected.Technical
             { "main-menu-window-title", "Game Menu" },
             { "main-menu-save-button-label", "Save" },
             { "main-menu-quit-button-label", "Quit" },
+            { "confirmation-dialog-no-button-label", "No" },
+            { "confirmation-dialog-yes-button-label", "Yes" },
             { "death-screen-title", "You have died" },
             { "death-screen-continue-hint", "Press Esc to continue" },
             { "death-screen-continue-hint-hc", "Press Esc to return to the main menu" },

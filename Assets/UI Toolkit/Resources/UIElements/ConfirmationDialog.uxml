@@ -1,0 +1,14 @@
+<engine:UXML xmlns:engine="UnityEngine.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/ConfirmationDialogStyle.uss?fileID=7433441132597879392&amp;guid=9219004b76d4aec4089e73b4585c8fac&amp;type=3#ConfirmationDialogStyle" />
+    
+    <fund:FunDetectedWindow name="base-window" hide-close-button="true" class="confirmation-dialog-window">
+        <engine:VisualElement name="confirmation-dialog-content" class="confirmation-dialog-content">
+            <engine:Label name="confirmation-dialog-text" class="confirmation-dialog-text" />
+            <engine:VisualElement name="confirmation-dialog-buttons" class="confirmation-dialog-buttons">
+                <fund:FunDetectedButton name="confirmation-dialog-no-button" label-key="confirmation-dialog-no-button-label" class="fundetected-button fundetected-button-danger confirmation-dialog-button" />
+                <fund:FunDetectedButton name="confirmation-dialog-yes-button" label-key="confirmation-dialog-yes-button-label" class="fundetected-button confirmation-dialog-button" />
+            </engine:VisualElement>
+        </engine:VisualElement>
+    </fund:FunDetectedWindow>
+</engine:UXML>

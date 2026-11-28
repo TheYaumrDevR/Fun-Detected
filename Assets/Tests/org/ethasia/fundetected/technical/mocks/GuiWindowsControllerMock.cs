@@ -1,3 +1,5 @@
+using System;
+
 using Org.Ethasia.Fundetected.Ioadapters.Technical;
 using Org.Ethasia.Fundetected.Technical.UIToolkit;
 
@@ -21,6 +23,10 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
         }
 
         public void OpenMainMenuWindow()
+        {
+        }
+
+        public void OpenConfirmationDialog(string title, string text, Action onConfirm)
         {
         }
 
