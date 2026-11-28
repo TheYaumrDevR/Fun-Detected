@@ -13,6 +13,6 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
         void ShowDeathOverlay(int lostExperiencePoints);
         void HideDeathOverlay();
         bool IsDeathOverlayVisible();
-        void OpenConfirmationDialog(string title, string text, Action onConfirm);
+        void OpenConfirmationDialog(string titleKey, string textKey, Action onConfirm);
     }
 }

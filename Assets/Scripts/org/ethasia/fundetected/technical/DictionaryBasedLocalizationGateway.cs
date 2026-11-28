@@ -21,6 +21,8 @@ namespace Org.Ethasia.Fundetected.Technical
             { "death-screen-loss-hint", "Death takes its toll of {0} experience points" },
             { "death-screen-loss-hint-hc", "The afterlife permanently claims your character" },
             { "death-screen-hc-remembrance-text", "Your fellow mercenaries will remember your deeds" },
+            { "quit-game-confirmation-title", "Quit Game?" },
+            { "quit-game-confirmation-text", "Are you sure you want to quit the game? All unsaved progress will be lost." },
             { "weapon-tooltip-phys-dam", "Physical Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-spell-dam", "Spell Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-crit-chance", "Critical Strike Chance: <b>{0}%</b>" },

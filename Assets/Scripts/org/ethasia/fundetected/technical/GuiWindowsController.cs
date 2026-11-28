@@ -114,14 +114,14 @@ namespace Org.Ethasia.Fundetected.Technical
             SoundPlayer.GetInstance().PlayUiWindowOpenSound();
         }
 
-        public void OpenConfirmationDialog(string title, string text, Action onConfirm)
+        public void OpenConfirmationDialog(string titleKey, string textKey, Action onConfirm)
         {
             if (confirmationDialog.IsOpen)
             {
                 return;
             }
 
-            confirmationDialog.Open(title, text, onConfirm);
+            confirmationDialog.Open(titleKey, textKey, onConfirm);
             PlayerInputHandler.GetInstance().DisableInput();
             SoundPlayer.GetInstance().PlayUiWindowOpenSound();
         }

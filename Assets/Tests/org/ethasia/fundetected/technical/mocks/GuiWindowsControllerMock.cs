@@ -26,7 +26,7 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
         {
         }
 
-        public void OpenConfirmationDialog(string title, string text, Action onConfirm)
+        public void OpenConfirmationDialog(string titleKey, string textKey, Action onConfirm)
         {
         }
 

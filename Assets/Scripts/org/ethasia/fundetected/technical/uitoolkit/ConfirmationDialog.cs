@@ -4,6 +4,8 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UIElements;
 
+using Org.Ethasia.Fundetected.Ioadapters.Technical;
+
 namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 {
     [UxmlElement]
@@ -20,15 +22,17 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
         public event Action Closed;
 
-        public void Open(string title, string text, Action confirmCallback)
+        public void Open(string titleKey, string textKey, Action confirmCallback)
         {
             if (IsOpen)
             {
                 return;
             }
 
-            BaseWindow.Title = title;
-            textLabel.text = text;
+            var localizationGateway = TechnicalFactory.GetInstance().CreateLocalizationGateway();
+
+            BaseWindow.TitleKey = titleKey;
+            textLabel.text = localizationGateway.GetLocalizedString(textKey);
             onConfirm = confirmCallback;
 
             IsOpen = true;
