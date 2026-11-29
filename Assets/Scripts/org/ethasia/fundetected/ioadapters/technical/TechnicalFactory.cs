@@ -39,5 +39,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
         public abstract IFileStore GetFileStoreInstance();
         public abstract ISaveLocationProvider GetSaveLocationProviderInstance();
         public abstract IJsonSerializer GetJsonSerializerInstance();    
+        public abstract IMainMenuWindow GetMainMenuWindowInstance();
+        public abstract IApplicationQuitAction CreateApplicationQuitAction();
     }
 }

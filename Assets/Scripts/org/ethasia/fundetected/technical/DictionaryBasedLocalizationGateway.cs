@@ -23,6 +23,8 @@ namespace Org.Ethasia.Fundetected.Technical
             { "death-screen-hc-remembrance-text", "Your fellow mercenaries will remember your deeds" },
             { "quit-game-confirmation-title", "Quit Game?" },
             { "quit-game-confirmation-text", "Are you sure you want to quit the game? All unsaved progress will be lost." },
+            { "save-game-confirmation-title", "Save Game" },
+            { "save-game-confirmation-text", "Saving the game will overwrite your last save. Are you sure?" },
             { "weapon-tooltip-phys-dam", "Physical Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-spell-dam", "Spell Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-crit-chance", "Critical Strike Chance: <b>{0}%</b>" },

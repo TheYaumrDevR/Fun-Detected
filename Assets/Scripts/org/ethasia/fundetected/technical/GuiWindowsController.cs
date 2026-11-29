@@ -9,6 +9,7 @@ using Org.Ethasia.Fundetected.Interactors.Items;
 using Org.Ethasia.Fundetected.Interactors.Map;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
 using Org.Ethasia.Fundetected.Ioadapters;
+using Org.Ethasia.Fundetected.Ioadapters.Controllers;
 using Org.Ethasia.Fundetected.Ioadapters.Technical;
 using Org.Ethasia.Fundetected.Technical.UIToolkit;
 
@@ -23,6 +24,7 @@ namespace Org.Ethasia.Fundetected.Technical
         private InventoryWindow inventoryWindow;
         private MainMenuWindow mainMenuWindow;
         private ConfirmationDialog confirmationDialog;
+        private MainMenuWindowController mainMenuWindowController;
         private DeathScreenOverlay deathScreenOverlay;
         private NormalItemTooltip itemTooltip;
         private Button mapSelectionWindowCloseButton;
@@ -33,6 +35,14 @@ namespace Org.Ethasia.Fundetected.Technical
 
         private InventoryDisplayInteractor inventoryDisplayInteractor;
         private PlayerInventoryInteractor playerInventoryInteractor;
+
+        public IMainMenuWindow MainMenuWindow
+        {
+            get
+            {
+                return mainMenuWindow;
+            }
+        }
 
         public static GuiWindowsController GetInstance()
         {
@@ -56,6 +66,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
             confirmationDialog.Closed += EnablePlayerInputIfAllWindowsAreClosed;
 
+            mainMenuWindowController = new MainMenuWindowController();
             SetupMapSelectionList();
             inventoryDisplayInteractor = new InventoryDisplayInteractor();
             playerInventoryInteractor = new PlayerInventoryInteractor();

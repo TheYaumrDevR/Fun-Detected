@@ -166,5 +166,15 @@ namespace Org.Ethasia.Fundetected.Technical
 
             return jsonSerializer;
         }
+
+        public override IMainMenuWindow GetMainMenuWindowInstance()
+        {
+            return GuiWindowsController.GetInstance().MainMenuWindow;
+        }
+
+        public override IApplicationQuitAction CreateApplicationQuitAction()
+        {
+            return new UnityWindowsApplicationQuitAction();
+        }
     }
 }

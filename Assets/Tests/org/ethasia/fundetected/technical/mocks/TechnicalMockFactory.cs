@@ -7,6 +7,13 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
     public class TechnicalMockFactory : TechnicalFactory
     {
         private static GuiWindowsControllerMock guiWindowsControllerMockInstance = new GuiWindowsControllerMock();
+        private MainMenuWindowMock mainMenuWindowMock = new MainMenuWindowMock();
+
+        public ApplicationQuitActionMock LastCreatedApplicationQuitAction
+        {
+            get;
+            private set;
+        }
 
         public static GuiWindowsControllerMock GetGuiWindowsControllerMockInstance()
         {
@@ -121,6 +128,17 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
         public override ISaveLocationProvider GetSaveLocationProviderInstance()
         {
             return null;
+        }
+
+        public override IApplicationQuitAction CreateApplicationQuitAction()
+        {
+            LastCreatedApplicationQuitAction = new ApplicationQuitActionMock();
+            return LastCreatedApplicationQuitAction;
+        }
+
+        public override IMainMenuWindow GetMainMenuWindowInstance()
+        {
+            return mainMenuWindowMock;
         }
     }
 }

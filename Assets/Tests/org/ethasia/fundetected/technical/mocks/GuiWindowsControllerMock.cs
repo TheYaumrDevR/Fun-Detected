@@ -7,6 +7,10 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
 {
     public class GuiWindowsControllerMock : IGuiWindowsController
     {
+        public string LastTitleKey { get; private set; }
+        public string LastTextKey { get; private set; }
+        public Action LastConfirmCallback { get; private set; }
+
         public InventoryRenderContext LastOpenedInventoryContext
         {
             get; 
@@ -28,6 +32,9 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
 
         public void OpenConfirmationDialog(string titleKey, string textKey, Action onConfirm)
         {
+            LastTitleKey = titleKey;
+            LastTextKey = textKey;
+            LastConfirmCallback = onConfirm;
         }
 
         public void CloseCurrentlyOpenWindow()
