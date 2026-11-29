@@ -1,8 +1,9 @@
 {
-    "name": "NewAssembly",
+    "name": "InteractorMocks",
     "rootNamespace": "",
     "references": [
-        "GUID:2bc57823787170e43889835233e829b0"
+        "GUID:2bc57823787170e43889835233e829b0",
+        "GUID:220a8b67707bdd646bf4f8cf3103b1c3"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

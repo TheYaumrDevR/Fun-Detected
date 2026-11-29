@@ -2,6 +2,7 @@ using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.Interactors.Combat;
 using Org.Ethasia.Fundetected.Interactors.Initialization;
 using Org.Ethasia.Fundetected.Interactors.Map;
+using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
 
 namespace Org.Ethasia.Fundetected.Interactors
@@ -38,5 +39,6 @@ namespace Org.Ethasia.Fundetected.Interactors
         public abstract IGuiWindowsPresenter GetGuiWindowsPresenterInstance();
         public abstract IDroppedItemPresenter GetDroppedItemPresenterInstance();
         public abstract IInventoryPresenter GetInventoryPresenterInstance();
+        public abstract IGamePersistenceService GetGamePersistenceServiceInstance();
     }
 }

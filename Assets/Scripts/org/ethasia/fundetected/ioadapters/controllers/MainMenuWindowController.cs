@@ -1,3 +1,5 @@
+using Org.Ethasia.Fundetected.Interactors;
+using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Ioadapters.Technical;
 
 namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
@@ -12,6 +14,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
         private IMainMenuWindow mainMenuWindow;
         private IGuiWindowsController guiWindowsController;
         private IApplicationQuitAction applicationQuitAction;
+        private SavePlayerCharacterInteractor savePlayerCharacterInteractor;
 
         public MainMenuWindowController()
         {
@@ -20,6 +23,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
             mainMenuWindow = factory.GetMainMenuWindowInstance();
             guiWindowsController = factory.GetGuiWindowsControllerInstance();
             applicationQuitAction = factory.CreateApplicationQuitAction();
+            savePlayerCharacterInteractor = InternalInteractorsFactory.GetInstance().CreateSavePlayerCharacterInteractor();
 
             mainMenuWindow.SaveClicked += OnSaveClicked;
             mainMenuWindow.QuitClicked += OnQuitClicked;
@@ -37,7 +41,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
 
         private void SaveGame()
         {
-            // TODO: call the save interactor once it exists
+            savePlayerCharacterInteractor.SaveActivePlayerCharacter();
         }
 
         private void QuitGame()

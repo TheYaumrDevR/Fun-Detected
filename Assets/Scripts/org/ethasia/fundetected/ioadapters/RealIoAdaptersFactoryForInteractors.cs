@@ -3,6 +3,7 @@ using Org.Ethasia.Fundetected.Interactors;
 using Org.Ethasia.Fundetected.Interactors.Combat;
 using Org.Ethasia.Fundetected.Interactors.Initialization;
 using Org.Ethasia.Fundetected.Interactors.Map;
+using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
 
 namespace Org.Ethasia.Fundetected.Ioadapters
@@ -28,6 +29,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
         private IGuiWindowsPresenter guiWindowsPresenter;
         private IDroppedItemPresenter droppedItemPresenter;
         private IInventoryPresenter inventoryPresenter;
+        private IGamePersistenceService gamePersistenceService;
 
         public override ICharacterClassMasterDataProvider GetCharacterClassMasterDataProviderInstance()
         {
@@ -217,6 +219,16 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             }
 
             return inventoryPresenter;
+        }
+
+        public override IGamePersistenceService GetGamePersistenceServiceInstance()
+        {
+            if (null == gamePersistenceService)
+            {
+                gamePersistenceService = new JsonGamePersistenceService();
+            }
+
+            return gamePersistenceService;
         }
     }
 }

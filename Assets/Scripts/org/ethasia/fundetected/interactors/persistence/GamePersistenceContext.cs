@@ -71,6 +71,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
     public struct ItemPersistenceContext
     {
         public string UniqueId;
+        public string MasterDataId;
         public string Name;
         public string ItemPotential;
         public int ItemLevel;

@@ -6,8 +6,8 @@
         "UnityEditor.TestRunner",
         "GameAssembly",
         "IoAdaptersMocks",
-        "NewAssembly",
-        "TechnicalMocks"
+        "TechnicalMocks",
+        "InteractorMocks"
     ],
     "includePlatforms": [
         "Editor"

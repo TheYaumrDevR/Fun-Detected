@@ -3,6 +3,7 @@ using Org.Ethasia.Fundetected.Interactors;
 using Org.Ethasia.Fundetected.Interactors.Combat;
 using Org.Ethasia.Fundetected.Interactors.Initialization;
 using Org.Ethasia.Fundetected.Interactors.Map;
+using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
 
 namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
@@ -97,6 +98,11 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
         public override IInventoryPresenter GetInventoryPresenterInstance()
         {
             return new InventoryPresenterMock();
+        }
+
+        public override IGamePersistenceService GetGamePersistenceServiceInstance()
+        {
+            return null;
         }
     }
 }

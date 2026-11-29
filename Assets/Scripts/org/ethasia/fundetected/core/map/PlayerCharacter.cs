@@ -28,6 +28,14 @@ namespace Org.Ethasia.Fundetected.Core.Map
             private set;
         }
 
+        public CharacterClasses CharacterClass
+        {
+            get
+            {
+                return characterClass;
+            }
+        }
+
         public PlayerCharacterBaseStats BaseStats
         {
             get;

@@ -1,3 +1,4 @@
+using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
 
 namespace Org.Ethasia.Fundetected.Interactors
@@ -14,6 +15,11 @@ namespace Org.Ethasia.Fundetected.Interactors
             }
 
             return playerAnimationPresenterInstance;
+        }
+
+        public override SavePlayerCharacterInteractor CreateSavePlayerCharacterInteractor()
+        {
+            return new SavePlayerCharacterInteractor();
         }
     }
 }

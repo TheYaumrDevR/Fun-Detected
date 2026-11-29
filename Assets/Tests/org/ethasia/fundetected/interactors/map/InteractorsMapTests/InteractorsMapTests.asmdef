@@ -7,7 +7,7 @@
         "GameAssembly",
         "InteractorsCombatTests",
         "IoAdaptersMocks",
-        "NewAssembly"
+        "InteractorMocks"
     ],
     "includePlatforms": [
         "Editor"
