@@ -10,6 +10,10 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
 {
     public class PlayerCharacterPersistenceContextConverter
     {
+        private const string AFFIX_TYPE_IMPLICIT = "IMPLICIT";
+        private const string AFFIX_TYPE_PREFIX = "PREFIX";
+        private const string AFFIX_TYPE_SUFFIX = "SUFFIX";
+
         public PlayerCharacterPersistenceContext Convert(PlayerCharacter player, Area area)
         {
             PlayerCharacterPersistenceContext result = new PlayerCharacterPersistenceContext();
@@ -155,28 +159,29 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
 
             foreach (RollableEquipmentAffix prefix in equipment.Prefixes)
             {
-                result.Add(ConvertAffix(prefix));
+                result.Add(ConvertAffix(prefix, AFFIX_TYPE_PREFIX));
             }
 
             foreach (RollableEquipmentAffix suffix in equipment.Suffixes)
             {
-                result.Add(ConvertAffix(suffix));
+                result.Add(ConvertAffix(suffix, AFFIX_TYPE_SUFFIX));
             }
 
             if (equipment.FirstImplicit != null)
             {
-                result.Add(ConvertAffix(equipment.FirstImplicit));
+                result.Add(ConvertAffix(equipment.FirstImplicit, AFFIX_TYPE_IMPLICIT));
             }
 
             return result;
         }
 
-        private AffixPersistenceContext ConvertAffix(RollableEquipmentAffix rollable)
+        private AffixPersistenceContext ConvertAffix(RollableEquipmentAffix rollable, string affixType)
         {
             AffixValueCollectingVisitor visitor = new AffixValueCollectingVisitor();
             rollable.RerolledAffix.Accept(visitor);
 
             AffixPersistenceContext result = new AffixPersistenceContext();
+            result.AffixType = affixType;
             result.UniqueId = rollable.UniqueId;
             result.Values = visitor.Values;
 

@@ -82,6 +82,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
     public struct AffixPersistenceContext
     {
         public string UniqueId;
+        public string AffixType;
         public List<int> Values;
     }
 }
