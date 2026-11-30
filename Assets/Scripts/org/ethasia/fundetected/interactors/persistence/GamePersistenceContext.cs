@@ -84,5 +84,6 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
         public string UniqueId;
         public string AffixType;
         public List<int> Values;
+        public List<float> FloatValues;
     }
 }

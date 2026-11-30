@@ -184,6 +184,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
             result.AffixType = affixType;
             result.UniqueId = rollable.UniqueId;
             result.Values = visitor.Values;
+            result.FloatValues = visitor.FloatValues;
 
             return result;
         }
@@ -191,10 +192,11 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
         private class AffixValueCollectingVisitor : IAffixVisitor
         {
             public List<int> Values { get; } = new List<int>();
+            public List<float> FloatValues { get; } = new List<float>();
 
             public void Visit(IAffixWithOneFloat affix)
             {
-                // TODO: floats don't fit into List<int>, add a float list to AffixPersistenceContext
+                FloatValues.Add(affix.Value);
             }
 
             public void Visit(IAffixWithOneInteger affix)
