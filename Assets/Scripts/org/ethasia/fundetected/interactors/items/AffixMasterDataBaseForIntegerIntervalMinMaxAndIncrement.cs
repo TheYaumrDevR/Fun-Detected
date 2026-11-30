@@ -4,6 +4,12 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
 {
     public struct AffixMasterDataBaseForIntegerIntervalMinMaxAndIncrement : EquipmentAffixMasterData
     {
+        public string UniqueId
+        {
+            get;
+            private set;
+        }
+
         public int LowerBoundMinValue
         {
             get;
@@ -51,6 +57,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             EquipmentAffix affix = AffixClass.ToRollableEquipmentAffix();
 
             IntegerIntervalMinMaxIncrementRollableEquipmentAffix result = new IntegerIntervalMinMaxIncrementRollableEquipmentAffix.Builder()
+                .SetUniqueId(UniqueId)                
                 .SetRerolledAffix(affix)
                 .SetLowerBoundMinValue(LowerBoundMinValue)
                 .SetLowerBoundMaxValue(LowerBoundMaxValue)
@@ -67,6 +74,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
 
         public class Builder
         {
+            private string uniqueId;
             private int lowerBoundMinValue;
             private int lowerBoundMaxValue;
             private int lowerBoundIncrement;
@@ -74,6 +82,12 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             private int upperBoundMaxValue;
             private int upperBoundIncrement;
             private AffixClasses affixClass;
+
+            public Builder SetUniqueId(string value)
+            {
+                uniqueId = value;
+                return this;
+            }
 
             public Builder SetLowerBoundMinValue(int value)
             {
@@ -121,6 +135,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             {
                 return new AffixMasterDataBaseForIntegerIntervalMinMaxAndIncrement
                 {
+                    UniqueId = uniqueId,                    
                     LowerBoundMinValue = lowerBoundMinValue,
                     LowerBoundMaxValue = lowerBoundMaxValue,
                     LowerBoundIncrement = lowerBoundIncrement,
