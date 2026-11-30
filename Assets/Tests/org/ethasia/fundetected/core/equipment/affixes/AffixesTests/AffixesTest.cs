@@ -19,11 +19,11 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
             PlusAccuracyAffix plusAccuracyAffix = new PlusAccuracyAffix(120);
             PlusAccuracyAndIncreasedPhysicalDamageAffix plusAccuracyAndIncreasedPhysicalDamageAffix = new PlusAccuracyAndIncreasedPhysicalDamageAffix(123, 15);
 
-            weaponBuilder.AddAffix(increasedMaximumLifeAffix);
-            weaponBuilder.AddAffix(increasedStunAndBlockRecoveryAffix);
-            weaponBuilder.AddAffix(physicalDamagePercentStolenAsLifeAffix);
-            weaponBuilder.AddAffix(plusAccuracyAffix);
-            weaponBuilder.AddAffix(plusAccuracyAndIncreasedPhysicalDamageAffix);
+            weaponBuilder.AddAffix(increasedMaximumLifeAffix.AsRollable());
+            weaponBuilder.AddAffix(increasedStunAndBlockRecoveryAffix.AsRollable());
+            weaponBuilder.AddAffix(physicalDamagePercentStolenAsLifeAffix.AsRollable());
+            weaponBuilder.AddAffix(plusAccuracyAffix.AsRollable());
+            weaponBuilder.AddAffix(plusAccuracyAndIncreasedPhysicalDamageAffix.AsRollable());
             weaponBuilder.SetMinToMaxPhysicalDamage(new DamageRange(1, 1));
 
             weaponBuilder.SetItemClass(ItemClass.TWO_HANDED_AXE);
@@ -46,7 +46,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
 
             PlusAgilityAffix plusAgilityAffix = new PlusAgilityAffix(53);
 
-            weaponBuilder.AddAffix(plusAgilityAffix);
+            weaponBuilder.AddAffix(plusAgilityAffix.AsRollable());
             weaponBuilder.SetItemClass(ItemClass.FIST_WEAPON);
             weaponBuilder.SetMinToMaxPhysicalDamage(new DamageRange(1, 1));
 
@@ -60,7 +60,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
 
             plusAgilityAffix = new PlusAgilityAffix(12);
 
-            newWeaponBuilder.AddAffix(plusAgilityAffix);
+            newWeaponBuilder.AddAffix(plusAgilityAffix.AsRollable());
             newWeaponBuilder.SetItemClass(ItemClass.ONE_HANDED_SWORD);
             newWeaponBuilder.SetMinToMaxPhysicalDamage(new DamageRange(1, 1));
 
@@ -87,14 +87,14 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
             PlusLightningResistanceAffix plusLightningResistanceAffix = new PlusLightningResistanceAffix(45);
             PlusMagicResistanceAffix plusMagicResistanceAffix = new PlusMagicResistanceAffix(45);
 
-            weaponBuilder.AddAffix(plusMaximumManaAffix);
-            weaponBuilder.AddAffix(plusMaximumLifeAffix);
-            weaponBuilder.AddAffix(increasedMaximumLifeAffix);
-            weaponBuilder.AddAffix(lifeLeechAffix);
-            weaponBuilder.AddAffix(plusFireResistanceAffix);
-            weaponBuilder.AddAffix(plusColdResistanceAffix);
-            weaponBuilder.AddAffix(plusLightningResistanceAffix);
-            weaponBuilder.AddAffix(plusMagicResistanceAffix);
+            weaponBuilder.AddAffix(plusMaximumManaAffix.AsRollable());
+            weaponBuilder.AddAffix(plusMaximumLifeAffix.AsRollable());
+            weaponBuilder.AddAffix(increasedMaximumLifeAffix.AsRollable());
+            weaponBuilder.AddAffix(lifeLeechAffix.AsRollable());
+            weaponBuilder.AddAffix(plusFireResistanceAffix.AsRollable());
+            weaponBuilder.AddAffix(plusColdResistanceAffix.AsRollable());
+            weaponBuilder.AddAffix(plusLightningResistanceAffix.AsRollable());
+            weaponBuilder.AddAffix(plusMagicResistanceAffix.AsRollable());
 
             weaponBuilder.SetItemClass(ItemClass.TWO_HANDED_SWORD);
             weaponBuilder.SetMinToMaxPhysicalDamage(new DamageRange(1, 1));
@@ -182,9 +182,9 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
             PlusMinMaxFireDamageAffix plusMinMaxFireDamageAffix = new PlusMinMaxFireDamageAffix(41, 66);
             PlusMinMaxColdDamageAffix plusMinMaxColdDamageAffix = new PlusMinMaxColdDamageAffix(2, 6);
 
-            weaponBuilder.AddAffix(plusMinMaxPhysicalDamageAffix);
-            weaponBuilder.AddAffix(plusMinMaxFireDamageAffix);
-            weaponBuilder.AddAffix(plusMinMaxColdDamageAffix);
+            weaponBuilder.AddAffix(plusMinMaxPhysicalDamageAffix.AsRollable());
+            weaponBuilder.AddAffix(plusMinMaxFireDamageAffix.AsRollable());
+            weaponBuilder.AddAffix(plusMinMaxColdDamageAffix.AsRollable());
             weaponBuilder.SetItemClass(ItemClass.BOW);
 
             Weapon bow = weaponBuilder.Build();
@@ -205,7 +205,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
 
             IncreasedLocalArmourAffix increasedArmorInPercentAffix = new IncreasedLocalArmourAffix(60);
 
-            armorBuilder.AddAffix(increasedArmorInPercentAffix);
+            armorBuilder.AddAffix(increasedArmorInPercentAffix.AsRollable());
             armorBuilder.SetItemClass(ItemClass.BODY_ARMOR);
 
             Armor armor = armorBuilder.Build();

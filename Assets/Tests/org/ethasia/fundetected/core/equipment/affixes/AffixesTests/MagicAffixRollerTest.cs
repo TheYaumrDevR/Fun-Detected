@@ -79,7 +79,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
             testCandidate.RollMagicAffixes(itemToRollOn, prefixTable, CreateSuffixTable());
 
             Assert.That(itemToRollOn.Prefixes.Count, Is.EqualTo(1));
-            Assert.That(itemToRollOn.Prefixes[0], Is.TypeOf<PlusMaximumLifeAffix>());
+            Assert.That(itemToRollOn.Prefixes[0].RerolledAffix, Is.TypeOf<PlusMaximumLifeAffix>());
         }
 
         [Test]
@@ -91,7 +91,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
 
             testCandidate.RollMagicAffixes(itemToRollOn, CreateWeightedPrefixTable(), CreateSuffixTable());
 
-            Assert.That(itemToRollOn.Prefixes[0], Is.TypeOf<PlusGlobalArmorAffix>());
+            Assert.That(itemToRollOn.Prefixes[0].RerolledAffix, Is.TypeOf<PlusGlobalArmorAffix>());
         }
 
         [Test]
@@ -103,7 +103,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests
 
             testCandidate.RollMagicAffixes(itemToRollOn, CreateWeightedPrefixTable(), CreateSuffixTable());
 
-            Assert.That(itemToRollOn.Prefixes[0], Is.TypeOf<PlusMaximumLifeAffix>());
+            Assert.That(itemToRollOn.Prefixes[0].RerolledAffix, Is.TypeOf<PlusMaximumLifeAffix>());
         }
 
         [Test]

@@ -78,7 +78,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Affixes
                 {
                     RollableEquipmentAffix rollableAffix = affix.RollableAffix.Clone();
                     rollableAffix.RerollAffix();
-                    equipment.TryAddAffix(rollableAffix.RerolledAffix);
+                    equipment.TryAddAffix(rollableAffix);
 
                     return;
                 }

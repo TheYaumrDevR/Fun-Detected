@@ -3,6 +3,7 @@ using System.Collections;
 
 using Org.Ethasia.Fundetected.Core.Equipment;
 using Org.Ethasia.Fundetected.Core.Equipment.Affixes;
+using Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests;
 using Org.Ethasia.Fundetected.Core.Items;
 using Org.Ethasia.Fundetected.Core.Items.Potions;
 using Org.Ethasia.Fundetected.Core.Map;
@@ -429,10 +430,10 @@ namespace Org.Ethasia.Fundetected.Interactors.Presentation.Tests
                 .Build();
 
             weaponBuilder.SetFirstImplicit(implicitAffix)
-                .AddAffix(new PlusMinMaxPhysicalDamageAffix(7, 13))
-                .AddAffix(new PlusMinMaxLightningDamageAffix(8, 175))
-                .AddAffix(new PlusToLifeRecoveredPerEnemyHitAffix(14))
-                .AddAffix(new PlusStrengthAffix(28));
+                .AddAffix(new PlusMinMaxPhysicalDamageAffix(7, 13).AsRollable())
+                .AddAffix(new PlusMinMaxLightningDamageAffix(8, 175).AsRollable())
+                .AddAffix(new PlusToLifeRecoveredPerEnemyHitAffix(14).AsRollable())
+                .AddAffix(new PlusStrengthAffix(28).AsRollable());
 
             return weaponBuilder.Build();
         }
@@ -446,10 +447,10 @@ namespace Org.Ethasia.Fundetected.Interactors.Presentation.Tests
             armorBuilder.SetArmorValue(32)
                 .SetMovementSpeedAddend(3);
 
-            armorBuilder.AddAffix(new IncreasedStunAndBlockRecoveryAffix(6))
-                .AddAffix(new PlusMaximumLifeAffix(85))
-                .AddAffix(new PlusIntelligenceAffix(45))
-                .AddAffix(new PlusLightningResistanceAffix(17));
+            armorBuilder.AddAffix(new IncreasedStunAndBlockRecoveryAffix(6).AsRollable())
+                .AddAffix(new PlusMaximumLifeAffix(85).AsRollable())
+                .AddAffix(new PlusIntelligenceAffix(45).AsRollable())
+                .AddAffix(new PlusLightningResistanceAffix(17).AsRollable());
 
             return armorBuilder.Build();
         }
@@ -465,9 +466,9 @@ namespace Org.Ethasia.Fundetected.Interactors.Presentation.Tests
                 .Build();
 
             jewelryBuilder.SetFirstImplicit(implicitAffix)
-                .AddAffix(new PlusMaximumLifeAffix(23))
-                .AddAffix(new PlusFireResistanceAffix(30))
-                .AddAffix(new PlusStrengthAffix(56));
+                .AddAffix(new PlusMaximumLifeAffix(23).AsRollable())
+                .AddAffix(new PlusFireResistanceAffix(30).AsRollable())
+                .AddAffix(new PlusStrengthAffix(56).AsRollable());
 
             return jewelryBuilder.Build();
         }

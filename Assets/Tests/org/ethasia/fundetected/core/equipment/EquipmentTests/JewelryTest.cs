@@ -1,6 +1,7 @@
 using NUnit.Framework;
 
 using Org.Ethasia.Fundetected.Core.Equipment.Affixes;
+using Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests;
 using Org.Ethasia.Fundetected.Core.Items;
 
 namespace Org.Ethasia.Fundetected.Core.Equipment.Tests
@@ -59,9 +60,9 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Tests
             builder.SetStrengthRequirement(6)
                 .SetAgilityRequirement(3)
                 .SetIntelligenceRequirement(1)
-                .AddAffix(prefixOne)
-                .AddAffix(suffixOne)
-                .AddAffix(prefixTwo)
+                .AddAffix(prefixOne.AsRollable())
+                .AddAffix(suffixOne.AsRollable())
+                .AddAffix(prefixTwo.AsRollable())
                 .SetFirstImplicit(firstImplicit);
 
             builder.SetName("Test Jewelry")

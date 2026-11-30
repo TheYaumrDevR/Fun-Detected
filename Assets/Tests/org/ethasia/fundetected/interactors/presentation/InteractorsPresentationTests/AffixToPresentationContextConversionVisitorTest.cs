@@ -1,7 +1,9 @@
 using NUnit.Framework;
+using System.Linq;
 
 using Org.Ethasia.Fundetected.Core.Equipment;
 using Org.Ethasia.Fundetected.Core.Equipment.Affixes;
+using Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests;
 using Org.Ethasia.Fundetected.Core.Map;
 
 namespace Org.Ethasia.Fundetected.Interactors.Presentation.Tests
@@ -15,8 +17,11 @@ namespace Org.Ethasia.Fundetected.Interactors.Presentation.Tests
             Weapon testWeapon = CreateTestWeapon();
 
             AffixToPresentationContextConversionVisitor testCandidate = new AffixToPresentationContextConversionVisitor();
-            testCandidate.ConvertAffixesToPresentationContexts(testWeapon.FirstImplicit, testWeapon.Prefixes, testWeapon.Suffixes);
-        
+            testCandidate.ConvertAffixesToPresentationContexts(
+                testWeapon.FirstImplicit, 
+                testWeapon.Prefixes.Select(p => p.RerolledAffix).ToList(), 
+                testWeapon.Suffixes.Select(s => s.RerolledAffix).ToList());
+
             IAffixPresentationContext[] implicitsResult = testCandidate.Implicits;
             IAffixPresentationContext[] explicitsResult = testCandidate.Explicits;
 
@@ -40,11 +45,11 @@ namespace Org.Ethasia.Fundetected.Interactors.Presentation.Tests
                 .Build();
 
             weaponBuilder.SetFirstImplicit(implicitAffix)
-                .AddAffix(new IncreasedLocalPhysicalDamageAffix(10))
-                .AddAffix(new IncreasedMaximumLifeAffix(50))
-                .AddAffix(new PlusAccuracyAffix(200))
-                .AddAffix(new PlusAgilityAffix(13))
-                .AddAffix(new PlusStrengthAffix(51));
+                .AddAffix(new IncreasedLocalPhysicalDamageAffix(10).AsRollable())
+                .AddAffix(new IncreasedMaximumLifeAffix(50).AsRollable())
+                .AddAffix(new PlusAccuracyAffix(200).AsRollable())
+                .AddAffix(new PlusAgilityAffix(13).AsRollable())
+                .AddAffix(new PlusStrengthAffix(51).AsRollable());
 
             return weaponBuilder.Build();
         }

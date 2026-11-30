@@ -94,14 +94,14 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
         {
             LocalModifiers.Reset();
 
-            foreach (EquipmentAffix prefix in prefixes)
+            foreach (RollableEquipmentAffix prefix in prefixes)
             {
-                prefix.ApplyLocalWeaponEffects(LocalModifiers);
+                prefix.RerolledAffix.ApplyLocalWeaponEffects(LocalModifiers);
             }
 
-            foreach (EquipmentAffix suffix in suffixes)
+            foreach (RollableEquipmentAffix suffix in suffixes)
             {
-                suffix.ApplyLocalWeaponEffects(LocalModifiers);
+                suffix.RerolledAffix.ApplyLocalWeaponEffects(LocalModifiers);
             }
 
             RecalculateTotalStats();

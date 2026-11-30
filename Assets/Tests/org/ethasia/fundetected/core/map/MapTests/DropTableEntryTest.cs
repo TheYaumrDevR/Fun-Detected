@@ -2,6 +2,7 @@ using NUnit.Framework;
 
 using Org.Ethasia.Fundetected.Core.Equipment;
 using Org.Ethasia.Fundetected.Core.Equipment.Affixes;
+using Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests;
 using Org.Ethasia.Fundetected.Core.Items;
 using Org.Ethasia.Fundetected.Ioadapters.Mocks;
 
@@ -64,9 +65,9 @@ namespace Org.Ethasia.Fundetected.Core.Map.Tests
             builder.SetStrengthRequirement(32)
                 .SetAgilityRequirement(0)
                 .SetIntelligenceRequirement(0)
-                .AddAffix(prefixOne)
-                .AddAffix(suffixOne)
-                .AddAffix(prefixTwo)
+                .AddAffix(prefixOne.AsRollable())
+                .AddAffix(suffixOne.AsRollable())
+                .AddAffix(prefixTwo.AsRollable())
                 .SetFirstImplicit(firstImplicit);
 
             builder.SetName("Test Armor")

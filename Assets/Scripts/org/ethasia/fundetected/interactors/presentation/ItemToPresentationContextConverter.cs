@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 
 using Org.Ethasia.Fundetected.Core.Equipment;
 using Org.Ethasia.Fundetected.Core.Items;
@@ -124,7 +125,10 @@ namespace Org.Ethasia.Fundetected.Interactors.Presentation
             }
 
             AffixToPresentationContextConversionVisitor converter = new AffixToPresentationContextConversionVisitor();
-            converter.ConvertAffixesToPresentationContexts(item.FirstImplicit, item.Prefixes, item.Suffixes);
+            converter.ConvertAffixesToPresentationContexts(
+                item.FirstImplicit, 
+                item.Prefixes.Select(p => p.RerolledAffix).ToList(), 
+                item.Suffixes.Select(s => s.RerolledAffix).ToList());
 
             return new AffixesPresentationContext(converter.Implicits, converter.Explicits);
         }

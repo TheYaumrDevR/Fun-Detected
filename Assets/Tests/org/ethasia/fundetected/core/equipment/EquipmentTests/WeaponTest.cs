@@ -1,6 +1,7 @@
 using NUnit.Framework;
 
 using Org.Ethasia.Fundetected.Core.Equipment.Affixes;
+using Org.Ethasia.Fundetected.Core.Equipment.Affixes.Tests;
 using Org.Ethasia.Fundetected.Core.Items;
 using Org.Ethasia.Fundetected.Core.Map;
 
@@ -230,9 +231,9 @@ namespace Org.Ethasia.Fundetected.Core.Equipment.Tests
             builder.SetStrengthRequirement(15)
                 .SetAgilityRequirement(10)
                 .SetIntelligenceRequirement(0)
-                .AddAffix(prefixOne)
-                .AddAffix(suffixOne)
-                .AddAffix(suffixTwo)
+                .AddAffix(prefixOne.AsRollable())
+                .AddAffix(suffixOne.AsRollable())
+                .AddAffix(suffixTwo.AsRollable())
                 .SetFirstImplicit(firstImplicit);
 
             builder.SetName("Test Weapon")

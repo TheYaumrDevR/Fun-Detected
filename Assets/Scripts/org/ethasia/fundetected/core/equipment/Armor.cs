@@ -45,14 +45,14 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
 
         protected override void ApplyLocalAffixes()
         {
-            foreach (EquipmentAffix prefix in prefixes)
+            foreach (RollableEquipmentAffix prefix in prefixes)
             {
-                prefix.ApplyLocalArmorEffects(LocalModifiers);
+                prefix.RerolledAffix.ApplyLocalArmorEffects(LocalModifiers);
             }
 
-            foreach (EquipmentAffix suffix in suffixes)
+            foreach (RollableEquipmentAffix suffix in suffixes)
             {
-                suffix.ApplyLocalArmorEffects(LocalModifiers);
+                suffix.RerolledAffix.ApplyLocalArmorEffects(LocalModifiers);
             }
         }
 

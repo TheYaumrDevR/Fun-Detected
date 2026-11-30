@@ -8,11 +8,11 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
 {
     public abstract class Equipment : Item
     {
-        protected List<EquipmentAffix> prefixes = new List<EquipmentAffix>();
-        protected List<EquipmentAffix> suffixes = new List<EquipmentAffix>();
+        protected List<RollableEquipmentAffix> prefixes = new List<RollableEquipmentAffix>();
+        protected List<RollableEquipmentAffix> suffixes = new List<RollableEquipmentAffix>();
 
-        public IReadOnlyList<EquipmentAffix> Prefixes => prefixes.AsReadOnly();
-        public IReadOnlyList<EquipmentAffix> Suffixes => suffixes.AsReadOnly();
+        public IReadOnlyList<RollableEquipmentAffix> Prefixes => prefixes.AsReadOnly();
+        public IReadOnlyList<RollableEquipmentAffix> Suffixes => suffixes.AsReadOnly();
 
         public RollableEquipmentAffix FirstImplicit
         {
@@ -38,9 +38,9 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             private set;
         }  
 
-        public bool TryAddAffix(EquipmentAffix affix)
+        public bool TryAddAffix(RollableEquipmentAffix affix)
         {
-            List<EquipmentAffix> targetAffixes = affix.AffixType == AffixTypes.PREFIX ? prefixes : suffixes;
+            List<RollableEquipmentAffix> targetAffixes = affix.RerolledAffix.AffixType == AffixTypes.PREFIX ? prefixes : suffixes;
 
             if (targetAffixes.Count >= 3)
             {
@@ -56,14 +56,14 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
 
         public virtual void OnEquip(StatsFromEquipment statsFromEquipment, EquipmentSlotTypes slotType)
         {
-            foreach (EquipmentAffix prefix in prefixes)
+            foreach (RollableEquipmentAffix prefix in prefixes)
             {
-                prefix.ApplyEffects(statsFromEquipment);
+                prefix.RerolledAffix.ApplyEffects(statsFromEquipment);
             }
 
-            foreach (EquipmentAffix suffix in suffixes)
+            foreach (RollableEquipmentAffix suffix in suffixes)
             {
-                suffix.ApplyEffects(statsFromEquipment);
+                suffix.RerolledAffix.ApplyEffects(statsFromEquipment);
             }
 
             if (null != FirstImplicit)
@@ -74,14 +74,14 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
 
         public virtual void OnUnequip(StatsFromEquipment statsFromEquipment, EquipmentSlotTypes slotType)
         {
-            foreach (EquipmentAffix prefix in prefixes)
+            foreach (RollableEquipmentAffix prefix in prefixes)
             {
-                prefix.UnApplyEffects(statsFromEquipment);
+                prefix.RerolledAffix.UnApplyEffects(statsFromEquipment);
             }
 
-            foreach (EquipmentAffix suffix in suffixes)
+            foreach (RollableEquipmentAffix suffix in suffixes)
             {
-                suffix.UnApplyEffects(statsFromEquipment);
+                suffix.RerolledAffix.UnApplyEffects(statsFromEquipment);
             }
 
             if (null != FirstImplicit)
@@ -144,7 +144,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
 
         protected void ClonePrefixes(Equipment target)
         {
-            foreach (EquipmentAffix prefix in prefixes)
+            foreach (RollableEquipmentAffix prefix in prefixes)
             {
                 target.prefixes.Add(prefix.Clone());
             }
@@ -152,7 +152,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
 
         protected void CloneSuffixes(Equipment target)
         {
-            foreach (EquipmentAffix suffix in suffixes)
+            foreach (RollableEquipmentAffix suffix in suffixes)
             {
                 target.suffixes.Add(suffix.Clone());
             }
@@ -166,8 +166,8 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             private int agilityRequirement;
             private int intelligenceRequirement;
             private RollableEquipmentAffix firstImplicit;
-            private List<EquipmentAffix> prefixes = new List<EquipmentAffix>();
-            private List<EquipmentAffix> suffixes = new List<EquipmentAffix>();            
+            private List<RollableEquipmentAffix> prefixes = new List<RollableEquipmentAffix>();
+            private List<RollableEquipmentAffix> suffixes = new List<RollableEquipmentAffix>();          
 
             public Builder SetStrengthRequirement(int value)
             {
@@ -193,13 +193,13 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
                 return this;
             }          
 
-            public Builder AddAffix(EquipmentAffix value)
+            public Builder AddAffix(RollableEquipmentAffix value)
             {
-                if (value.AffixType == AffixTypes.PREFIX)
+                if (value.RerolledAffix.AffixType == AffixTypes.PREFIX)
                 {
                     return AddPrefix(value);
                 }
-                else if (value.AffixType == AffixTypes.SUFFIX)
+                else if (value.RerolledAffix.AffixType == AffixTypes.SUFFIX)
                 {
                     return AddSuffix(value);
                 }
@@ -207,7 +207,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
                 return this;
             }
 
-            private Builder AddPrefix(EquipmentAffix value)
+            private Builder AddPrefix(RollableEquipmentAffix value)
             {
                 if (prefixes.Count < 3)
                 {
@@ -217,7 +217,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
                 return this;
             }
 
-            private Builder AddSuffix(EquipmentAffix value)
+            private Builder AddSuffix(RollableEquipmentAffix value)
             {
                 if (suffixes.Count < 3)
                 {

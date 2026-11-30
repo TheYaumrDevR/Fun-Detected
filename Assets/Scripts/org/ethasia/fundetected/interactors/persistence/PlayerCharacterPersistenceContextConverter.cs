@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 
 using Org.Ethasia.Fundetected.Core.Equipment;
+using Org.Ethasia.Fundetected.Core.Equipment.Affixes;
 using Org.Ethasia.Fundetected.Core.Items;
 using Org.Ethasia.Fundetected.Core.Items.Potions;
 using Org.Ethasia.Fundetected.Core.Map;
@@ -138,9 +139,69 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
             result.ItemLevel = item.ItemLevel;
             result.Affixes = new List<AffixPersistenceContext>();
 
-            // TODO: convert prefixes, suffixes and FirstImplicit, see notes
+            result.Affixes = ConvertAffixes(item as Equipment);
 
             return result;
+        }
+
+        private List<AffixPersistenceContext> ConvertAffixes(Equipment equipment)
+        {
+            List<AffixPersistenceContext> result = new List<AffixPersistenceContext>();
+
+            if (equipment == null)
+            {
+                return result;
+            }
+
+            foreach (RollableEquipmentAffix prefix in equipment.Prefixes)
+            {
+                result.Add(ConvertAffix(prefix));
+            }
+
+            foreach (RollableEquipmentAffix suffix in equipment.Suffixes)
+            {
+                result.Add(ConvertAffix(suffix));
+            }
+
+            if (equipment.FirstImplicit != null)
+            {
+                result.Add(ConvertAffix(equipment.FirstImplicit));
+            }
+
+            return result;
+        }
+
+        private AffixPersistenceContext ConvertAffix(RollableEquipmentAffix rollable)
+        {
+            AffixValueCollectingVisitor visitor = new AffixValueCollectingVisitor();
+            rollable.RerolledAffix.Accept(visitor);
+
+            AffixPersistenceContext result = new AffixPersistenceContext();
+            result.UniqueId = rollable.UniqueId;
+            result.Values = visitor.Values;
+
+            return result;
+        }
+
+        private class AffixValueCollectingVisitor : IAffixVisitor
+        {
+            public List<int> Values { get; } = new List<int>();
+
+            public void Visit(IAffixWithOneFloat affix)
+            {
+                // TODO: floats don't fit into List<int>, add a float list to AffixPersistenceContext
+            }
+
+            public void Visit(IAffixWithOneInteger affix)
+            {
+                Values.Add(affix.Value);
+            }
+
+            public void Visit(IAffixWithTwoIntegers affix)
+            {
+                Values.Add(affix.ValueOne);
+                Values.Add(affix.ValueTwo);
+            }
         }
 
         private class ItemCollectingVisitor : ItemVisitor
