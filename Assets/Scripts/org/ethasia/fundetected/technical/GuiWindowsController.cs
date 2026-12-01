@@ -59,7 +59,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
             mapSelectionUsageHintOriginalText = mapSelectionUsageHint.text;
 
-            CloseCurrentlyOpenWindow();
+            CloseAllWindowsOnInit();
 
             confirmationDialog.Closed += EnablePlayerInputIfAllWindowsAreClosed;
 
@@ -205,7 +205,15 @@ namespace Org.Ethasia.Fundetected.Technical
 
             mainMenuWindow = rootElement.Q<MainMenuWindow>("MainMenuWindow");
             confirmationDialog = rootElement.Q<ConfirmationDialog>("ConfirmationDialog");
-        }      
+        }    
+
+        private void CloseAllWindowsOnInit()
+        {
+            mapSelectionWindow.visible = false;
+            inventoryWindow.IsOpen = false;
+            mainMenuWindow.IsOpen = false;
+            confirmationDialog.IsOpen = false;
+        }
 
         private void SetupMapSelectionList()
         {
