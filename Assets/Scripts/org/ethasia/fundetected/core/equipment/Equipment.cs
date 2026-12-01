@@ -160,7 +160,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             
         protected abstract void ApplyLocalAffixes();        
 
-        new public class Builder : Item.Builder
+        public new abstract class Builder<TBuilder> : Item.Builder<TBuilder> where TBuilder : Builder<TBuilder>
         {
             private int strengthRequirement;
             private int agilityRequirement;
@@ -169,63 +169,59 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             private List<RollableEquipmentAffix> prefixes = new List<RollableEquipmentAffix>();
             private List<RollableEquipmentAffix> suffixes = new List<RollableEquipmentAffix>();          
 
-            public Builder SetStrengthRequirement(int value)
+            public TBuilder SetStrengthRequirement(int value)
             {
                 this.strengthRequirement = value;
-                return this;
+                return Self;
             }         
 
-            public Builder SetAgilityRequirement(int value)
+            public TBuilder SetAgilityRequirement(int value)
             {
                 this.agilityRequirement = value;
-                return this;
+                return Self;
             }    
 
-            public Builder SetIntelligenceRequirement(int value)
+            public TBuilder SetIntelligenceRequirement(int value)
             {
                 this.intelligenceRequirement = value;
-                return this;
+                return Self;
             }    
 
-            public Builder SetFirstImplicit(RollableEquipmentAffix value)
+            public TBuilder SetFirstImplicit(RollableEquipmentAffix value)
             {
                 this.firstImplicit = value;
-                return this;
+                return Self;
             }          
 
-            public Builder AddAffix(RollableEquipmentAffix value)
+            public TBuilder AddAffix(RollableEquipmentAffix value)
             {
                 if (value.RerolledAffix.AffixType == AffixTypes.PREFIX)
                 {
-                    return AddPrefix(value);
+                    AddPrefix(value);
                 }
                 else if (value.RerolledAffix.AffixType == AffixTypes.SUFFIX)
                 {
-                    return AddSuffix(value);
+                    AddSuffix(value);
                 }
 
-                return this;
+                return Self;
             }
 
-            private Builder AddPrefix(RollableEquipmentAffix value)
+            private void AddPrefix(RollableEquipmentAffix value)
             {
                 if (prefixes.Count < 3)
                 {
                     prefixes.Add(value);
                 }
-
-                return this;
             }
 
-            private Builder AddSuffix(RollableEquipmentAffix value)
+            private void AddSuffix(RollableEquipmentAffix value)
             {
                 if (suffixes.Count < 3)
                 {
                     suffixes.Add(value);
                 }
-
-                return this;
-            }            
+            }           
 
             protected void FillEquipmentFields(Equipment statlessEquipment)
             {

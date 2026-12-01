@@ -93,7 +93,7 @@ namespace Org.Ethasia.Fundetected.Core.Items
             clone.Material = Material;
         }
 
-        public class Builder
+        public abstract class Builder<TBuilder> where TBuilder : Builder<TBuilder>
         {
             private string masterDataId;
             private string name;
@@ -106,64 +106,66 @@ namespace Org.Ethasia.Fundetected.Core.Items
             private int collisionShapeDistanceToTopEdgeFromCenter;
             private int collisionShapeDistanceToBottomEdgeFromCenter;
 
-            public Builder SetMasterDataId(string value)
+            protected abstract TBuilder Self { get; }
+
+            public TBuilder SetMasterDataId(string value)
             {
                 this.masterDataId = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetName(string value)
+            public TBuilder SetName(string value)
             {
                 this.name = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetItemClass(ItemClass value)
+            public TBuilder SetItemClass(ItemClass value)
             {
                 this.itemClass = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetMinimumItemLevel(int value)
+            public TBuilder SetMinimumItemLevel(int value)
             {
                 this.minimumItemLevel = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetItemLevel(int value)
+            public TBuilder SetItemLevel(int value)
             {
                 this.itemLevel = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetMaterial(ItemMaterials value)
+            public TBuilder SetMaterial(ItemMaterials value)
             {
                 this.material = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetCollisionShapeDistanceToLeftEdgeFromCenter(int value)
+            public TBuilder SetCollisionShapeDistanceToLeftEdgeFromCenter(int value)
             {
                 this.collisionShapeDistanceToLeftEdgeFromCenter = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetCollisionShapeDistanceToRightEdgeFromCenter(int value)
+            public TBuilder SetCollisionShapeDistanceToRightEdgeFromCenter(int value)
             {
                 this.collisionShapeDistanceToRightEdgeFromCenter = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetCollisionShapeDistanceToTopEdgeFromCenter(int value)
+            public TBuilder SetCollisionShapeDistanceToTopEdgeFromCenter(int value)
             {
                 this.collisionShapeDistanceToTopEdgeFromCenter = value;
-                return this;
+                return Self;
             }
 
-            public Builder SetCollisionShapeDistanceToBottomEdgeFromCenter(int value)
+            public TBuilder SetCollisionShapeDistanceToBottomEdgeFromCenter(int value)
             {
                 this.collisionShapeDistanceToBottomEdgeFromCenter = value;
-                return this;
+                return Self;
             }
 
             protected void FillItemFields(Item statlessItem)

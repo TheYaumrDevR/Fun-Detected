@@ -129,7 +129,7 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             TotalStats = TotalLocalWeaponStats.CalculateFrom(this);
         }
 
-        new public class Builder : Equipment.Builder
+        public class Builder : Equipment.Builder<Builder>
         {
             private DamageRange minToMaxPhysicalDamage;
             private DamageRange minToMaxSpellDamage;
@@ -137,31 +137,33 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             private int criticalStrikeChance;
             private int weaponRange;
 
-            public Weapon.Builder SetMinToMaxPhysicalDamage(DamageRange value)
+            protected override Builder Self => this;
+
+            public Builder SetMinToMaxPhysicalDamage(DamageRange value)
             {
                 this.minToMaxPhysicalDamage = value;
                 return this;
             }
 
-            public Weapon.Builder SetMinToMaxSpellDamage(DamageRange value)
+            public Builder SetMinToMaxSpellDamage(DamageRange value)
             {
                 this.minToMaxSpellDamage = value;
                 return this;
             }
 
-            public Weapon.Builder SetSkillsPerSecond(double value)
+            public Builder SetSkillsPerSecond(double value)
             {
                 this.skillsPerSecond = value;
                 return this;
             }
 
-            public Weapon.Builder SetCriticalStrikeChance(int value)
+            public Builder SetCriticalStrikeChance(int value)
             {
                 this.criticalStrikeChance = value;
                 return this;
             }
 
-            public Weapon.Builder SetWeaponRange(int value)
+            public Builder SetWeaponRange(int value)
             {
                 this.weaponRange = value;
                 return this;

@@ -28,9 +28,10 @@ namespace Org.Ethasia.Fundetected.Core.Items.Potions
             return result;
         }
 
-        new public class Builder : Potion.Builder
+        public class Builder : Potion.Builder<Builder>
         {
             private int recoveryAmount;
+            protected override Builder Self => this;
 
             public Builder SetRecoveryAmount(int value)
             {

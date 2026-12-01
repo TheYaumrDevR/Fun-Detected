@@ -68,14 +68,14 @@ namespace Org.Ethasia.Fundetected.Core.Items.Consumables
             CloneItemFields(clone);
         }
 
-        new public class Builder : Item.Builder
+        public new abstract class Builder<TBuilder> : Item.Builder<TBuilder> where TBuilder : Builder<TBuilder>
         {
             private int stackSize;
 
-            public Builder SetStackSize(int value)
+            public TBuilder SetStackSize(int value)
             {
                 stackSize = value;
-                return this;
+                return Self;
             }
 
             protected void FillConsumableFields(Consumable consumable)

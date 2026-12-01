@@ -63,7 +63,8 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             return potionBuilder.Build();
         }
 
-        private static void ConvertEquipmentFields(Equipment.Builder equipmentBuilder, ItemMasterData itemMasterData)
+        private static void ConvertEquipmentFields<TBuilder>(Equipment.Builder<TBuilder> equipmentBuilder, ItemMasterData itemMasterData)
+            where TBuilder : Equipment.Builder<TBuilder>
         {
             equipmentBuilder.SetName(itemMasterData.Name);
             equipmentBuilder.SetStrengthRequirement(itemMasterData.StrengthRequirement);
@@ -73,7 +74,8 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             equipmentBuilder.SetMinimumItemLevel(itemMasterData.MinimumItemLevel);
         }
 
-        private static void ConvertItemFields(Item.Builder itemBuilder, ItemMasterData itemMasterData)
+        private static void ConvertItemFields<TBuilder>(Item.Builder<TBuilder> itemBuilder, ItemMasterData itemMasterData)
+            where TBuilder : Item.Builder<TBuilder>
         {
             itemBuilder.SetMasterDataId(itemMasterData.UniqueId);
             itemBuilder.SetMaterial(itemMasterData.Material);

@@ -206,26 +206,26 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence.Tests
 
         private void EquipBeltWithAffix(RollableEquipmentAffix affix)
         {
-            Jewelry.Builder builder = new Jewelry.Builder();
-            builder.AddAffix(affix);
-            builder.SetName("Belt");
-            builder.SetMasterDataId("belt");
-            builder.SetItemClass(ItemClass.BELT);
-            builder.SetItemLevel(2);
+            Jewelry belt = new Jewelry.Builder()
+                .AddAffix(affix)
+                .SetName("Belt")
+                .SetMasterDataId("belt")
+                .SetItemClass(ItemClass.BELT)
+                .SetItemLevel(2)
+                .Build();
 
-            player.ItemInventory.EquippedItems.EquipInBelt(builder.Build());
+            player.ItemInventory.EquippedItems.EquipInBelt(belt);
         }
 
         private Jewelry CreateBelt(string name, string masterDataId, RollableEquipmentAffix implicitAffix)
         {
-            Jewelry.Builder builder = new Jewelry.Builder();
-            builder.SetFirstImplicit(implicitAffix);
-            builder.SetName(name);
-            builder.SetMasterDataId(masterDataId);
-            builder.SetItemClass(ItemClass.BELT);
-            builder.SetItemLevel(2);
-
-            return builder.Build();
+            return new Jewelry.Builder()
+                .SetFirstImplicit(implicitAffix)
+                .SetName(name)
+                .SetMasterDataId(masterDataId)
+                .SetItemClass(ItemClass.BELT)
+                .SetItemLevel(2)
+                .Build();
         }
 
         private RollableEquipmentAffix CreateRollableAffix(string uniqueId, EquipmentAffix affix)

@@ -21,19 +21,14 @@ namespace Org.Ethasia.Fundetected.Interactors.Items.Tests
                 .SetFirstImplicit(CreatePlusAllElementalResistancesTatteredWizardRobe())
                 .Build();
 
-            Armor.Builder expectedArmorBuilder = new Armor.Builder()
-                .SetArmorValue(8);
-
-            Equipment.Builder expectedEquipmentBuilder = expectedArmorBuilder
+            Armor expected = new Armor.Builder()
+                .SetArmorValue(8)
                 .SetStrengthRequirement(4)
-                .SetFirstImplicit(CreatePlusAllElementalResistancesRollableAffix());
-
-            Item.Builder expectedItemBuilder = expectedEquipmentBuilder
+                .SetFirstImplicit(CreatePlusAllElementalResistancesRollableAffix())
                 .SetName("Tattered Wizard Robe")
                 .SetItemClass(ItemClass.BODY_ARMOR)
-                .SetMinimumItemLevel(1);
-
-            Armor expected = expectedArmorBuilder.Build();
+                .SetMinimumItemLevel(1)
+                .Build();
 
             // Act
             Item item = testCandidate.ToItem();

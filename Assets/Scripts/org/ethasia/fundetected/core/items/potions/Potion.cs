@@ -21,14 +21,14 @@ namespace Org.Ethasia.Fundetected.Core.Items.Potions
             CloneItemFields(clone);
         }
 
-        new public class Builder : Item.Builder
+        public new abstract class Builder<TBuilder> : Item.Builder<TBuilder> where TBuilder : Builder<TBuilder>
         {
             private int uses;
 
-            public Builder SetUses(int value)
+            public TBuilder SetUses(int value)
             {
                 this.uses = value;
-                return this;
+                return Self;
             }
 
             protected void FillPotionFields(Potion uninitializedPotion)

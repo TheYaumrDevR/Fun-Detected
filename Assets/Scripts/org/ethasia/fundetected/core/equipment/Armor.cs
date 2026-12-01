@@ -61,10 +61,12 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             visitor.Visit(this);
         }
 
-        new public class Builder : Equipment.Builder
+        public class Builder : Equipment.Builder<Builder>
         {
             private int armorValue;
             private int movementSpeedAddend;
+
+            protected override Builder Self => this;
 
             public Builder SetArmorValue(int value)
             {

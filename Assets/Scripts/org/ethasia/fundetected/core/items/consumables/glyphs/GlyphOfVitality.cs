@@ -39,8 +39,10 @@ namespace Org.Ethasia.Fundetected.Core.Items.Consumables.Glyphs
             return result;
         }
 
-        new public class Builder : Consumable.Builder
+        public class Builder : Consumable.Builder<Builder>
         {
+            protected override Builder Self => this;
+
             public GlyphOfVitality Build()
             {
                 GlyphOfVitality result = new GlyphOfVitality();

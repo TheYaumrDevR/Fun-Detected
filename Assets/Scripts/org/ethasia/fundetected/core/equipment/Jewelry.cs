@@ -19,8 +19,10 @@ namespace Org.Ethasia.Fundetected.Core.Equipment
             return result;
         }
 
-        new public class Builder : Equipment.Builder
+        public class Builder : Equipment.Builder<Builder>
         {
+            protected override Builder Self => this;
+
             public Jewelry Build()
             {
                 Jewelry result = new Jewelry();
