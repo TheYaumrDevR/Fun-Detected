@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tileGroup id="SventaraFoliageTrees_TreeOneTilted" referenceTile="SventaraFoliageTrees_95">
+    <tile id="SventaraFoliageTrees_95" offsetX="0" offsetY="0" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_92" offsetX="0" offsetY="1" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_80" offsetX="0" offsetY="2" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_79" offsetX="-1" offsetY="2" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_78" offsetX="-2" offsetY="2" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_77" offsetX="-3" offsetY="2" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_81" offsetX="1" offsetY="2" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_82" offsetX="2" offsetY="2" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_62" offsetX="0" offsetY="3" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_61" offsetX="-1" offsetY="3" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_60" offsetX="-2" offsetY="3" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_59" offsetX="-3" offsetY="3" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_63" offsetX="1" offsetY="3" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_64" offsetX="2" offsetY="3" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_65" offsetX="3" offsetY="3" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_44" offsetX="0" offsetY="4" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_43" offsetX="-1" offsetY="4" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_42" offsetX="-2" offsetY="4" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_41" offsetX="-3" offsetY="4" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_45" offsetX="1" offsetY="4" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_46" offsetX="2" offsetY="4" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_47" offsetX="3" offsetY="4" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_29" offsetX="0" offsetY="5" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_28" offsetX="-1" offsetY="5" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_27" offsetX="-2" offsetY="5" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_30" offsetX="1" offsetY="5" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_31" offsetX="2" offsetY="5" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_17" offsetX="0" offsetY="6" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_16" offsetX="-1" offsetY="6" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_15" offsetX="-2" offsetY="6" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_18" offsetX="1" offsetY="6" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_6" offsetX="0" offsetY="7" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_5" offsetX="-1" offsetY="7" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_4" offsetX="-2" offsetY="7" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_7" offsetX="1" offsetY="7" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_1" offsetX="0" offsetY="8" width="1" height="1"/>
+    <tile id="SventaraFoliageTrees_0" offsetX="-1" offsetY="8" width="1" height="1"/>
+</tileGroup>

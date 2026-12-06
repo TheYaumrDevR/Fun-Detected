@@ -8,6 +8,8 @@ namespace Org.Ethasia.Fundetected.Technical
 {
     public class TileMapRenderer : MonoBehaviour, ITileMapRenderer
     {
+        private const string TILESETS_RESOURCES_PATH = "Tilesets";
+
         private static TileMapRenderer instance;
         private static List<IInitializationObserver> initializationObservers;
 
@@ -89,7 +91,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
         private Tile GetTileBySetNameAndIndex(string tileSetName, string tileName)
         {
-            Dictionary<string, Sprite> spritesByName = CachingSpriteLoader.LoadSpritesByNameFromSpriteSetName(tileSetName);
+            Dictionary<string, Sprite> spritesByName = CachingSpriteLoader.LoadSpritesByNameFromSpriteSetPath(TILESETS_RESOURCES_PATH, tileSetName);
 
             if (!spritesByName.ContainsKey(tileName))
             {

@@ -8,6 +8,11 @@ namespace Org.Ethasia.Fundetected.Technical
         private static Dictionary<string, Sprite[]> loadedSpriteSetsByName = new Dictionary<string, Sprite[]>();
         private static Dictionary<string, Dictionary<string, Sprite>> loadedSpritesWithNameBySpriteSetName = new Dictionary<string, Dictionary<string, Sprite>>();
 
+        public static Dictionary<string, Sprite> LoadSpritesByNameFromSpriteSetPath(string resourcesFolderPath, string spriteSetName)
+        {
+            return LoadSpritesByNameFromSpriteSetName(CombineResourcePath(resourcesFolderPath, spriteSetName));
+        }
+        
         public static Dictionary<string, Sprite> LoadSpritesByNameFromSpriteSetName(string spriteSetName)
         {
             if (loadedSpritesWithNameBySpriteSetName.ContainsKey(spriteSetName))
@@ -27,6 +32,13 @@ namespace Org.Ethasia.Fundetected.Technical
             loadedSpritesWithNameBySpriteSetName.Add(spriteSetName, result);
 
             return result;
+        }
+
+        private static string CombineResourcePath(string resourcesFolderPath, string spriteSetName)
+        {
+            string folder = resourcesFolderPath.Trim('/', '\\').Replace('\\', '/');
+
+            return string.IsNullOrEmpty(folder) ? spriteSetName : folder + "/" + spriteSetName;
         }
 
         private static Sprite[] LoadSpritesFromSpriteSetName(string spriteSetName)

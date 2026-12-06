@@ -2,10 +2,10 @@
 <tileChunk>
     <tileMaps>
         <foliageBack>
-            <tileGroupRef groupId="PlainsAndHillsTileset_Tree" startX="2" startY="5"/>
+            <tileGroupRef groupId="SventaraFoliageTrees_TreeOneTilted" startX="2" startY="4"/>
         </foliageBack>        
         <foliageFront>
-            <tileGroupRef groupId="PlainsAndHillsTileset_Tree" startX="0" startY="5"/>
+            <tileGroupRef groupId="SventaraFoliageTrees_TreeOneTilted" startX="0" startY="4"/>
         </foliageFront>  
 
         <terrain>

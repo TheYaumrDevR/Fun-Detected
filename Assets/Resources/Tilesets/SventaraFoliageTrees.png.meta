@@ -1,0 +1,2900 @@
+fileFormatVersion: 2
+guid: 2a0d0506f5fadd048be9493ca7e4d7ef
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 52
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_0
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 971
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b16f87ed2a3ca9468698f97d5188920
+      internalID: -1325967531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_1
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 971
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20455b6be065c442aadd27efd40013e
+      internalID: 1431833972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_2
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 971
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c064d871e81e65c4a9c97cd52658a893
+      internalID: -581298990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_3
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 971
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ed3194506e32dc4785e996cea4e55b0
+      internalID: 1387538677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_4
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f4ca7f1524534a43bce57c8bb1ff1c8
+      internalID: -826496844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_5
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5ca90713792f594ab2b0e5f6dfb0e03
+      internalID: -1352934440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_6
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477d0048e158c0f4f9610b0e29ddf488
+      internalID: 603354203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_7
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00dfbe7f7b960064ba8db83de382af59
+      internalID: -1061133346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_8
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824acd82f57e81a4a8466632470fdb78
+      internalID: 1079278873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_9
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2789b117362b0ef4f84aa1d8cae22831
+      internalID: 1625183358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_10
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e83e0c2cd776e649829f82f53e822b0
+      internalID: 537020148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_11
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc5d5be8ca0d744fa9ef8943cea31a7
+      internalID: 1235950302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_12
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c56c902ca9cfe4f41b45242dbe777d6d
+      internalID: -662985304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_13
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55276f5a50ea480489656f7b82df377f
+      internalID: -1222201724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_14
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 917
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2679c86360e0d04da15e0b8aa818784
+      internalID: -1521814714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_15
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd3cf13c778cce4980270d7ed533d98
+      internalID: -599373356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_16
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4137d966062895b47a264b091e514a19
+      internalID: -1316971658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_17
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f2ae5bb9de61a242abd19ac30ceafc6
+      internalID: -509386542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_18
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe407deed1aa463418b2584520eb8d28
+      internalID: 877997945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_19
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efa0d9b07ae2f7f4f9a07d043709383e
+      internalID: -1994845607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_20
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819b655f741e7244d9be7bbe2afe46e0
+      internalID: 378752308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_21
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9019c784f69f14fa85f98940412823
+      internalID: -698498648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a65a01dd1e47a64fac8252ba440670b
+      internalID: -1853971502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_23
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbee2066d26a92b4a8e934877c976598
+      internalID: 506155867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_24
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d793dc39953a26498fa9a0f41dea907
+      internalID: 2004481920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_25
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e78bcbd109f3cf04ba5a245bd5d6f932
+      internalID: 2035532556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_26
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 863
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f71e7fbc5c9cfd04494bfd48fda766ab
+      internalID: -1853198595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_27
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e044e2f9de3484483826cd1f91c5cf
+      internalID: 524235309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_28
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c11ea5327ffce34cbb3c0af234369fc
+      internalID: 1039185521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_29
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734ca79ce7acb3649aa38cd429b95069
+      internalID: 900024618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_30
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1871585f3e20e474d9d20bedefd84219
+      internalID: -1521847439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_31
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2b529d5a14d574299388dc4ca8ab87
+      internalID: 321043754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_32
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ae9837ba760b84e9d2edf2a0f0ad45
+      internalID: -1291402633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_33
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d7dfcb864ba15546a61592dfeca5d80
+      internalID: 941941487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_34
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3c802a0228c9744b463b64282a47fd
+      internalID: -565384667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_35
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba9cc385f751da845afeed67cc88b4bc
+      internalID: -543095683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_36
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6398de7f3f94e19479650e104687cb83
+      internalID: 1786137474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_37
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbc9b0c30311b5842810d6831d901997
+      internalID: 1713802716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_38
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e206545822b6924ebae4c815606afde
+      internalID: -15482672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_39
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 977a1822ecc18f6439a0b1c9a62d8f46
+      internalID: -926942426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_40
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 809
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a954f43dbf00d441ad4f80869c74fd5
+      internalID: -1695719694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_41
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 962d8f15cb7803d43979038714cd59d1
+      internalID: 692569807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_42
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38e663e1c19a75f4fa2156527eb8bac9
+      internalID: -655584137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_43
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 836f998eb15a63f47ac5f707efddcbb4
+      internalID: 2113513790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_44
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5fb55aa4f25a7842a82fdf9505b0e77
+      internalID: -751003924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_45
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd5d12ea6cc84ef49b212003b59cbe6d
+      internalID: 1986487123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_46
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895415fae06fbd34eabccef9cc0547c8
+      internalID: -328496484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_47
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6607cb8bcc235274488ab0d1bdffeb0a
+      internalID: -1016505283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_48
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db8ef2825f416374a837a0075c8b5eb5
+      internalID: 22944571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_49
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1a6c693abcdc104abc4db820e2e8c35
+      internalID: 223877695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_50
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721a37765accb454f956edd61250b6b1
+      internalID: 1117419940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_51
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e657a503a0d86478cfc8483c065bef
+      internalID: 949398799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_52
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498af875342ee514fb23029ca3065032
+      internalID: -455550738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_53
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc10157a73db1c04c844ad61a2cdc629
+      internalID: -621373150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_54
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9278a8ac17882e4bbce300efc64dc76
+      internalID: -302570598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_55
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7c0e1b7cb95ce44c94d883dc832764b
+      internalID: -212513746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_56
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f9cf80859dc56944abb6bf6a367619e
+      internalID: -146720523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_57
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00d61c0182746774cb6c7fc59ef9e40a
+      internalID: 1835073229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_58
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 755
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23e8c08fab895af4484db5cf90ec0876
+      internalID: 1533091181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_59
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04903bd8ae6b51742a7289f91f9c0a8e
+      internalID: -458540047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_60
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5ffa6aa9149dd547ae6d1a9f7f9700d
+      internalID: -437280159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_61
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 702a1270824d07f4ea64344d092d3930
+      internalID: 539501365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_62
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60566d2fd16f7d4eb23aea3b7d73e9d
+      internalID: 2072710016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_63
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4652bf37a28373242bed660bf5457177
+      internalID: 1060156379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_64
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53ba5683a4c9f54e8a253f27dfb8c7e
+      internalID: 8596542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_65
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0755dff09c2240040ab1aed1f61b77de
+      internalID: 248636078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_66
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32089b346f851ba4d82aba955d71023a
+      internalID: -69574171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_67
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 985f597117ed94a4d9c0e7cabf8a68db
+      internalID: -495455250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_68
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b319500c4d877249af543324b7e9a0c
+      internalID: -875950891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_69
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 650c605fc9bf9f84e864ceff0fa44a10
+      internalID: -478524236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_70
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4e7d43aeba398243a299978048c498e
+      internalID: 1646146275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_71
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc7f9e0546815394ba2b4c5853b17be8
+      internalID: -804067455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_72
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43137acd54eb9954e98a328dc79e7bb3
+      internalID: -598738901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_73
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7739c558dcfcf4e9b73f3e3464c9e4
+      internalID: -1294907498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_74
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0633278600842446878abf104166773
+      internalID: -1878899196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_75
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3fdd2d1823d7a443ace2bba37ee77fd
+      internalID: 1409108238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_76
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 701
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364b848583ba2d646ac14ec230a056f3
+      internalID: -758025454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_77
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8cc7dbd26e38d04d9bf66cf865ffb26
+      internalID: -1265209022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_78
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8239294c4a4a2c40bf25088b6adecb4
+      internalID: -1356903168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_79
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2814f569e2e379a4c91c8eb73725c2f1
+      internalID: 1220456747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_80
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee61397779a96e14a9696747f9e7adc4
+      internalID: 897225652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_81
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ce79339f3bbf54c82a69824786543a
+      internalID: -762040025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_82
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56de9bff75d908d4295e5981ef05fdd6
+      internalID: -1792897790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_83
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efeb5469d21f56543a05aea9c5c5148f
+      internalID: -1017681120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_84
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6da39f880049694ebfc83658c3ffc59
+      internalID: -814164587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_85
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5ec614ed20e743418cee5aa03b2b938
+      internalID: 488890635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_86
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea201883eac82341aa386a48183f526
+      internalID: 727029643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_87
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d149b38fa6a39842834b1aceab85952
+      internalID: 1139210067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_88
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 934782d922e4dfc44956a0d998eda509
+      internalID: -1993357238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_89
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad674ce4b0dc0904c84c5737de91bc73
+      internalID: 1497663960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_90
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 296538660c0bbc4489640aa232408923
+      internalID: 1573819089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_91
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 647
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a7bc6f24ad5014d9b9d99813a4cb24
+      internalID: -581731793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_92
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 593
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93850e693cc904a4c9b5c8c338adf83f
+      internalID: 1595187145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_93
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 593
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d992e93cae5f27469ca971870333255
+      internalID: -1997089875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_94
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 593
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cf9d72165b51624cb3b1d84d2609a91
+      internalID: 1404719570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_95
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 539
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32710a80339187e4e88524b404e91eee
+      internalID: 278496546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_96
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 539
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8e1e37d6b16b4b4a97af702fe75d04e
+      internalID: -854153828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_97
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 539
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8c35206a1375f24e95cf98f812ade20
+      internalID: 1985121058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_98
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 485
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5691c760eed6940a8aa4c91914a8d7
+      internalID: 2100683677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_99
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 485
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 456dcb61296137043a0512e179492b6f
+      internalID: 981930574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_100
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 485
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38899cbbedd08242b6a4dc13b601ebe
+      internalID: 1363069355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_101
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 431
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90e5475c918de474bb149c4447521206
+      internalID: -1779031441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_102
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 431
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf89f5055e78cdf4a90037b06d591d56
+      internalID: -62434498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_103
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 431
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c081155425282d645bd014c8288d093c
+      internalID: 279136485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_104
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 377
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d479e3d0fdfc44cb98bb745a6100eb
+      internalID: -940836755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_105
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 377
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bee5f21aff7fda488ee98b0e8890158
+      internalID: 16310660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_106
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 377
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1171e527dc5496c4d8f29fb4bf2a2c88
+      internalID: 77046850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_107
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 377
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 132f74d65dc41cd478eee1d505c2b600
+      internalID: 1029737107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_108
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 323
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbd98f89612f93e4bb8cf6f5066f308e
+      internalID: 2094688760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_109
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 323
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d800d1286454f40b9457e07b5a5a87
+      internalID: 713453441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_110
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 323
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b15df14549bdb743a509df028560f19
+      internalID: -1483797488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_111
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 323
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1744601844894f4280e595e67f4986f
+      internalID: 1231481871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_112
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 269
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef85825df4abfd14daf2f53a6f6b9e01
+      internalID: -1601140306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_113
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 269
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5346c7d216a12b4abfbbcb78eb28597
+      internalID: -971416801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_114
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 269
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32dfc58edf80d794ebb49d5204e2e286
+      internalID: 1388282396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_115
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 269
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d26e7204a6827c43bff36228c83f6e2
+      internalID: -2014816293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_116
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 269
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00e8099c2377cb4986461aaf0c8c7e4
+      internalID: -495300697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_117
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 215
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe90a288ce59474787cf9fc165594a6
+      internalID: 1347945459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_118
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 215
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c3625e520ae0a4aa4fe25f9f0f84e7
+      internalID: -547371989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_119
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 161
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed18d59f85d85e34da314e0f5b0d18ec
+      internalID: 997241626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_120
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 107
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cc43837499d89b42b7b8f2b84bff244
+      internalID: -659982077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: adfc31dcaf37abd489485f1e9d87127b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SventaraFoliageTrees_0: -1325967531
+      SventaraFoliageTrees_1: 1431833972
+      SventaraFoliageTrees_10: 537020148
+      SventaraFoliageTrees_100: 1363069355
+      SventaraFoliageTrees_101: -1779031441
+      SventaraFoliageTrees_102: -62434498
+      SventaraFoliageTrees_103: 279136485
+      SventaraFoliageTrees_104: -940836755
+      SventaraFoliageTrees_105: 16310660
+      SventaraFoliageTrees_106: 77046850
+      SventaraFoliageTrees_107: 1029737107
+      SventaraFoliageTrees_108: 2094688760
+      SventaraFoliageTrees_109: 713453441
+      SventaraFoliageTrees_11: 1235950302
+      SventaraFoliageTrees_110: -1483797488
+      SventaraFoliageTrees_111: 1231481871
+      SventaraFoliageTrees_112: -1601140306
+      SventaraFoliageTrees_113: -971416801
+      SventaraFoliageTrees_114: 1388282396
+      SventaraFoliageTrees_115: -2014816293
+      SventaraFoliageTrees_116: -495300697
+      SventaraFoliageTrees_117: 1347945459
+      SventaraFoliageTrees_118: -547371989
+      SventaraFoliageTrees_119: 997241626
+      SventaraFoliageTrees_12: -662985304
+      SventaraFoliageTrees_120: -659982077
+      SventaraFoliageTrees_13: -1222201724
+      SventaraFoliageTrees_14: -1521814714
+      SventaraFoliageTrees_15: -599373356
+      SventaraFoliageTrees_16: -1316971658
+      SventaraFoliageTrees_17: -509386542
+      SventaraFoliageTrees_18: 877997945
+      SventaraFoliageTrees_19: -1994845607
+      SventaraFoliageTrees_2: -581298990
+      SventaraFoliageTrees_20: 378752308
+      SventaraFoliageTrees_21: -698498648
+      SventaraFoliageTrees_22: -1853971502
+      SventaraFoliageTrees_23: 506155867
+      SventaraFoliageTrees_24: 2004481920
+      SventaraFoliageTrees_25: 2035532556
+      SventaraFoliageTrees_26: -1853198595
+      SventaraFoliageTrees_27: 524235309
+      SventaraFoliageTrees_28: 1039185521
+      SventaraFoliageTrees_29: 900024618
+      SventaraFoliageTrees_3: 1387538677
+      SventaraFoliageTrees_30: -1521847439
+      SventaraFoliageTrees_31: 321043754
+      SventaraFoliageTrees_32: -1291402633
+      SventaraFoliageTrees_33: 941941487
+      SventaraFoliageTrees_34: -565384667
+      SventaraFoliageTrees_35: -543095683
+      SventaraFoliageTrees_36: 1786137474
+      SventaraFoliageTrees_37: 1713802716
+      SventaraFoliageTrees_38: -15482672
+      SventaraFoliageTrees_39: -926942426
+      SventaraFoliageTrees_4: -826496844
+      SventaraFoliageTrees_40: -1695719694
+      SventaraFoliageTrees_41: 692569807
+      SventaraFoliageTrees_42: -655584137
+      SventaraFoliageTrees_43: 2113513790
+      SventaraFoliageTrees_44: -751003924
+      SventaraFoliageTrees_45: 1986487123
+      SventaraFoliageTrees_46: -328496484
+      SventaraFoliageTrees_47: -1016505283
+      SventaraFoliageTrees_48: 22944571
+      SventaraFoliageTrees_49: 223877695
+      SventaraFoliageTrees_5: -1352934440
+      SventaraFoliageTrees_50: 1117419940
+      SventaraFoliageTrees_51: 949398799
+      SventaraFoliageTrees_52: -455550738
+      SventaraFoliageTrees_53: -621373150
+      SventaraFoliageTrees_54: -302570598
+      SventaraFoliageTrees_55: -212513746
+      SventaraFoliageTrees_56: -146720523
+      SventaraFoliageTrees_57: 1835073229
+      SventaraFoliageTrees_58: 1533091181
+      SventaraFoliageTrees_59: -458540047
+      SventaraFoliageTrees_6: 603354203
+      SventaraFoliageTrees_60: -437280159
+      SventaraFoliageTrees_61: 539501365
+      SventaraFoliageTrees_62: 2072710016
+      SventaraFoliageTrees_63: 1060156379
+      SventaraFoliageTrees_64: 8596542
+      SventaraFoliageTrees_65: 248636078
+      SventaraFoliageTrees_66: -69574171
+      SventaraFoliageTrees_67: -495455250
+      SventaraFoliageTrees_68: -875950891
+      SventaraFoliageTrees_69: -478524236
+      SventaraFoliageTrees_7: -1061133346
+      SventaraFoliageTrees_70: 1646146275
+      SventaraFoliageTrees_71: -804067455
+      SventaraFoliageTrees_72: -598738901
+      SventaraFoliageTrees_73: -1294907498
+      SventaraFoliageTrees_74: -1878899196
+      SventaraFoliageTrees_75: 1409108238
+      SventaraFoliageTrees_76: -758025454
+      SventaraFoliageTrees_77: -1265209022
+      SventaraFoliageTrees_78: -1356903168
+      SventaraFoliageTrees_79: 1220456747
+      SventaraFoliageTrees_8: 1079278873
+      SventaraFoliageTrees_80: 897225652
+      SventaraFoliageTrees_81: -762040025
+      SventaraFoliageTrees_82: -1792897790
+      SventaraFoliageTrees_83: -1017681120
+      SventaraFoliageTrees_84: -814164587
+      SventaraFoliageTrees_85: 488890635
+      SventaraFoliageTrees_86: 727029643
+      SventaraFoliageTrees_87: 1139210067
+      SventaraFoliageTrees_88: -1993357238
+      SventaraFoliageTrees_89: 1497663960
+      SventaraFoliageTrees_9: 1625183358
+      SventaraFoliageTrees_90: 1573819089
+      SventaraFoliageTrees_91: -581731793
+      SventaraFoliageTrees_92: 1595187145
+      SventaraFoliageTrees_93: -1997089875
+      SventaraFoliageTrees_94: 1404719570
+      SventaraFoliageTrees_95: 278496546
+      SventaraFoliageTrees_96: -854153828
+      SventaraFoliageTrees_97: 1985121058
+      SventaraFoliageTrees_98: 2100683677
+      SventaraFoliageTrees_99: 981930574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
