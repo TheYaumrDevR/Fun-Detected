@@ -21,7 +21,7 @@
 
     <mapTileProperties>
         <playerSpawn x="64" y="92"/>
-        <portal x="59" y="88" width="20" height="20"/>
+        <portal x="64" y="90" width="18" height="21"/>
 
         <collisions>
             <collision startX="0" startY="56" width="20" height="1"/>

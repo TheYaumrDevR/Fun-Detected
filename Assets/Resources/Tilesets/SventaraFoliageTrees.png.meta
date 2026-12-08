@@ -100,8 +100,8 @@ TextureImporter:
       name: SventaraFoliageTrees_0
       rect:
         serializedVersion: 2
-        x: 109
-        y: 971
+        x: 104
+        y: 972
         width: 52
         height: 52
       alignment: 0
@@ -122,8 +122,8 @@ TextureImporter:
       name: SventaraFoliageTrees_1
       rect:
         serializedVersion: 2
-        x: 163
-        y: 971
+        x: 156
+        y: 972
         width: 52
         height: 52
       alignment: 0
@@ -144,8 +144,8 @@ TextureImporter:
       name: SventaraFoliageTrees_2
       rect:
         serializedVersion: 2
-        x: 487
-        y: 971
+        x: 468
+        y: 972
         width: 52
         height: 52
       alignment: 0
@@ -166,8 +166,8 @@ TextureImporter:
       name: SventaraFoliageTrees_3
       rect:
         serializedVersion: 2
-        x: 541
-        y: 971
+        x: 520
+        y: 972
         width: 52
         height: 52
       alignment: 0
@@ -188,8 +188,8 @@ TextureImporter:
       name: SventaraFoliageTrees_4
       rect:
         serializedVersion: 2
-        x: 55
-        y: 917
+        x: 52
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -210,8 +210,8 @@ TextureImporter:
       name: SventaraFoliageTrees_5
       rect:
         serializedVersion: 2
-        x: 109
-        y: 917
+        x: 104
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -232,8 +232,8 @@ TextureImporter:
       name: SventaraFoliageTrees_6
       rect:
         serializedVersion: 2
-        x: 163
-        y: 917
+        x: 156
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -254,8 +254,8 @@ TextureImporter:
       name: SventaraFoliageTrees_7
       rect:
         serializedVersion: 2
-        x: 217
-        y: 917
+        x: 208
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -276,8 +276,8 @@ TextureImporter:
       name: SventaraFoliageTrees_8
       rect:
         serializedVersion: 2
-        x: 433
-        y: 917
+        x: 416
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -298,8 +298,8 @@ TextureImporter:
       name: SventaraFoliageTrees_9
       rect:
         serializedVersion: 2
-        x: 487
-        y: 917
+        x: 468
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -320,8 +320,8 @@ TextureImporter:
       name: SventaraFoliageTrees_10
       rect:
         serializedVersion: 2
-        x: 541
-        y: 917
+        x: 520
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -342,8 +342,8 @@ TextureImporter:
       name: SventaraFoliageTrees_11
       rect:
         serializedVersion: 2
-        x: 595
-        y: 917
+        x: 572
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -364,8 +364,8 @@ TextureImporter:
       name: SventaraFoliageTrees_12
       rect:
         serializedVersion: 2
-        x: 757
-        y: 917
+        x: 780
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -386,8 +386,8 @@ TextureImporter:
       name: SventaraFoliageTrees_13
       rect:
         serializedVersion: 2
-        x: 811
-        y: 917
+        x: 832
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -408,8 +408,8 @@ TextureImporter:
       name: SventaraFoliageTrees_14
       rect:
         serializedVersion: 2
-        x: 865
-        y: 917
+        x: 884
+        y: 920
         width: 52
         height: 52
       alignment: 0
@@ -430,8 +430,8 @@ TextureImporter:
       name: SventaraFoliageTrees_15
       rect:
         serializedVersion: 2
-        x: 55
-        y: 863
+        x: 52
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -452,8 +452,8 @@ TextureImporter:
       name: SventaraFoliageTrees_16
       rect:
         serializedVersion: 2
-        x: 109
-        y: 863
+        x: 104
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -474,8 +474,8 @@ TextureImporter:
       name: SventaraFoliageTrees_17
       rect:
         serializedVersion: 2
-        x: 163
-        y: 863
+        x: 156
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -496,8 +496,8 @@ TextureImporter:
       name: SventaraFoliageTrees_18
       rect:
         serializedVersion: 2
-        x: 217
-        y: 863
+        x: 208
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -518,8 +518,8 @@ TextureImporter:
       name: SventaraFoliageTrees_19
       rect:
         serializedVersion: 2
-        x: 433
-        y: 863
+        x: 416
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -540,8 +540,8 @@ TextureImporter:
       name: SventaraFoliageTrees_20
       rect:
         serializedVersion: 2
-        x: 487
-        y: 863
+        x: 468
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -562,8 +562,8 @@ TextureImporter:
       name: SventaraFoliageTrees_21
       rect:
         serializedVersion: 2
-        x: 541
-        y: 863
+        x: 520
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -584,8 +584,8 @@ TextureImporter:
       name: SventaraFoliageTrees_22
       rect:
         serializedVersion: 2
-        x: 595
-        y: 863
+        x: 572
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -606,8 +606,8 @@ TextureImporter:
       name: SventaraFoliageTrees_23
       rect:
         serializedVersion: 2
-        x: 757
-        y: 863
+        x: 780
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -628,8 +628,8 @@ TextureImporter:
       name: SventaraFoliageTrees_24
       rect:
         serializedVersion: 2
-        x: 811
-        y: 863
+        x: 832
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -650,8 +650,8 @@ TextureImporter:
       name: SventaraFoliageTrees_25
       rect:
         serializedVersion: 2
-        x: 865
-        y: 863
+        x: 884
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -672,8 +672,8 @@ TextureImporter:
       name: SventaraFoliageTrees_26
       rect:
         serializedVersion: 2
-        x: 919
-        y: 863
+        x: 936
+        y: 868
         width: 52
         height: 52
       alignment: 0
@@ -694,8 +694,8 @@ TextureImporter:
       name: SventaraFoliageTrees_27
       rect:
         serializedVersion: 2
-        x: 55
-        y: 809
+        x: 52
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -716,8 +716,8 @@ TextureImporter:
       name: SventaraFoliageTrees_28
       rect:
         serializedVersion: 2
-        x: 109
-        y: 809
+        x: 104
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -738,8 +738,8 @@ TextureImporter:
       name: SventaraFoliageTrees_29
       rect:
         serializedVersion: 2
-        x: 163
-        y: 809
+        x: 156
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -760,8 +760,8 @@ TextureImporter:
       name: SventaraFoliageTrees_30
       rect:
         serializedVersion: 2
-        x: 217
-        y: 809
+        x: 208
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -782,8 +782,8 @@ TextureImporter:
       name: SventaraFoliageTrees_31
       rect:
         serializedVersion: 2
-        x: 271
-        y: 809
+        x: 260
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -804,8 +804,8 @@ TextureImporter:
       name: SventaraFoliageTrees_32
       rect:
         serializedVersion: 2
-        x: 433
-        y: 809
+        x: 416
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -826,8 +826,8 @@ TextureImporter:
       name: SventaraFoliageTrees_33
       rect:
         serializedVersion: 2
-        x: 487
-        y: 809
+        x: 468
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -848,8 +848,8 @@ TextureImporter:
       name: SventaraFoliageTrees_34
       rect:
         serializedVersion: 2
-        x: 541
-        y: 809
+        x: 520
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -870,8 +870,8 @@ TextureImporter:
       name: SventaraFoliageTrees_35
       rect:
         serializedVersion: 2
-        x: 595
-        y: 809
+        x: 572
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -892,8 +892,8 @@ TextureImporter:
       name: SventaraFoliageTrees_36
       rect:
         serializedVersion: 2
-        x: 649
-        y: 809
+        x: 624
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -914,8 +914,8 @@ TextureImporter:
       name: SventaraFoliageTrees_37
       rect:
         serializedVersion: 2
-        x: 757
-        y: 809
+        x: 780
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -936,8 +936,8 @@ TextureImporter:
       name: SventaraFoliageTrees_38
       rect:
         serializedVersion: 2
-        x: 811
-        y: 809
+        x: 832
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -958,8 +958,8 @@ TextureImporter:
       name: SventaraFoliageTrees_39
       rect:
         serializedVersion: 2
-        x: 865
-        y: 809
+        x: 884
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -980,8 +980,8 @@ TextureImporter:
       name: SventaraFoliageTrees_40
       rect:
         serializedVersion: 2
-        x: 919
-        y: 809
+        x: 936
+        y: 816
         width: 52
         height: 52
       alignment: 0
@@ -1002,8 +1002,8 @@ TextureImporter:
       name: SventaraFoliageTrees_41
       rect:
         serializedVersion: 2
-        x: 1
-        y: 755
+        x: 0
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1024,8 +1024,8 @@ TextureImporter:
       name: SventaraFoliageTrees_42
       rect:
         serializedVersion: 2
-        x: 55
-        y: 755
+        x: 52
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1046,8 +1046,8 @@ TextureImporter:
       name: SventaraFoliageTrees_43
       rect:
         serializedVersion: 2
-        x: 109
-        y: 755
+        x: 104
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1068,8 +1068,8 @@ TextureImporter:
       name: SventaraFoliageTrees_44
       rect:
         serializedVersion: 2
-        x: 163
-        y: 755
+        x: 156
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1090,8 +1090,8 @@ TextureImporter:
       name: SventaraFoliageTrees_45
       rect:
         serializedVersion: 2
-        x: 217
-        y: 755
+        x: 208
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1112,8 +1112,8 @@ TextureImporter:
       name: SventaraFoliageTrees_46
       rect:
         serializedVersion: 2
-        x: 271
-        y: 755
+        x: 260
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1134,8 +1134,8 @@ TextureImporter:
       name: SventaraFoliageTrees_47
       rect:
         serializedVersion: 2
-        x: 325
-        y: 755
+        x: 312
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1156,8 +1156,8 @@ TextureImporter:
       name: SventaraFoliageTrees_48
       rect:
         serializedVersion: 2
-        x: 379
-        y: 755
+        x: 364
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1178,8 +1178,8 @@ TextureImporter:
       name: SventaraFoliageTrees_49
       rect:
         serializedVersion: 2
-        x: 433
-        y: 755
+        x: 416
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1200,8 +1200,8 @@ TextureImporter:
       name: SventaraFoliageTrees_50
       rect:
         serializedVersion: 2
-        x: 487
-        y: 755
+        x: 468
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1222,8 +1222,8 @@ TextureImporter:
       name: SventaraFoliageTrees_51
       rect:
         serializedVersion: 2
-        x: 541
-        y: 755
+        x: 520
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1244,8 +1244,8 @@ TextureImporter:
       name: SventaraFoliageTrees_52
       rect:
         serializedVersion: 2
-        x: 595
-        y: 755
+        x: 572
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1266,8 +1266,8 @@ TextureImporter:
       name: SventaraFoliageTrees_53
       rect:
         serializedVersion: 2
-        x: 649
-        y: 755
+        x: 624
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1288,8 +1288,8 @@ TextureImporter:
       name: SventaraFoliageTrees_54
       rect:
         serializedVersion: 2
-        x: 703
-        y: 755
+        x: 676
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1310,8 +1310,8 @@ TextureImporter:
       name: SventaraFoliageTrees_55
       rect:
         serializedVersion: 2
-        x: 757
-        y: 755
+        x: 780
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1332,8 +1332,8 @@ TextureImporter:
       name: SventaraFoliageTrees_56
       rect:
         serializedVersion: 2
-        x: 811
-        y: 755
+        x: 832
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1354,8 +1354,8 @@ TextureImporter:
       name: SventaraFoliageTrees_57
       rect:
         serializedVersion: 2
-        x: 865
-        y: 755
+        x: 884
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1376,8 +1376,8 @@ TextureImporter:
       name: SventaraFoliageTrees_58
       rect:
         serializedVersion: 2
-        x: 919
-        y: 755
+        x: 936
+        y: 764
         width: 52
         height: 52
       alignment: 0
@@ -1398,8 +1398,8 @@ TextureImporter:
       name: SventaraFoliageTrees_59
       rect:
         serializedVersion: 2
-        x: 1
-        y: 701
+        x: 0
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1420,8 +1420,8 @@ TextureImporter:
       name: SventaraFoliageTrees_60
       rect:
         serializedVersion: 2
-        x: 55
-        y: 701
+        x: 52
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1442,8 +1442,8 @@ TextureImporter:
       name: SventaraFoliageTrees_61
       rect:
         serializedVersion: 2
-        x: 109
-        y: 701
+        x: 104
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1464,8 +1464,8 @@ TextureImporter:
       name: SventaraFoliageTrees_62
       rect:
         serializedVersion: 2
-        x: 163
-        y: 701
+        x: 156
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1486,8 +1486,8 @@ TextureImporter:
       name: SventaraFoliageTrees_63
       rect:
         serializedVersion: 2
-        x: 217
-        y: 701
+        x: 208
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1508,8 +1508,8 @@ TextureImporter:
       name: SventaraFoliageTrees_64
       rect:
         serializedVersion: 2
-        x: 271
-        y: 701
+        x: 260
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1530,8 +1530,8 @@ TextureImporter:
       name: SventaraFoliageTrees_65
       rect:
         serializedVersion: 2
-        x: 325
-        y: 701
+        x: 312
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1552,8 +1552,8 @@ TextureImporter:
       name: SventaraFoliageTrees_66
       rect:
         serializedVersion: 2
-        x: 379
-        y: 701
+        x: 364
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1574,8 +1574,8 @@ TextureImporter:
       name: SventaraFoliageTrees_67
       rect:
         serializedVersion: 2
-        x: 433
-        y: 701
+        x: 416
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1596,8 +1596,8 @@ TextureImporter:
       name: SventaraFoliageTrees_68
       rect:
         serializedVersion: 2
-        x: 487
-        y: 701
+        x: 468
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1618,8 +1618,8 @@ TextureImporter:
       name: SventaraFoliageTrees_69
       rect:
         serializedVersion: 2
-        x: 541
-        y: 701
+        x: 520
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1640,8 +1640,8 @@ TextureImporter:
       name: SventaraFoliageTrees_70
       rect:
         serializedVersion: 2
-        x: 595
-        y: 701
+        x: 572
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1662,8 +1662,8 @@ TextureImporter:
       name: SventaraFoliageTrees_71
       rect:
         serializedVersion: 2
-        x: 649
-        y: 701
+        x: 624
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1684,8 +1684,8 @@ TextureImporter:
       name: SventaraFoliageTrees_72
       rect:
         serializedVersion: 2
-        x: 703
-        y: 701
+        x: 676
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1706,8 +1706,8 @@ TextureImporter:
       name: SventaraFoliageTrees_73
       rect:
         serializedVersion: 2
-        x: 757
-        y: 701
+        x: 728
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1728,8 +1728,8 @@ TextureImporter:
       name: SventaraFoliageTrees_74
       rect:
         serializedVersion: 2
-        x: 811
-        y: 701
+        x: 780
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1750,8 +1750,8 @@ TextureImporter:
       name: SventaraFoliageTrees_75
       rect:
         serializedVersion: 2
-        x: 865
-        y: 701
+        x: 832
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1772,8 +1772,8 @@ TextureImporter:
       name: SventaraFoliageTrees_76
       rect:
         serializedVersion: 2
-        x: 919
-        y: 701
+        x: 884
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1794,8 +1794,8 @@ TextureImporter:
       name: SventaraFoliageTrees_77
       rect:
         serializedVersion: 2
-        x: 1
-        y: 647
+        x: 936
+        y: 712
         width: 52
         height: 52
       alignment: 0
@@ -1816,8 +1816,8 @@ TextureImporter:
       name: SventaraFoliageTrees_78
       rect:
         serializedVersion: 2
-        x: 55
-        y: 647
+        x: 0
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1838,8 +1838,8 @@ TextureImporter:
       name: SventaraFoliageTrees_79
       rect:
         serializedVersion: 2
-        x: 109
-        y: 647
+        x: 52
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1860,8 +1860,8 @@ TextureImporter:
       name: SventaraFoliageTrees_80
       rect:
         serializedVersion: 2
-        x: 163
-        y: 647
+        x: 104
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1882,8 +1882,8 @@ TextureImporter:
       name: SventaraFoliageTrees_81
       rect:
         serializedVersion: 2
-        x: 217
-        y: 647
+        x: 156
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1904,8 +1904,8 @@ TextureImporter:
       name: SventaraFoliageTrees_82
       rect:
         serializedVersion: 2
-        x: 271
-        y: 647
+        x: 208
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1926,8 +1926,8 @@ TextureImporter:
       name: SventaraFoliageTrees_83
       rect:
         serializedVersion: 2
-        x: 379
-        y: 647
+        x: 260
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1948,8 +1948,8 @@ TextureImporter:
       name: SventaraFoliageTrees_84
       rect:
         serializedVersion: 2
-        x: 433
-        y: 647
+        x: 364
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1970,8 +1970,8 @@ TextureImporter:
       name: SventaraFoliageTrees_85
       rect:
         serializedVersion: 2
-        x: 487
-        y: 647
+        x: 416
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -1992,8 +1992,8 @@ TextureImporter:
       name: SventaraFoliageTrees_86
       rect:
         serializedVersion: 2
-        x: 541
-        y: 647
+        x: 468
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -2014,8 +2014,8 @@ TextureImporter:
       name: SventaraFoliageTrees_87
       rect:
         serializedVersion: 2
-        x: 595
-        y: 647
+        x: 520
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -2036,8 +2036,8 @@ TextureImporter:
       name: SventaraFoliageTrees_88
       rect:
         serializedVersion: 2
-        x: 649
-        y: 647
+        x: 572
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -2058,8 +2058,8 @@ TextureImporter:
       name: SventaraFoliageTrees_89
       rect:
         serializedVersion: 2
-        x: 811
-        y: 647
+        x: 624
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -2080,8 +2080,8 @@ TextureImporter:
       name: SventaraFoliageTrees_90
       rect:
         serializedVersion: 2
-        x: 865
-        y: 647
+        x: 832
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -2102,8 +2102,8 @@ TextureImporter:
       name: SventaraFoliageTrees_91
       rect:
         serializedVersion: 2
-        x: 919
-        y: 647
+        x: 884
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -2124,8 +2124,8 @@ TextureImporter:
       name: SventaraFoliageTrees_92
       rect:
         serializedVersion: 2
-        x: 163
-        y: 593
+        x: 936
+        y: 660
         width: 52
         height: 52
       alignment: 0
@@ -2146,8 +2146,8 @@ TextureImporter:
       name: SventaraFoliageTrees_93
       rect:
         serializedVersion: 2
-        x: 541
-        y: 593
+        x: 156
+        y: 608
         width: 52
         height: 52
       alignment: 0
@@ -2168,8 +2168,8 @@ TextureImporter:
       name: SventaraFoliageTrees_94
       rect:
         serializedVersion: 2
-        x: 865
-        y: 593
+        x: 520
+        y: 608
         width: 52
         height: 52
       alignment: 0
@@ -2190,8 +2190,8 @@ TextureImporter:
       name: SventaraFoliageTrees_95
       rect:
         serializedVersion: 2
-        x: 163
-        y: 539
+        x: 884
+        y: 608
         width: 52
         height: 52
       alignment: 0
@@ -2212,8 +2212,8 @@ TextureImporter:
       name: SventaraFoliageTrees_96
       rect:
         serializedVersion: 2
-        x: 541
-        y: 539
+        x: 156
+        y: 556
         width: 52
         height: 52
       alignment: 0
@@ -2234,8 +2234,8 @@ TextureImporter:
       name: SventaraFoliageTrees_97
       rect:
         serializedVersion: 2
-        x: 865
-        y: 539
+        x: 520
+        y: 556
         width: 52
         height: 52
       alignment: 0
@@ -2256,8 +2256,8 @@ TextureImporter:
       name: SventaraFoliageTrees_98
       rect:
         serializedVersion: 2
-        x: 55
-        y: 485
+        x: 884
+        y: 556
         width: 52
         height: 52
       alignment: 0
@@ -2278,8 +2278,8 @@ TextureImporter:
       name: SventaraFoliageTrees_99
       rect:
         serializedVersion: 2
-        x: 109
-        y: 485
+        x: 52
+        y: 504
         width: 52
         height: 52
       alignment: 0
@@ -2300,8 +2300,8 @@ TextureImporter:
       name: SventaraFoliageTrees_100
       rect:
         serializedVersion: 2
-        x: 163
-        y: 485
+        x: 104
+        y: 504
         width: 52
         height: 52
       alignment: 0
@@ -2322,8 +2322,8 @@ TextureImporter:
       name: SventaraFoliageTrees_101
       rect:
         serializedVersion: 2
-        x: 109
-        y: 431
+        x: 156
+        y: 504
         width: 52
         height: 52
       alignment: 0
@@ -2344,8 +2344,8 @@ TextureImporter:
       name: SventaraFoliageTrees_102
       rect:
         serializedVersion: 2
-        x: 163
-        y: 431
+        x: 104
+        y: 452
         width: 52
         height: 52
       alignment: 0
@@ -2366,8 +2366,8 @@ TextureImporter:
       name: SventaraFoliageTrees_103
       rect:
         serializedVersion: 2
-        x: 217
-        y: 431
+        x: 156
+        y: 452
         width: 52
         height: 52
       alignment: 0
@@ -2388,8 +2388,8 @@ TextureImporter:
       name: SventaraFoliageTrees_104
       rect:
         serializedVersion: 2
-        x: 55
-        y: 377
+        x: 208
+        y: 452
         width: 52
         height: 52
       alignment: 0
@@ -2410,8 +2410,8 @@ TextureImporter:
       name: SventaraFoliageTrees_105
       rect:
         serializedVersion: 2
-        x: 109
-        y: 377
+        x: 52
+        y: 400
         width: 52
         height: 52
       alignment: 0
@@ -2432,8 +2432,8 @@ TextureImporter:
       name: SventaraFoliageTrees_106
       rect:
         serializedVersion: 2
-        x: 163
-        y: 377
+        x: 104
+        y: 400
         width: 52
         height: 52
       alignment: 0
@@ -2454,8 +2454,8 @@ TextureImporter:
       name: SventaraFoliageTrees_107
       rect:
         serializedVersion: 2
-        x: 217
-        y: 377
+        x: 156
+        y: 400
         width: 52
         height: 52
       alignment: 0
@@ -2476,8 +2476,8 @@ TextureImporter:
       name: SventaraFoliageTrees_108
       rect:
         serializedVersion: 2
-        x: 109
-        y: 323
+        x: 208
+        y: 400
         width: 52
         height: 52
       alignment: 0
@@ -2498,8 +2498,8 @@ TextureImporter:
       name: SventaraFoliageTrees_109
       rect:
         serializedVersion: 2
-        x: 163
-        y: 323
+        x: 104
+        y: 348
         width: 52
         height: 52
       alignment: 0
@@ -2520,8 +2520,8 @@ TextureImporter:
       name: SventaraFoliageTrees_110
       rect:
         serializedVersion: 2
-        x: 217
-        y: 323
+        x: 156
+        y: 348
         width: 52
         height: 52
       alignment: 0
@@ -2542,8 +2542,8 @@ TextureImporter:
       name: SventaraFoliageTrees_111
       rect:
         serializedVersion: 2
-        x: 271
-        y: 323
+        x: 208
+        y: 348
         width: 52
         height: 52
       alignment: 0
@@ -2564,8 +2564,8 @@ TextureImporter:
       name: SventaraFoliageTrees_112
       rect:
         serializedVersion: 2
-        x: 55
-        y: 269
+        x: 260
+        y: 348
         width: 52
         height: 52
       alignment: 0
@@ -2586,8 +2586,8 @@ TextureImporter:
       name: SventaraFoliageTrees_113
       rect:
         serializedVersion: 2
-        x: 109
-        y: 269
+        x: 52
+        y: 296
         width: 52
         height: 52
       alignment: 0
@@ -2608,8 +2608,8 @@ TextureImporter:
       name: SventaraFoliageTrees_114
       rect:
         serializedVersion: 2
-        x: 163
-        y: 269
+        x: 104
+        y: 296
         width: 52
         height: 52
       alignment: 0
@@ -2630,8 +2630,8 @@ TextureImporter:
       name: SventaraFoliageTrees_115
       rect:
         serializedVersion: 2
-        x: 217
-        y: 269
+        x: 156
+        y: 296
         width: 52
         height: 52
       alignment: 0
@@ -2652,8 +2652,8 @@ TextureImporter:
       name: SventaraFoliageTrees_116
       rect:
         serializedVersion: 2
-        x: 271
-        y: 269
+        x: 208
+        y: 296
         width: 52
         height: 52
       alignment: 0
@@ -2674,8 +2674,8 @@ TextureImporter:
       name: SventaraFoliageTrees_117
       rect:
         serializedVersion: 2
-        x: 163
-        y: 215
+        x: 260
+        y: 296
         width: 52
         height: 52
       alignment: 0
@@ -2696,8 +2696,8 @@ TextureImporter:
       name: SventaraFoliageTrees_118
       rect:
         serializedVersion: 2
-        x: 217
-        y: 215
+        x: 156
+        y: 244
         width: 52
         height: 52
       alignment: 0
@@ -2718,8 +2718,8 @@ TextureImporter:
       name: SventaraFoliageTrees_119
       rect:
         serializedVersion: 2
-        x: 163
-        y: 161
+        x: 208
+        y: 244
         width: 52
         height: 52
       alignment: 0
@@ -2740,8 +2740,8 @@ TextureImporter:
       name: SventaraFoliageTrees_120
       rect:
         serializedVersion: 2
-        x: 163
-        y: 107
+        x: 156
+        y: 192
         width: 52
         height: 52
       alignment: 0
@@ -2754,6 +2754,28 @@ TextureImporter:
       bones: []
       spriteID: 1cc43837499d89b42b7b8f2b84bff244
       internalID: -659982077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SventaraFoliageTrees_121
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 140
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dedad59a9ff1e4849b5e66169a234f0b
+      internalID: -564902820
       vertices: []
       indices: 
       edges: []
@@ -2798,6 +2820,7 @@ TextureImporter:
       SventaraFoliageTrees_119: 997241626
       SventaraFoliageTrees_12: -662985304
       SventaraFoliageTrees_120: -659982077
+      SventaraFoliageTrees_121: -564902820
       SventaraFoliageTrees_13: -1222201724
       SventaraFoliageTrees_14: -1521814714
       SventaraFoliageTrees_15: -599373356
