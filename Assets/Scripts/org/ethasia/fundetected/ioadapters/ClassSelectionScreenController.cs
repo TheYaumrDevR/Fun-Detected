@@ -17,37 +17,37 @@ namespace Org.Ethasia.Fundetected.Ioadapters
 
         public void OnBattleMageSelected()
         {
-            SceneManager.LoadScene("Hill");
+            SceneManager.LoadScene("MainGame");
             startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.BATTLE_MAGE);
         }
 
         public void OnJockSelected()
         {
-            SceneManager.LoadScene("Hill");
+            SceneManager.LoadScene("MainGame");
             startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.JOCK);
         }
 
         public void OnDuelistSelected()
         {
-            SceneManager.LoadScene("Hill");
+            SceneManager.LoadScene("MainGame");
             startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.DUELIST);
         }
 
         public void OnZoomerSelected()
         {
-            SceneManager.LoadScene("Hill");
+            SceneManager.LoadScene("MainGame");
             startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.ZOOMER);
         }
 
         public void OnCuckSelected()
         {
-            SceneManager.LoadScene("Hill");
+            SceneManager.LoadScene("MainGame");
             startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.CUCK);
         }
 
         public void OnMagicianSelected()
         {
-            SceneManager.LoadScene("Hill");
+            SceneManager.LoadScene("MainGame");
             startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.MAGICIAN);
         }
     }
