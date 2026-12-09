@@ -1,0 +1,11 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
+    
+    <fund:FunDetectedWindow name="base-window" title-key="title-screen-main-menu-title" hide-close-button="true" class="main-menu-window">
+        <engine:VisualElement name="main-menu-panel" class="main-menu-panel">
+            <fund:FunDetectedButton name="new-character-button" label-key="main-menu-new-character-button-label" class="fundetected-button main-menu-button" />
+            <fund:FunDetectedButton name="load-character-button" label-key="main-menu-load-character-button-label" class="fundetected-button main-menu-button" />
+            <fund:FunDetectedButton name="quit-button" label-key="main-menu-quit-button-label" class="fundetected-button fundetected-button-danger main-menu-button" />
+        </engine:VisualElement>
+    </fund:FunDetectedWindow>
+</engine:UXML>
