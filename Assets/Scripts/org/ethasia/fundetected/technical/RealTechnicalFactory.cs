@@ -179,7 +179,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
         public override ITitleScreenMainMenu GetTitleScreenMainMenuInstance()
         {
-            return null;
+            return TitleScreenController.GetInstance().TitleScreenMainMenu;
         }
 
         public override ISceneLoader CreateSceneLoader()

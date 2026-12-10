@@ -3,8 +3,10 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:engine="UnityEngine.UIElements"
     xmlns:editor="UnityEditor.UIElements"
+    xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit"
     xsi:noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd"
 >
     <Style src="MainMenu.uss" />
     
+    <fund:TitleScreenMainMenu name="main-menu" />
 </engine:UXML>
