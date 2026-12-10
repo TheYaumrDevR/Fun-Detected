@@ -41,5 +41,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
         public abstract IJsonSerializer GetJsonSerializerInstance();    
         public abstract IMainMenuWindow GetMainMenuWindowInstance();
         public abstract IApplicationQuitAction CreateApplicationQuitAction();
+        public abstract ITitleScreenMainMenu GetTitleScreenMainMenuInstance();
+        public abstract ISceneLoader CreateSceneLoader();
     }
 }

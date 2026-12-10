@@ -140,5 +140,15 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
         {
             return mainMenuWindowMock;
         }
+
+        public override ITitleScreenMainMenu GetTitleScreenMainMenuInstance()
+        {
+            return null;
+        }
+
+        public override ISceneLoader CreateSceneLoader()
+        {
+            return null;
+        }
     }
 }

@@ -176,5 +176,15 @@ namespace Org.Ethasia.Fundetected.Technical
         {
             return new UnityWindowsApplicationQuitAction();
         }
+
+        public override ITitleScreenMainMenu GetTitleScreenMainMenuInstance()
+        {
+            return null;
+        }
+
+        public override ISceneLoader CreateSceneLoader()
+        {
+            return new SceneLoader();
+        }
     }
 }
