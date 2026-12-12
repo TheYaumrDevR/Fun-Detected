@@ -1,5 +1,6 @@
 <engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/TitleScreenMainMenu.uss?fileID=7433441132597879392&amp;guid=2e8c0785eef9a4844beb43e2387a93f3&amp;type=3#TitleScreenMainMenu" />
     
     <fund:FunDetectedWindow name="base-window" title-key="title-screen-main-menu-title" hide-close-button="true" class="main-menu-window">
         <engine:VisualElement name="main-menu-panel" class="main-menu-panel">

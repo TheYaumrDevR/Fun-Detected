@@ -7,6 +7,9 @@
     xsi:noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd"
 >
     <Style src="MainMenu.uss" />
-    
-    <fund:TitleScreenMainMenu name="main-menu" />
+
+    <engine:VisualElement name="title-screen-group" class="title-screen-group">
+        <engine:Label name="title-screen-game-title" text="Fun Detected - the BARPG" class="title-screen-game-title" />
+        <fund:TitleScreenMainMenu name="main-menu" />
+    </engine:VisualElement>
 </engine:UXML>

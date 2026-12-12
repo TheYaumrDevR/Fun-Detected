@@ -1,0 +1,14 @@
+.main-menu-window {
+    width: 400px;
+}
+
+.main-menu-panel {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px;
+}
+
+.main-menu-button {
+    margin-bottom: 12px;
+    height: 48px;
+}
