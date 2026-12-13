@@ -3,6 +3,8 @@
     
     <fund:FunDetectedWindow name="base-window" title-key="singleplayer-character-creation-title" hide-close-button="true" class="character-creation-window">
         <engine:VisualElement name="character-creation-bar" class="character-creation-bar" />
-        <engine:VisualElement name="character-creation-content" class="character-creation-content" />
+        <engine:VisualElement name="character-creation-content" class="character-creation-content">
+            <fund:ClassSelectionPanel name="ClassSelectionPanel" class="character-creation-class-selection" />
+        </engine:VisualElement>
     </fund:FunDetectedWindow>
 </engine:UXML>

@@ -49,6 +49,13 @@ namespace Org.Ethasia.Fundetected.Technical
             { "character-creation-class-description-title", "Class Description" },
             { "character-creation-character-name", "Character Name" },
 
+            { "class-name-jock", "Jock" },
+            { "class-name-duelist", "Duelist" },
+            { "class-name-battlemage", "Battlemage" },
+            { "class-name-zoomer", "Zoomer" },
+            { "class-name-magician", "Magician" },
+            { "class-name-cuck", "Cuck" },
+
             { "class-description-jock", "Jock has a big ego. He used to bully cucks in school. Skipped every lecture, never skipped leg day. The Jock solves problems by hitting them very hard in melee, and his bulging health pool lets him shrug off whatever hits back." },
             { "class-description-duelist", "Part athlete, part show-off. The Duelist combines solid melee damage with sharp accuracy and nimble evasion, landing clean strikes while making opponents look foolish." },
             { "class-description-zoomer", "Attention span of a hummingbird, reflexes to match. The Zoomer is nearly impossible to pin down and rarely misses, dodging attacks with ease, as long as nothing actually connects." },

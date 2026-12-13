@@ -22,4 +22,11 @@
 
 .character-creation-content {
     flex-grow: 1;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.character-creation-class-selection {
+    margin-top: 18px;
+    margin-left: 17px;
 }

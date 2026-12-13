@@ -1,0 +1,54 @@
+.class-selection-panel {
+    width: 244px;
+    height: 327px;
+    flex-shrink: 0;
+    flex-grow: 0;
+    flex-direction: column;
+    background-color: #1f1f1f;
+    border-width: 3px;
+    border-color: #40403e;
+    padding-left: 11px;
+    padding-right: 11px;
+    padding-top: 0;
+    padding-bottom: 9px;
+}
+
+.class-selection-title {
+    height: 36px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+}
+
+.class-selection-divider {
+    width: 218px;
+    height: 3px;
+    flex-shrink: 0;
+    align-self: center;
+    background-color: #40403e;
+}
+
+.class-selection-buttons {
+    flex-direction: column;
+    margin-top: 9px;
+}
+
+.class-selection-button {
+    height: 39px;
+    flex-shrink: 0;
+    margin: 0 0 6px 0;
+}
+
+.class-selection-button-last {
+    margin-bottom: 0;
+}
+
+.fundetected-button.class-selection-button-selected,
+.fundetected-button.class-selection-button-selected:hover,
+.fundetected-button.class-selection-button-selected:active {
+    background-color: #5d6c7f;
+    border-color: #fcfdfe;
+}

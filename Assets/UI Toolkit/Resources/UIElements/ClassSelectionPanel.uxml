@@ -1,0 +1,17 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/ClassSelectionPanel.uss?fileID=7433441132597879392&amp;guid=0e840281e1a4bf94fa1130b706d874a4&amp;type=3#ClassSelectionPanel" />
+    
+    <engine:VisualElement name="class-selection-container" class="class-selection-panel">
+        <fund:FunDetectedLabel name="class-selection-title" label-key="character-creation-choose-class-title" class="class-selection-title" />
+        <engine:VisualElement name="class-selection-divider" class="class-selection-divider" />
+        <engine:VisualElement name="class-selection-buttons" class="class-selection-buttons">
+            <fund:FunDetectedButton name="jock-button" label-key="class-name-jock" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="duelist-button" label-key="class-name-duelist" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="zoomer-button" label-key="class-name-zoomer" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="cuck-button" label-key="class-name-cuck" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="magician-button" label-key="class-name-magician" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="battlemage-button" label-key="class-name-battlemage" class="fundetected-button class-selection-button class-selection-button-last" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

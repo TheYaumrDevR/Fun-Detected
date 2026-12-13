@@ -21,8 +21,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
                 if (!string.IsNullOrEmpty(value))
                 {
-                    var localizationGateway = new DictionaryBasedLocalizationGateway();
-                    text = localizationGateway.GetLocalizedString(value);
+                    text = LocalizedTextProvider.GetText(value);
                 }
             }
         }
