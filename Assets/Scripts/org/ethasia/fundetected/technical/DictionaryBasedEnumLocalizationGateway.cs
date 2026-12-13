@@ -35,7 +35,13 @@ namespace Org.Ethasia.Fundetected.Technical
             { "GLYPH", "Glyph" },
             { "LIFE_POTION", "Life Potion" },
             { "MANA_POTION", "Mana Potion" },
-            { "ENHANCING_POTION", "Enhancing Potion" }
+            { "ENHANCING_POTION", "Enhancing Potion" },
+            { "JOCK", "Jock" },
+            { "DUELIST", "Duelist" },
+            { "BATTLE_MAGE", "Battlemage" },
+            { "ZOOMER", "Zoomer" },
+            { "MAGICIAN", "Magician" },
+            { "CUCK", "Cuck" }
         };
 
         public string GetLocalizedEnumString<T>(T enumValue) where T : Enum

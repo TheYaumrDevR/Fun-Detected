@@ -1,0 +1,8 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationWindowStyle.uss?fileID=7433441132597879392&amp;guid=3d216dda656cfa94aac04d9697258838&amp;type=3#CharacterCreationWindowStyle" />
+    
+    <fund:FunDetectedWindow name="base-window" title-key="singleplayer-character-creation-title" hide-close-button="true" class="character-creation-window">
+        <engine:VisualElement name="character-creation-bar" class="character-creation-bar" />
+        <engine:VisualElement name="character-creation-content" class="character-creation-content" />
+    </fund:FunDetectedWindow>
+</engine:UXML>

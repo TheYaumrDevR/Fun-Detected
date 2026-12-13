@@ -10,24 +10,30 @@ namespace Org.Ethasia.Fundetected.Technical
         private Dictionary<string, string> localizedStrings = new Dictionary<string, string>
         {
             { "inventory-window-title", "Inventory" },
+
             { "main-menu-window-title", "Game Menu" },
             { "main-menu-save-button-label", "Save" },
             { "main-menu-quit-button-label", "Quit" },
             { "title-screen-main-menu-title", "Main Menu" },
             { "main-menu-new-character-button-label", "New Character" },
             { "main-menu-load-character-button-label", "Select Character" },
+
             { "confirmation-dialog-no-button-label", "No" },
             { "confirmation-dialog-yes-button-label", "Yes" },
+
             { "death-screen-title", "You have died" },
             { "death-screen-continue-hint", "Press Esc to continue" },
             { "death-screen-continue-hint-hc", "Press Esc to return to the main menu" },
             { "death-screen-loss-hint", "Death takes its toll of {0} experience points" },
             { "death-screen-loss-hint-hc", "The afterlife permanently claims your character" },
             { "death-screen-hc-remembrance-text", "Your fellow mercenaries will remember your deeds" },
+
             { "quit-game-confirmation-title", "Quit Game?" },
             { "quit-game-confirmation-text", "Are you sure you want to quit the game? All unsaved progress will be lost." },
+            
             { "save-game-confirmation-title", "Save Game" },
             { "save-game-confirmation-text", "Saving the game will overwrite your last save. Are you sure?" },
+            
             { "weapon-tooltip-phys-dam", "Physical Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-spell-dam", "Spell Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-crit-chance", "Critical Strike Chance: <b>{0}%</b>" },
@@ -36,6 +42,19 @@ namespace Org.Ethasia.Fundetected.Technical
             { "armor-tooltip-movement-speed", "Movement Speed: <b>{0}%</b>" },
             { "life-potion-tooltip-heal-value", "Recovers <b>{0}</b> Life on Use" },
             { "life-potion-tooltip-usages", "Maximum Usages: <b>{0}</b>" },
+
+            { "singleplayer-character-creation-title", "New singleplayer mercenary" },
+            { "character-creation-choose-class-title", "Choose Class" },
+            { "character-creation-stats-title", "Starting Stats" },
+            { "character-creation-class-description-title", "Class Description" },
+            { "character-creation-character-name", "Character Name" },
+
+            { "class-description-jock", "Jock has a big ego. He used to bully cucks in school. Skipped every lecture, never skipped leg day. The Jock solves problems by hitting them very hard in melee, and his bulging health pool lets him shrug off whatever hits back." },
+            { "class-description-duelist", "Part athlete, part show-off. The Duelist combines solid melee damage with sharp accuracy and nimble evasion, landing clean strikes while making opponents look foolish." },
+            { "class-description-zoomer", "Attention span of a hummingbird, reflexes to match. The Zoomer is nearly impossible to pin down and rarely misses, dodging attacks with ease, as long as nothing actually connects." },
+            { "class-description-cuck", "Used to be bullied by jocks in school. The Cuck slips away from danger, picks his moments with precision and has a respectable mana reserve built up from all that waiting." },
+            { "class-description-magician", "Frail of body, vast of mind. The Magician commands the deepest mana pool of any class and can keep casting long after others run dry, but one good punch is a serious problem." },
+            { "class-description-battlemage", "Why choose between a sword and a spell? The Battlemage wades into melee with sturdy health and hefty blows, backed by enough mana to make things explode when muscle isn't enough." },
 
             { "PlusStrengthAffix", "+{0} to Strength" },
             { "PlusAgilityAffix", "+{0} to Agility" },
