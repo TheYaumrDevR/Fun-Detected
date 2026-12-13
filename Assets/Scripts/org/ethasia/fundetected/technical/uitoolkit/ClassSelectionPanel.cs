@@ -18,6 +18,27 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
         public event Action<CharacterClasses> ClassSelected;
 
+        public CharacterClasses? SelectedClass
+        {
+            get
+            {
+                if (selectedButton == null)
+                {
+                    return null;
+                }
+
+                return classesByButton[selectedButton];
+            }
+        }
+
+        public bool HasSelection
+        {
+            get
+            {
+                return selectedButton != null;
+            }
+        }
+
         public ClassSelectionPanel()
         {
             var visualTree = Resources.Load<VisualTreeAsset>("UIElements/ClassSelectionPanel");

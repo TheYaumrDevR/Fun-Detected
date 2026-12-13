@@ -1,10 +1,15 @@
 <engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationWindowStyle.uss?fileID=7433441132597879392&amp;guid=3d216dda656cfa94aac04d9697258838&amp;type=3#CharacterCreationWindowStyle" />
-    
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
     <fund:FunDetectedWindow name="base-window" title-key="singleplayer-character-creation-title" hide-close-button="true" class="character-creation-window">
         <engine:VisualElement name="character-creation-bar" class="character-creation-bar" />
         <engine:VisualElement name="character-creation-content" class="character-creation-content">
-            <fund:ClassSelectionPanel name="ClassSelectionPanel" class="character-creation-class-selection" />
+            <engine:VisualElement name="character-creation-left-column" class="character-creation-left-column">
+                <fund:ClassSelectionPanel name="ClassSelectionPanel" />
+                <engine:VisualElement name="character-creation-confirm" class="character-creation-confirm">
+                    <fund:FunDetectedButton name="ok-button" label-key="ok-button-label" class="fundetected-button character-creation-ok-button" />
+                </engine:VisualElement>
+            </engine:VisualElement>
         </engine:VisualElement>
     </fund:FunDetectedWindow>
 </engine:UXML>

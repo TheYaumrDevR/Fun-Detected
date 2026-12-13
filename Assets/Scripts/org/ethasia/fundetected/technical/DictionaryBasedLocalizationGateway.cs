@@ -18,6 +18,7 @@ namespace Org.Ethasia.Fundetected.Technical
             { "main-menu-new-character-button-label", "New Character" },
             { "main-menu-load-character-button-label", "Select Character" },
 
+            { "ok-button-label", "OK" },
             { "confirmation-dialog-no-button-label", "No" },
             { "confirmation-dialog-yes-button-label", "Yes" },
 

@@ -26,7 +26,25 @@
     align-items: flex-start;
 }
 
-.character-creation-class-selection {
+.character-creation-left-column {
     margin-top: 18px;
     margin-left: 17px;
+    width: 244px;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.character-creation-confirm {
+    margin-top: 12px;
+    align-items: center;
+}
+
+.character-creation-ok-button {
+    width: 120px;
+    height: 39px;
+}
+
+.character-creation-ok-button:disabled {
+    opacity: 0.4;
 }

@@ -15,6 +15,31 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             startGameInteractor = new StartGameInteractor();
         }
 
+        public void OnClassConfirmed(CharacterClasses characterClass)
+        {
+            switch (characterClass)
+            {
+                case CharacterClasses.BATTLE_MAGE:
+                    OnBattleMageSelected();
+                    break;
+                case CharacterClasses.JOCK:
+                    OnJockSelected();
+                    break;
+                case CharacterClasses.DUELIST:
+                    OnDuelistSelected();
+                    break;
+                case CharacterClasses.ZOOMER:
+                    OnZoomerSelected();
+                    break;
+                case CharacterClasses.CUCK:
+                    OnCuckSelected();
+                    break;
+                case CharacterClasses.MAGICIAN:
+                    OnMagicianSelected();
+                    break;
+            }
+        }
+
         public void OnBattleMageSelected()
         {
             SceneManager.LoadScene("MainGame");
