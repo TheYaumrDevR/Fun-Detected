@@ -1,0 +1,41 @@
+.information-panel {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    flex-direction: column;
+    background-color: #1f1f1f;
+    border-width: 3px;
+    border-color: #40403e;
+    padding: 0;
+    overflow: hidden;
+}
+
+.information-panel-title {
+    height: 36px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+}
+
+.information-panel-divider {
+    height: 3px;
+    flex-shrink: 0;
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: #40403e;
+}
+
+.information-panel-text {
+    font-size: 16px;
+    flex-shrink: 1;
+    flex-grow: 1;
+    margin: 9px 11px 9px 11px;
+    padding: 0;
+    color: #ffffff;
+    white-space: normal;
+    -unity-text-align: upper-left;
+    overflow: hidden;
+}

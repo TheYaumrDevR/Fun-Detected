@@ -10,6 +10,7 @@
                     <fund:FunDetectedButton name="ok-button" label-key="ok-button-label" class="fundetected-button character-creation-ok-button" />
                 </engine:VisualElement>
             </engine:VisualElement>
+            <fund:InformationPanel name="class-description-panel" title-key="character-creation-class-description-title" class="character-creation-description-panel" />
         </engine:VisualElement>
     </fund:FunDetectedWindow>
 </engine:UXML>

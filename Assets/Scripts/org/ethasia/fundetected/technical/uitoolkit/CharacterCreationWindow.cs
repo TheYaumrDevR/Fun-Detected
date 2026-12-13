@@ -11,6 +11,16 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
     [UxmlElement]
     public partial class CharacterCreationWindow : FunDetectedWindowExtension
     {
+        private static readonly Dictionary<CharacterClasses, string> DESCRIPTION_KEYS_BY_CLASS = new Dictionary<CharacterClasses, string>
+        {
+            { CharacterClasses.JOCK, "class-description-jock" },
+            { CharacterClasses.DUELIST, "class-description-duelist" },
+            { CharacterClasses.ZOOMER, "class-description-zoomer" },
+            { CharacterClasses.CUCK, "class-description-cuck" },
+            { CharacterClasses.MAGICIAN, "class-description-magician" },
+            { CharacterClasses.BATTLE_MAGE, "class-description-battlemage" }
+        };
+
         public event Action<CharacterClasses> ClassConfirmed;
 
         protected override string GetBaseWindowName()
@@ -24,11 +34,17 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             visualTree.CloneTree(this);
 
             ClassSelectionPanel classSelectionPanel = this.Q<ClassSelectionPanel>("ClassSelectionPanel");
+            InformationPanel classDescriptionPanel = this.Q<InformationPanel>("class-description-panel");
             Button okButton = this.Q<Button>("ok-button");
 
             okButton.SetEnabled(classSelectionPanel.HasSelection);
+            classDescriptionPanel.Text = GetClassDescription(classSelectionPanel.SelectedClass);
 
-            classSelectionPanel.ClassSelected += characterClass => okButton.SetEnabled(true);
+            classSelectionPanel.ClassSelected += characterClass =>
+            {
+                okButton.SetEnabled(true);
+                classDescriptionPanel.Text = GetClassDescription(characterClass);
+            };
 
             okButton.clicked += () =>
             {
@@ -57,6 +73,17 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             }
 
             return result;
+        }
+
+        private static string GetClassDescription(CharacterClasses? characterClass)
+        {
+            if (!characterClass.HasValue
+                || !DESCRIPTION_KEYS_BY_CLASS.TryGetValue(characterClass.Value, out string key))
+            {
+                return string.Empty;
+            }
+
+            return LocalizedTextProvider.GetText(key);
         }
     }
 }

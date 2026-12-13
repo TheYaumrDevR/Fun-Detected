@@ -48,3 +48,15 @@
 .character-creation-ok-button:disabled {
     opacity: 0.4;
 }
+
+.character-creation-description-panel {
+    width: 244px;
+    height: 327px;
+    min-height: 327px;
+    max-height: 327px;
+    flex-shrink: 0;
+    flex-grow: 0;
+    margin-top: 18px;
+    margin-left: auto;
+    margin-right: 17px;
+}
