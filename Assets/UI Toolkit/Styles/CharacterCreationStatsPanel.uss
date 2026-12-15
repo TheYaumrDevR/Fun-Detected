@@ -1,0 +1,46 @@
+.stats-panel {
+    width: 244px;
+    height: 327px;
+    min-height: 327px;
+    max-height: 327px;
+    flex-shrink: 0;
+    flex-grow: 0;
+    flex-direction: column;
+    background-color: #1f1f1f;
+    border-width: 3px;
+    border-color: #40403e;
+    padding: 0;
+    overflow: hidden;
+}
+
+.stats-panel-title {
+    height: 36px;
+    flex-shrink: 0;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-size: 18px;
+    -unity-text-align: middle-center;
+}
+
+.stats-panel-divider {
+    width: 218px;
+    height: 3px;
+    flex-shrink: 0;
+    align-self: center;
+    background-color: #40403e;
+}
+
+.stats-panel-content {
+    flex-direction: column;
+    flex-grow: 1;
+    margin: 9px 11px 9px 11px;
+}
+
+.stats-panel-text {
+    margin: 0 0 8px 0;
+    padding: 0;
+    color: #ffffff;
+    font-size: 16px;
+    -unity-text-align: upper-left;
+}

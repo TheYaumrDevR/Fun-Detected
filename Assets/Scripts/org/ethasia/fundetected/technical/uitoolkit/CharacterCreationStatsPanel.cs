@@ -1,0 +1,62 @@
+using UnityEngine;
+using UnityEngine.UIElements;
+
+namespace Org.Ethasia.Fundetected.Technical.UIToolkit
+{
+    [UxmlElement]
+    public partial class CharacterCreationStatsPanel : VisualElement
+    {
+        private const string EMPTY_VALUE = "-";
+
+        private Label strengthLabel;
+        private Label agilityLabel;
+        private Label intelligenceLabel;
+        private Label maxLifeLabel;
+        private Label maxManaLabel;
+        private Label accuracyLabel;
+        private Label evasionLabel;
+
+        public CharacterCreationStatsPanel()
+        {
+            var visualTree = Resources.Load<VisualTreeAsset>("UIElements/CharacterCreationStatsPanel");
+            visualTree.CloneTree(this);
+
+            strengthLabel = this.Q<Label>("stats-strength");
+            agilityLabel = this.Q<Label>("stats-agility");
+            intelligenceLabel = this.Q<Label>("stats-intelligence");
+            maxLifeLabel = this.Q<Label>("stats-max-life");
+            maxManaLabel = this.Q<Label>("stats-max-mana");
+            accuracyLabel = this.Q<Label>("stats-accuracy");
+            evasionLabel = this.Q<Label>("stats-evasion");
+
+            Clear();
+        }
+
+        public void SetStats(int strength, int agility, int intelligence, int maxLife, int maxMana, int accuracy, int evasion)
+        {
+            Show(strengthLabel, "character-creation-stats-strength", strength.ToString());
+            Show(agilityLabel, "character-creation-stats-agility", agility.ToString());
+            Show(intelligenceLabel, "character-creation-stats-intelligence", intelligence.ToString());
+            Show(maxLifeLabel, "character-creation-stats-max-life", maxLife.ToString());
+            Show(maxManaLabel, "character-creation-stats-max-mana", maxMana.ToString());
+            Show(accuracyLabel, "character-creation-stats-accuracy", accuracy.ToString());
+            Show(evasionLabel, "character-creation-stats-evasion", evasion.ToString());
+        }
+
+        public void Clear()
+        {
+            Show(strengthLabel, "character-creation-stats-strength", EMPTY_VALUE);
+            Show(agilityLabel, "character-creation-stats-agility", EMPTY_VALUE);
+            Show(intelligenceLabel, "character-creation-stats-intelligence", EMPTY_VALUE);
+            Show(maxLifeLabel, "character-creation-stats-max-life", EMPTY_VALUE);
+            Show(maxManaLabel, "character-creation-stats-max-mana", EMPTY_VALUE);
+            Show(accuracyLabel, "character-creation-stats-accuracy", EMPTY_VALUE);
+            Show(evasionLabel, "character-creation-stats-evasion", EMPTY_VALUE);
+        }
+
+        private static void Show(Label label, string key, string value)
+        {
+            label.text = string.Format(LocalizedTextProvider.GetText(key), value);
+        }
+    }
+}

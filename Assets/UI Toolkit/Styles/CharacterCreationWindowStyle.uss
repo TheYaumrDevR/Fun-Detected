@@ -49,6 +49,12 @@
     opacity: 0.4;
 }
 
+.character-creation-stats-panel {
+    margin-top: 18px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .character-creation-description-panel {
     width: 244px;
     height: 327px;
