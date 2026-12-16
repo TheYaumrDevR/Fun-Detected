@@ -1,10 +1,11 @@
 <engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
     <Style src="project://database/Assets/UI%20Toolkit/Styles/ClassSelectionPanel.uss?fileID=7433441132597879392&amp;guid=0e840281e1a4bf94fa1130b706d874a4&amp;type=3#ClassSelectionPanel" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationPanelBase.uss?fileID=7433441132597879392&amp;guid=c9f3d49e2cbd6c34f866bd4b5151926a&amp;type=3#CharacterCreationPanelBase" />
     
-    <engine:VisualElement name="class-selection-container" class="class-selection-panel">
-        <fund:FunDetectedLabel name="class-selection-title" label-key="character-creation-choose-class-title" class="class-selection-title" />
-        <engine:VisualElement name="class-selection-divider" class="class-selection-divider" />
+    <engine:VisualElement name="class-selection-container" class="character-creation-panel-frame class-selection-panel">
+        <fund:FunDetectedLabel name="class-selection-title" label-key="character-creation-choose-class-title" class="character-creation-panel-title" />
+        <engine:VisualElement name="class-selection-divider" class="character-creation-panel-divider" />
         <engine:VisualElement name="class-selection-buttons" class="class-selection-buttons">
             <fund:FunDetectedButton name="jock-button" label-key="class-name-jock" class="fundetected-button class-selection-button" />
             <fund:FunDetectedButton name="duelist-button" label-key="class-name-duelist" class="fundetected-button class-selection-button" />

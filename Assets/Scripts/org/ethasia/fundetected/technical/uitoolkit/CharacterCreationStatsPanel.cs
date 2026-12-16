@@ -32,15 +32,15 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             Clear();
         }
 
-        public void SetStats(int strength, int agility, int intelligence, int maxLife, int maxMana, int accuracy, int evasion)
+        public void SetStats(AttributeStats attributes, ResourceStats resources, CombatStats combat)
         {
-            Show(strengthLabel, "character-creation-stats-strength", strength.ToString());
-            Show(agilityLabel, "character-creation-stats-agility", agility.ToString());
-            Show(intelligenceLabel, "character-creation-stats-intelligence", intelligence.ToString());
-            Show(maxLifeLabel, "character-creation-stats-max-life", maxLife.ToString());
-            Show(maxManaLabel, "character-creation-stats-max-mana", maxMana.ToString());
-            Show(accuracyLabel, "character-creation-stats-accuracy", accuracy.ToString());
-            Show(evasionLabel, "character-creation-stats-evasion", evasion.ToString());
+            Show(strengthLabel, "character-creation-stats-strength", attributes.Strength.ToString());
+            Show(agilityLabel, "character-creation-stats-agility", attributes.Agility.ToString());
+            Show(intelligenceLabel, "character-creation-stats-intelligence", attributes.Intelligence.ToString());
+            Show(maxLifeLabel, "character-creation-stats-max-life", resources.MaxLife.ToString());
+            Show(maxManaLabel, "character-creation-stats-max-mana", resources.MaxMana.ToString());
+            Show(accuracyLabel, "character-creation-stats-accuracy", combat.Accuracy.ToString());
+            Show(evasionLabel, "character-creation-stats-evasion", combat.Evasion.ToString());
         }
 
         public void Clear()

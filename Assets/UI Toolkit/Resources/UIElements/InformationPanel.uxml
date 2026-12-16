@@ -1,9 +1,10 @@
 <engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI%20Toolkit/Styles/InformationPanel.uss?fileID=7433441132597879392&amp;guid=72acc9f952e9d9747b0dcdcc6ac4e183&amp;type=3#InformationPanel" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationPanelBase.uss?fileID=7433441132597879392&amp;guid=c9f3d49e2cbd6c34f866bd4b5151926a&amp;type=3#CharacterCreationPanelBase" />
     
     <engine:VisualElement name="information-panel-container" class="information-panel">
-        <fund:FunDetectedLabel name="information-panel-title" class="information-panel-title" />
-        <engine:VisualElement name="information-panel-divider" class="information-panel-divider" />
+        <fund:FunDetectedLabel name="information-panel-title" class="character-creation-panel-title" />
+        <engine:VisualElement name="information-panel-divider" class="character-creation-panel-divider" />
         <engine:Label name="information-panel-text" class="information-panel-text" />
     </engine:VisualElement>
 </engine:UXML>

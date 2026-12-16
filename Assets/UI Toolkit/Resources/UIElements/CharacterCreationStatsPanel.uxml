@@ -1,8 +1,10 @@
 <engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationStatsPanel.uss?fileID=7433441132597879392&amp;guid=cedbf64565fa16141bfee9363d54766b&amp;type=3#CharacterCreationStatsPanel" />
-    <engine:VisualElement name="stats-panel-container" class="stats-panel">
-        <fund:FunDetectedLabel name="stats-panel-title" label-key="character-creation-stats-title" class="stats-panel-title" />
-        <engine:VisualElement name="stats-panel-divider" class="stats-panel-divider" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationPanelBase.uss?fileID=7433441132597879392&amp;guid=c9f3d49e2cbd6c34f866bd4b5151926a&amp;type=3#CharacterCreationPanelBase" />
+    
+    <engine:VisualElement name="stats-panel-container" class="character-creation-panel-frame">
+        <fund:FunDetectedLabel name="stats-panel-title" label-key="character-creation-stats-title" class="character-creation-panel-title" />
+        <engine:VisualElement name="stats-panel-divider" class="character-creation-panel-divider" />
         <engine:VisualElement name="stats-panel-content" class="stats-panel-content">
             <engine:Label name="stats-strength" class="stats-panel-text" />
             <engine:Label name="stats-agility" class="stats-panel-text" />
