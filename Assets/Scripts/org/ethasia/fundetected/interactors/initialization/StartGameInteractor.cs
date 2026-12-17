@@ -44,38 +44,15 @@ namespace Org.Ethasia.Fundetected.Interactors.Initialization
 
         private CharacterCreationMasterData CreateCharacterCreationMasterDataFromSelectedCharacterTraits(CharacterClasses characterClass)
         {
-            CharacterClassMasterData characterClassMasterData = CreateCharacterMasterDataBasedOnCharacterClass(characterClass);
             MeleeHitArcMasterData meleeHitArcMasterData = CreateMeleeHitArcMasterDataBasedOnCharacterBodyType();
             BoundingBoxMasterData playerBoundingBoxMasterData = CreatePlayerBoundingBoxMasterDataBasedOnCharacterBodyType();
 
             return new CharacterCreationMasterData
             {
-                CharacterClassMasterData = characterClassMasterData,
                 MeleeHitArcMasterData = meleeHitArcMasterData,
                 BoundingBoxMasterData = playerBoundingBoxMasterData
             };
         }          
-
-        private CharacterClassMasterData CreateCharacterMasterDataBasedOnCharacterClass(CharacterClasses characterClass)
-        {
-            switch (characterClass)
-            {
-                case CharacterClasses.JOCK:
-                    return characterClassMasterDataProvider.CreateJockMasterData();
-                case CharacterClasses.DUELIST:
-                    return characterClassMasterDataProvider.CreateDuelistMasterData();
-                case CharacterClasses.BATTLE_MAGE:
-                    return characterClassMasterDataProvider.CreateBattleMageMasterData();
-                case CharacterClasses.ZOOMER:
-                    return characterClassMasterDataProvider.CreateZoomerMasterData();
-                case CharacterClasses.MAGICIAN:
-                    return characterClassMasterDataProvider.CreateMagicianMasterData();
-                case CharacterClasses.CUCK:
-                    return characterClassMasterDataProvider.CreateCuckMasterData(); 
-            }
-
-            return new CharacterClassMasterData();
-        } 
 
         private MeleeHitArcMasterData CreateMeleeHitArcMasterDataBasedOnCharacterBodyType()
         {
@@ -89,25 +66,10 @@ namespace Org.Ethasia.Fundetected.Interactors.Initialization
 
         private PlayerCharacter CreatePlayerCharacterFromStartingStats(string playerName, CharacterClasses characterClass, CharacterCreationMasterData playerCharacterBaseStats)
         {
-            CharacterClassMasterData playerCharacterStartingStats = playerCharacterBaseStats.CharacterClassMasterData;
             MeleeHitArcMasterData meleeHitArcMasterData = playerCharacterBaseStats.MeleeHitArcMasterData;
 
-            DamageRange rightHandPhysicalDamageWithMeleeAttacks = new DamageRange(playerCharacterStartingStats.MinRightHandBasePhysicalDamageWithMeleeAttacks, playerCharacterStartingStats.MaxRightHandBasePhysicalDamageWithMeleeAttacks);
-            DamageRange leftHandPhysicalDamageWithMeleeAttacks = new DamageRange(playerCharacterStartingStats.MinLeftHandBasePhysicalDamageWithMeleeAttacks, playerCharacterStartingStats.MaxLeftHandBasePhysicalDamageWithMeleeAttacks);
-
-            PlayerCharacterBaseStats startingStats = new PlayerCharacterBaseStats.PlayerCharacterBaseStatsBuilder()
-                .SetLevel(1)
-                .SetIntelligence(playerCharacterStartingStats.Intelligence)
-                .SetAgility(playerCharacterStartingStats.Agility)
-                .SetStrength(playerCharacterStartingStats.Strength)
-                .SetMaxLife(playerCharacterStartingStats.Life)
-                .SetMaxMana(playerCharacterStartingStats.Mana)
-                .SetEvasionRating(playerCharacterStartingStats.EvasionRating)
-                .SetRightHandPhysicalDamageWithMeleeAttacks(rightHandPhysicalDamageWithMeleeAttacks)
-                .SetLeftHandPhysicalDamageWithMeleeAttacks(leftHandPhysicalDamageWithMeleeAttacks)
-                .SetAttacksPerSecond(playerCharacterStartingStats.AttacksPerSecond)
-                .SetMovementSpeed(playerCharacterStartingStats.MovementSpeed)
-                .Build();   
+            PlayerStartingStatsFactory playerStartingStatsFactory = new PlayerStartingStatsFactory();
+            PlayerCharacterBaseStats startingStats = playerStartingStatsFactory.CreateBaseStats(characterClass);
 
             MeleeHitArcProperties meleeHitArcProperties = new MeleeHitArcProperties();
 
