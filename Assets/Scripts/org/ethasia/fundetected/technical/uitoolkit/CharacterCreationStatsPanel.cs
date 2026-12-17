@@ -29,7 +29,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             accuracyLabel = this.Q<Label>("stats-accuracy");
             evasionLabel = this.Q<Label>("stats-evasion");
 
-            Clear();
+            ShowEmptyStats();
         }
 
         public void SetStats(AttributeStats attributes, ResourceStats resources, CombatStats combat)
@@ -43,7 +43,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             Show(evasionLabel, "character-creation-stats-evasion", combat.Evasion.ToString());
         }
 
-        public void Clear()
+        public void ShowEmptyStats()
         {
             Show(strengthLabel, "character-creation-stats-strength", EMPTY_VALUE);
             Show(agilityLabel, "character-creation-stats-agility", EMPTY_VALUE);
