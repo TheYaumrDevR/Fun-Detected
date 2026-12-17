@@ -1,10 +1,13 @@
 using UnityEngine;
 using UnityEngine.UIElements;
 
+using Org.Ethasia.Fundetected.Interactors.Initialization;
+using Org.Ethasia.Fundetected.Ioadapters;
+
 namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 {
     [UxmlElement]
-    public partial class CharacterCreationStatsPanel : VisualElement
+    public partial class CharacterCreationStatsPanel : VisualElement, ICharacterCreationStatsView
     {
         private const string EMPTY_VALUE = "-";
 
@@ -32,7 +35,15 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             ShowEmptyStats();
         }
 
-        public void SetStats(AttributeStats attributes, ResourceStats resources, CombatStats combat)
+        public void ShowStats(CharacterCreationStatsResult stats)
+        {
+            SetStats(
+                new AttributeStats { Strength = stats.Strength, Agility = stats.Agility, Intelligence = stats.Intelligence },
+                new ResourceStats { MaxLife = stats.MaxLife, MaxMana = stats.MaxMana },
+                new CombatStats { Accuracy = stats.Accuracy, Evasion = stats.Evasion });
+        }
+
+        private void SetStats(AttributeStats attributes, ResourceStats resources, CombatStats combat)
         {
             Show(strengthLabel, "character-creation-stats-strength", attributes.Strength.ToString());
             Show(agilityLabel, "character-creation-stats-agility", attributes.Agility.ToString());
@@ -43,7 +54,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             Show(evasionLabel, "character-creation-stats-evasion", combat.Evasion.ToString());
         }
 
-        public void ShowEmptyStats()
+        private void ShowEmptyStats()
         {
             Show(strengthLabel, "character-creation-stats-strength", EMPTY_VALUE);
             Show(agilityLabel, "character-creation-stats-agility", EMPTY_VALUE);

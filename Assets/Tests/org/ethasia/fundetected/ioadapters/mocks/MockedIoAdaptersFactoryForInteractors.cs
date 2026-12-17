@@ -104,5 +104,10 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
         {
             return null;
         }
+
+        public override ICharacterCreationStatsPresenter GetCharacterCreationStatsPresenterInstance()
+        {
+            return null;
+        }
     }
 }

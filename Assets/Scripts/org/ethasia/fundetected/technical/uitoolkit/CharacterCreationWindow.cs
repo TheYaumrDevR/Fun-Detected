@@ -22,6 +22,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
         };
 
         public event Action<CharacterClasses> ClassConfirmed;
+        public event Action<CharacterClasses> ClassSelected;
 
         protected override string GetBaseWindowName()
         {
@@ -44,6 +45,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             {
                 okButton.SetEnabled(true);
                 classDescriptionPanel.Text = GetClassDescription(characterClass);
+                ClassSelected?.Invoke(characterClass);
             };
 
             okButton.clicked += () =>

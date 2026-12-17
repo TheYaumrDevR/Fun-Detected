@@ -30,6 +30,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
         private IDroppedItemPresenter droppedItemPresenter;
         private IInventoryPresenter inventoryPresenter;
         private IGamePersistenceService gamePersistenceService;
+        private ICharacterCreationStatsPresenter characterCreationStatsPresenter;
 
         public override ICharacterClassMasterDataProvider GetCharacterClassMasterDataProviderInstance()
         {
@@ -229,6 +230,16 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             }
 
             return gamePersistenceService;
+        }
+
+        public override ICharacterCreationStatsPresenter GetCharacterCreationStatsPresenterInstance()
+        {
+            if (null == characterCreationStatsPresenter)
+            {
+                characterCreationStatsPresenter = new CharacterCreationStatsPresenter();
+            }
+
+            return characterCreationStatsPresenter;
         }
     }
 }
