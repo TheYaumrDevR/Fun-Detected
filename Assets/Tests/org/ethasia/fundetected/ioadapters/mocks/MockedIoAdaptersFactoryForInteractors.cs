@@ -10,6 +10,8 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
 {
     public class MockedIoAdaptersFactoryForInteractors : IoAdaptersFactoryForInteractors
     {
+        private CharacterCreationStatsPresenterMock characterCreationStatsPresenter = new CharacterCreationStatsPresenterMock();
+
         public override ICharacterClassMasterDataProvider GetCharacterClassMasterDataProviderInstance()
         {
             return new CharacterClassMasterDataProviderMock();       
@@ -107,7 +109,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
 
         public override ICharacterCreationStatsPresenter GetCharacterCreationStatsPresenterInstance()
         {
-            return null;
+            return characterCreationStatsPresenter;
         }
     }
 }
