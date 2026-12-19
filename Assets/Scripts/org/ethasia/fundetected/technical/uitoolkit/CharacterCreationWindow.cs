@@ -36,19 +36,19 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
             ClassSelectionPanel classSelectionPanel = this.Q<ClassSelectionPanel>("ClassSelectionPanel");
             InformationPanel classDescriptionPanel = this.Q<InformationPanel>("class-description-panel");
-            Button okButton = this.Q<Button>("ok-button");
+            CharacterCreationCompletionPanel completionPanel = this.Q<CharacterCreationCompletionPanel>("character-creation-completion-panel");
 
-            okButton.SetEnabled(classSelectionPanel.HasSelection);
+            completionPanel.SetEnabled(classSelectionPanel.HasSelection);
             classDescriptionPanel.Text = GetClassDescription(classSelectionPanel.SelectedClass);
 
             classSelectionPanel.ClassSelected += characterClass =>
             {
-                okButton.SetEnabled(true);
+                completionPanel.SetEnabled(true);
                 classDescriptionPanel.Text = GetClassDescription(characterClass);
                 ClassSelected?.Invoke(characterClass);
             };
 
-            okButton.clicked += () =>
+            completionPanel.Confirmed += characterName =>
             {
                 CharacterClasses? selectedClass = classSelectionPanel.SelectedClass;
 

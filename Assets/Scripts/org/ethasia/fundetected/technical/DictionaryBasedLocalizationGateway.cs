@@ -19,6 +19,7 @@ namespace Org.Ethasia.Fundetected.Technical
             { "main-menu-load-character-button-label", "Select Character" },
 
             { "ok-button-label", "OK" },
+            { "cancel-button-label", "Cancel" },
             { "confirmation-dialog-no-button-label", "No" },
             { "confirmation-dialog-yes-button-label", "Yes" },
 
@@ -48,7 +49,7 @@ namespace Org.Ethasia.Fundetected.Technical
             { "character-creation-choose-class-title", "Choose Class" },
             { "character-creation-stats-title", "Starting Stats" },
             { "character-creation-class-description-title", "Class Description" },
-            { "character-creation-character-name", "Character Name" },
+            { "character-creation-character-name", "Character Name:" },
 
             { "class-name-jock", "Jock" },
             { "class-name-duelist", "Duelist" },

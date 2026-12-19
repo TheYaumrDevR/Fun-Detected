@@ -1,0 +1,14 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationCompletionPanel.uss?fileID=7433441132597879392&amp;guid=7501348b07d87f341951f1d8dbde6199&amp;type=3#CharacterCreationCompletionPanel" />
+    <engine:VisualElement name="character-creation-completion-container" class="character-creation-completion-panel">
+        <engine:VisualElement name="character-name-input-row" class="character-name-input-row">
+            <fund:FunDetectedLabel name="character-name-label" label-key="character-creation-character-name" class="character-name-label" />
+            <engine:TextField name="character-name-input" class="character-name-input" />
+        </engine:VisualElement>
+        <engine:VisualElement name="character-creation-completion-button-row" class="character-creation-completion-button-row">
+            <fund:FunDetectedButton name="character-creation-completion-ok-button" label-key="ok-button-label" class="fundetected-button character-creation-completion-button" />
+            <fund:FunDetectedButton name="character-creation-completion-cancel-button" label-key="cancel-button-label" class="fundetected-button character-creation-completion-button" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>
