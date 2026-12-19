@@ -51,13 +51,18 @@
 
 .character-creation-completion-button-row {
     flex-direction: row;
-    justify-content: center;
+    justify-content: space-between;
     margin-top: 13px;
     flex-shrink: 0;
 }
 
 .character-creation-completion-button {
-    width: 120px;
+    flex-grow: 1;
+    flex-basis: 0;
     height: 39px;
-    margin: 0 6px;
+    margin: 0;
+}
+
+.character-creation-completion-button-first {
+    margin-right: 6px;
 }
