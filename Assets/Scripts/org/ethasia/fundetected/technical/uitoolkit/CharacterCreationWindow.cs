@@ -21,7 +21,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             { CharacterClasses.BATTLE_MAGE, "class-description-battlemage" }
         };
 
-        public event Action<CharacterClasses> ClassConfirmed;
+        public event Action<CharacterClasses, string> ClassConfirmed;
         public event Action<CharacterClasses> ClassSelected;
 
         protected override string GetBaseWindowName()
@@ -54,7 +54,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
                 if (selectedClass.HasValue)
                 {
-                    ClassConfirmed?.Invoke(selectedClass.Value);
+                    ClassConfirmed?.Invoke(selectedClass.Value, characterName);
                 }
             };
         }

@@ -43,5 +43,5 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
         {
             okButton.SetEnabled(enabled);
         }
-            }
+    }
 }

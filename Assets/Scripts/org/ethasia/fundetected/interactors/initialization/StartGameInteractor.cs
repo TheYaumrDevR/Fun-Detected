@@ -22,10 +22,10 @@ namespace Org.Ethasia.Fundetected.Interactors.Initialization
             playerBoundingBoxMasterDataProvider = IoAdaptersFactoryForInteractors.GetInstance().GetPlayerBoundingBoxMasterDataProviderInstance();
         }
 
-        public void CreateCharacterAndStartGame(CharacterClasses characterClass)
+        public void CreateCharacterAndStartGame(CharacterClasses characterClass, string playerName)
         {
-            string playerName = "FunEnjoyer";
-
+            playerName = playerName.Trim();
+            
             CharacterCreationMasterData playerCharacterBaseStats = CreateCharacterCreationMasterDataFromSelectedCharacterTraits(characterClass); 
             PlayerCharacter playerCharacter = CreatePlayerCharacterFromStartingStats(playerName, characterClass, playerCharacterBaseStats);
 

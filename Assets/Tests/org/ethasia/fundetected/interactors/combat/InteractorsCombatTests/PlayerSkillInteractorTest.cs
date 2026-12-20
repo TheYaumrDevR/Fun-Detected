@@ -43,7 +43,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat.Tests
         public void TestExecutePrimaryPlayerActionDealsDamage()
         {   
             StartGameInteractor startGameInteractor = new StartGameInteractor();
-            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.JOCK);
+            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.JOCK, "FunEnjoyer");
 
             Area.ActiveArea.RemoveEnemies();
             Area.ActiveArea.AddEnemy(CreateTestEnemy());
@@ -62,7 +62,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat.Tests
         public void TestExecutePrimaryPlayerActionTimeBetweenTwoAttacksTooShort()
         {   
             StartGameInteractor startGameInteractor = new StartGameInteractor();
-            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.CUCK);
+            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.CUCK, "FunEnjoyer");
 
             PlayerRepeatedUpdateInteractor repeatedUpdateInteractor = new PlayerRepeatedUpdateInteractor();
 
@@ -87,7 +87,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat.Tests
         public void TestExecutePrimaryPlayerActionTimeBetweenTwoAttacksLongEnough()
         {   
             StartGameInteractor startGameInteractor = new StartGameInteractor();
-            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.DUELIST);
+            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.DUELIST, "FunEnjoyer");
 
             PlayerRepeatedUpdateInteractor repeatedUpdateInteractor = new PlayerRepeatedUpdateInteractor();
 
@@ -122,7 +122,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat.Tests
             IoAdaptersFactoryForCore.SetInstance(ioAdaptersFactoryForCore);         
 
             StartGameInteractor startGameInteractor = new StartGameInteractor();
-            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.MAGICIAN);
+            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.MAGICIAN, "FunEnjoyer");
 
             localRngMock.Reset();
 
@@ -143,7 +143,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat.Tests
         public void TestExecutePrimaryPlayerActionPlayerFacesLeftAttackHits()
         {  
             StartGameInteractor startGameInteractor = new StartGameInteractor();
-            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.CUCK);
+            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.CUCK, "FunEnjoyer");
 
             Area.ActiveArea.RemoveEnemies();
             Area.ActiveArea.AddEnemy(CreateTestEnemy());
@@ -166,7 +166,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat.Tests
         public void TestExecutePrimaryPlayerActionPlayerFacesLeftAndTimeBetweenTwoAttacksLongEnough()
         {   
             StartGameInteractor startGameInteractor = new StartGameInteractor();
-            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.DUELIST);
+            startGameInteractor.CreateCharacterAndStartGame(CharacterClasses.DUELIST, "FunEnjoyer");
 
             PlayerRepeatedUpdateInteractor repeatedUpdateInteractor = new PlayerRepeatedUpdateInteractor();
 
