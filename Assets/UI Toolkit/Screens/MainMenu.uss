@@ -7,11 +7,11 @@
     align-items: center;
 }
 
-.title-screen-game-title {
+.title-screen-logo {
+    width: 658px;
+    height: 244px;
+    flex-shrink: 0;
     margin-bottom: 32px;
-    -unity-text-align: middle-center;
-    -unity-font-style: bold;
-    font-size: 56px;
-    color: rgba(255, 255, 255, 1);
-    white-space: nowrap;
+    background-image: resource('Images/UI/Logo/FunDetectedLogo');
+    -unity-background-scale-mode: scale-to-fit;
 }

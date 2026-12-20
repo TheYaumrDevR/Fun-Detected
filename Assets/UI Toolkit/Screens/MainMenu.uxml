@@ -9,7 +9,7 @@
     <Style src="MainMenu.uss" />
 
     <engine:VisualElement name="title-screen-group" class="title-screen-group">
-        <engine:Label name="title-screen-game-title" text="Fun Detected - the BARPG" class="title-screen-game-title" />
+        <engine:VisualElement name="title-screen-logo" class="title-screen-logo" />
         <fund:TitleScreenMainMenu name="main-menu" />
     </engine:VisualElement>
 </engine:UXML>
