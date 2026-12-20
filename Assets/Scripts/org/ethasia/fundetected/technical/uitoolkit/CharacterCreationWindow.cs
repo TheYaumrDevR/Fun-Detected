@@ -38,12 +38,12 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             InformationPanel classDescriptionPanel = this.Q<InformationPanel>("class-description-panel");
             CharacterCreationCompletionPanel completionPanel = this.Q<CharacterCreationCompletionPanel>("character-creation-completion-panel");
 
-            completionPanel.SetEnabled(classSelectionPanel.HasSelection);
+            completionPanel.SetOkButtonEnabled(classSelectionPanel.HasSelection);
             classDescriptionPanel.Text = GetClassDescription(classSelectionPanel.SelectedClass);
 
             classSelectionPanel.ClassSelected += characterClass =>
             {
-                completionPanel.SetEnabled(true);
+                completionPanel.SetOkButtonEnabled(true);
                 classDescriptionPanel.Text = GetClassDescription(characterClass);
                 ClassSelected?.Invoke(characterClass);
             };

@@ -28,3 +28,7 @@
     background-color: #3a0c0c;
     border-color: #5a3233;
 }
+
+.fundetected-button:disabled {
+    opacity: 0.5;
+}

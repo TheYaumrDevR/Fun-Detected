@@ -9,6 +9,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
     public partial class CharacterCreationCompletionPanel : VisualElement
     {
         private TextField nameInput;
+        private Button okButton;
 
         public event Action<string> Confirmed;
         public event Action Cancelled;
@@ -32,9 +33,15 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             visualTree.CloneTree(this);
 
             nameInput = this.Q<TextField>("character-name-input");
+            okButton = this.Q<Button>("character-creation-completion-ok-button");
 
-            this.Q<Button>("character-creation-completion-ok-button").clicked += () => Confirmed?.Invoke(nameInput.value);
+            okButton.clicked += () => Confirmed?.Invoke(nameInput.value);
             this.Q<Button>("character-creation-completion-cancel-button").clicked += () => Cancelled?.Invoke();
         }
-    }
+
+        public void SetOkButtonEnabled(bool enabled)
+        {
+            okButton.SetEnabled(enabled);
+        }
+            }
 }
