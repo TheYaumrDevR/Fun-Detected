@@ -96,7 +96,7 @@ namespace Org.Ethasia.Fundetected.Technical.Animation.Tests
             attackNode.Transitions.Add("idle", idleNode);
 
             var spriteRenderer = CreateSpriteRenderer();
-            var animatorContainer = new Sprite2dAnimatorBehavior();
+            var animatorContainer = CreateAnimatorBehavior();
 
             Animation2dPropertiesToSprite2dAnimationConverter.StateMachineConversionContext stateMachineConversionContext = new Animation2dPropertiesToSprite2dAnimationConverter.StateMachineConversionContext();
             stateMachineConversionContext.ToConvert = idleNode;
@@ -132,7 +132,7 @@ namespace Org.Ethasia.Fundetected.Technical.Animation.Tests
             attackNode.Transitions.Add("idle", idleNode);
 
             var spriteRenderer = CreateSpriteRenderer();
-            var animatorContainer = new Sprite2dAnimatorBehavior();
+            var animatorContainer = CreateAnimatorBehavior();
 
             Animation2dPropertiesToSprite2dAnimationConverter.StateMachineConversionContext stateMachineConversionContext = new Animation2dPropertiesToSprite2dAnimationConverter.StateMachineConversionContext();
             stateMachineConversionContext.ToConvert = idleNode;
@@ -228,7 +228,7 @@ namespace Org.Ethasia.Fundetected.Technical.Animation.Tests
             Animation2dPropertiesToSprite2dAnimationConverter.StateMachineConversionContext result = new Animation2dPropertiesToSprite2dAnimationConverter.StateMachineConversionContext();
             result.ToConvert = initialNode;
             result.SpriteRenderer = spriteRenderer;
-            result.Sprite2dAnimatorContainer = animatorContainer ?? new Sprite2dAnimatorBehavior();
+            result.Sprite2dAnimatorContainer = animatorContainer ?? CreateAnimatorBehavior();
             result.AnimatedObjectId = "";
 
             return result;
@@ -240,6 +240,14 @@ namespace Org.Ethasia.Fundetected.Technical.Animation.Tests
             createdGameObjects.Add(gameObject);
 
             return gameObject.AddComponent<SpriteRenderer>();
+        }
+
+        private Sprite2dAnimatorBehavior CreateAnimatorBehavior()
+        {
+            GameObject gameObject = new GameObject();
+            createdGameObjects.Add(gameObject);
+
+            return gameObject.AddComponent<Sprite2dAnimatorBehavior>();
         }
 
         private static Animation2dGraphNodeProperties CreateNode(string animationName, bool isDefault, string spriteImageName, bool loops, float animationSpeedMultiplier, int frameCount)
