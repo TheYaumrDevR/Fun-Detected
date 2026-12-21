@@ -13,7 +13,8 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
         {
             mapDefinitionsByMapName = new Dictionary<string, MapDefinition>();
 
-            mapDefinitionsByMapName["HillTest"] = CreateHillTestMapDefinition();
+            mapDefinitionsByMapName["HillTest"] = CreateHillTestMapDefinition("HillTest");
+            mapDefinitionsByMapName["Hills West of Sventara"] = CreateHillTestMapDefinition("Hills West of Sventara");
             mapDefinitionsByMapName["Higher Level Hill"] = CreateHigherLevelHillTestMapDefinition();
         }
 
@@ -44,9 +45,9 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
             return result;
         }           
 
-        private MapDefinition CreateHillTestMapDefinition()
+        private MapDefinition CreateHillTestMapDefinition(string mapName)
         {
-            MapDefinition result = new MapDefinition(11, "HillTest");
+            MapDefinition result = new MapDefinition(11, mapName);
 
             result.Chunks.Add(CreateTestChunkOne());
             result.Chunks.Add(CreateTestChunkTwo());
@@ -184,6 +185,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
                 .SetId("westPortal")
                 .SetX(1)
                 .SetY(0)
+                .SetSpawn(true)
                 .Build();
 
             result.PropertiesOfPossibleChunks.Add(mapChunkProperties);
