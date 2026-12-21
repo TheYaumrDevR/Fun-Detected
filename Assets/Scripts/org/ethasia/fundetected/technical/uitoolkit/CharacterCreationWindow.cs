@@ -21,6 +21,10 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             { CharacterClasses.BATTLE_MAGE, "class-description-battlemage" }
         };
 
+        private ClassSelectionPanel classSelectionPanel;
+        private InformationPanel classDescriptionPanel;
+        private CharacterCreationCompletionPanel completionPanel;
+
         public event Action<CharacterClasses, string> ClassConfirmed;
         public event Action<CharacterClasses> ClassSelected;
 
@@ -34,29 +38,13 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             var visualTree = Resources.Load<VisualTreeAsset>("UIElements/CharacterCreationWindow");
             visualTree.CloneTree(this);
 
-            ClassSelectionPanel classSelectionPanel = this.Q<ClassSelectionPanel>("ClassSelectionPanel");
-            InformationPanel classDescriptionPanel = this.Q<InformationPanel>("class-description-panel");
-            CharacterCreationCompletionPanel completionPanel = this.Q<CharacterCreationCompletionPanel>("character-creation-completion-panel");
+            classSelectionPanel = this.Q<ClassSelectionPanel>("ClassSelectionPanel");
+            classDescriptionPanel = this.Q<InformationPanel>("class-description-panel");
+            completionPanel = this.Q<CharacterCreationCompletionPanel>("character-creation-completion-panel");
 
-            completionPanel.SetOkButtonEnabled(classSelectionPanel.HasSelection);
-            classDescriptionPanel.Text = GetClassDescription(classSelectionPanel.SelectedClass);
-
-            classSelectionPanel.ClassSelected += characterClass =>
-            {
-                completionPanel.SetOkButtonEnabled(true);
-                classDescriptionPanel.Text = GetClassDescription(characterClass);
-                ClassSelected?.Invoke(characterClass);
-            };
-
-            completionPanel.Confirmed += characterName =>
-            {
-                CharacterClasses? selectedClass = classSelectionPanel.SelectedClass;
-
-                if (selectedClass.HasValue)
-                {
-                    ClassConfirmed?.Invoke(selectedClass.Value, characterName);
-                }
-            };
+            ApplyInitialState(classSelectionPanel, classDescriptionPanel, completionPanel);
+            RegisterClassSelectionHandler();
+            RegisterCharacterCreationConfirmationHandler();
         }
 
         protected override List<VisualElement> FindChildrenToMoveToContentArea()
@@ -77,6 +65,12 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             return result;
         }
 
+        private static void ApplyInitialState(ClassSelectionPanel classSelectionPanel, InformationPanel classDescriptionPanel, CharacterCreationCompletionPanel completionPanel)
+        {
+            completionPanel.SetOkButtonEnabled(classSelectionPanel.HasSelection);
+            classDescriptionPanel.Text = GetClassDescription(classSelectionPanel.SelectedClass);
+        }
+
         private static string GetClassDescription(CharacterClasses? characterClass)
         {
             if (!characterClass.HasValue
@@ -86,6 +80,29 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             }
 
             return LocalizedTextProvider.GetText(key);
+        }
+
+        private void RegisterClassSelectionHandler()
+        {
+            classSelectionPanel.ClassSelected += characterClass =>
+            {
+                completionPanel.SetOkButtonEnabled(true);
+                classDescriptionPanel.Text = GetClassDescription(characterClass);
+                ClassSelected?.Invoke(characterClass);
+            };
+        }
+
+        private void RegisterCharacterCreationConfirmationHandler()
+        {
+            completionPanel.Confirmed += characterName =>
+            {
+                CharacterClasses? selectedClass = classSelectionPanel.SelectedClass;
+
+                if (selectedClass.HasValue)
+                {
+                    ClassConfirmed?.Invoke(selectedClass.Value, characterName);
+                }
+            };
         }
     }
 }
