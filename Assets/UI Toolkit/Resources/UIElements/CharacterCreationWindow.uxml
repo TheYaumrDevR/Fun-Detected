@@ -5,9 +5,7 @@
         <engine:VisualElement name="character-creation-bar" class="character-creation-bar" />
         <engine:VisualElement name="character-creation-content" class="character-creation-content">
             <engine:VisualElement name="character-creation-panels-row" class="character-creation-panels-row">
-                <engine:VisualElement name="character-creation-left-column" class="character-creation-left-column">
-                    <fund:ClassSelectionPanel name="ClassSelectionPanel" />
-                </engine:VisualElement>
+                <fund:ClassSelectionPanel name="ClassSelectionPanel" class="character-creation-class-selection-panel" />
                 <fund:CharacterCreationStatsPanel name="character-creation-stats-panel" class="character-creation-stats-panel" />
                 <fund:InformationPanel name="class-description-panel" title-key="character-creation-class-description-title" class="character-creation-description-panel" />
             </engine:VisualElement>   

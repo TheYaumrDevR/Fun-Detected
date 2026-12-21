@@ -40,12 +40,10 @@
     padding: 13px 0 13px 0;
 }
 
-.character-creation-left-column {
+.character-creation-class-selection-panel {
     margin-top: 18px;
     margin-left: 17px;
     width: 244px;
-    flex-direction: column;
-    align-items: center;
     flex-shrink: 0;
 }
 
