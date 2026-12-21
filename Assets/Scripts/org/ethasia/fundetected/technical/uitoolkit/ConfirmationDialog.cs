@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 
 using UnityEngine;
 using UnityEngine.UIElements;
@@ -69,22 +68,9 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             yesButton.RegisterCallback<ClickEvent>(OnYesClick);
         }
 
-        protected override List<VisualElement> FindChildrenToMoveToContentArea()
+        protected override string GetContentChildNamePrefix()
         {
-            var result = new List<VisualElement>();
-
-            if (BaseWindow != null)
-            {
-                foreach (var child in BaseWindow.Children())
-                {
-                    if (child.name.StartsWith("confirmation-dialog"))
-                    {
-                        result.Add(child);
-                    }
-                }
-            }
-
-            return result;
+            return "confirmation-dialog";
         }
 
         private void OnNoClick(ClickEvent clickEvent)

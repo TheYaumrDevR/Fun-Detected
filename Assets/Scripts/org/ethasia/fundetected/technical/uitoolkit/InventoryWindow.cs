@@ -1,5 +1,3 @@
-using System.Collections.Generic;
-
 using UnityEngine;
 using UnityEngine.UIElements;
 
@@ -70,22 +68,9 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             }
         }
 
-        protected override List<VisualElement> FindChildrenToMoveToContentArea()
+        protected override string GetContentChildNamePrefix()
         {
-            var result = new List<VisualElement>();
-
-            if (BaseWindow != null)
-            {
-                foreach (var child in BaseWindow.Children())
-                {
-                    if (child.name.StartsWith("inventory"))
-                    {
-                        result.Add(child);
-                    }
-                }
-            }
-
-            return result;
+            return "inventory";
         }
     }
 }

@@ -45,8 +45,28 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             }
         }
 
+        private List<VisualElement> FindChildrenToMoveToContentArea()
+        {
+            var result = new List<VisualElement>();
+
+            if (BaseWindow != null)
+            {
+                string prefix = GetContentChildNamePrefix();
+
+                foreach (var child in BaseWindow.Children())
+                {
+                    if (child.name.StartsWith(prefix))
+                    {
+                        result.Add(child);
+                    }
+                }
+            }
+
+            return result;
+        }
+
         protected abstract void Initialize();
-        protected abstract List<VisualElement> FindChildrenToMoveToContentArea();
+        protected abstract string GetContentChildNamePrefix();
         protected abstract string GetBaseWindowName();     
     }
 }

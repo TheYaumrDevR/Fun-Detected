@@ -47,22 +47,9 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             RegisterCharacterCreationConfirmationHandler();
         }
 
-        protected override List<VisualElement> FindChildrenToMoveToContentArea()
+        protected override string GetContentChildNamePrefix()
         {
-            var result = new List<VisualElement>();
-
-            if (BaseWindow != null)
-            {
-                foreach (var child in BaseWindow.Children())
-                {
-                    if (child.name.StartsWith("character-creation"))
-                    {
-                        result.Add(child);
-                    }
-                }
-            }
-
-            return result;
+            return "character-creation";
         }
 
         private static void ApplyInitialState(ClassSelectionPanel classSelectionPanel, InformationPanel classDescriptionPanel, CharacterCreationCompletionPanel completionPanel)

@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 
 using UnityEngine;
 using UnityEngine.UIElements;
@@ -37,22 +36,9 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             quitButton.RegisterCallback<ClickEvent>(evt => QuitClicked?.Invoke());
         }
 
-        protected override List<VisualElement> FindChildrenToMoveToContentArea()
+        protected override string GetContentChildNamePrefix()
         {
-            var result = new List<VisualElement>();
-
-            if (BaseWindow != null)
-            {
-                foreach (var child in BaseWindow.Children())
-                {
-                    if (child.name.StartsWith("main-menu"))
-                    {
-                        result.Add(child);
-                    }
-                }
-            }
-
-            return result;
+            return "main-menu";
         }
     }
 }
