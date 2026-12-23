@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 0bb104e804fa00f41ba1dbd9080d5d3f
   - enabled: 1
+    path: Assets/Scenes/CharacterLoad.unity
+    guid: 296e55a65f7687d45b2e56417c00b873
+  - enabled: 1
     path: Assets/Scenes/CharacterCreation.unity
     guid: 4e107a5526766aa41bc00ddaf2a8e3c7
   - enabled: 1
