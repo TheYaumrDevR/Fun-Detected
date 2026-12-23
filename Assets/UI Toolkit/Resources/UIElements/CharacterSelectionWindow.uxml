@@ -1,0 +1,9 @@
+<engine:UXML xmlns:engine="UnityEngine.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterSelectionWindowStyle.uss?fileID=7433441132597879392&amp;guid=154670b6c76355c48b330623807d5eab&amp;type=3#CharacterSelectionWindowStyle" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterCreationWindowStyle.uss?fileID=7433441132597879392&amp;guid=3d216dda656cfa94aac04d9697258838&amp;type=3#CharacterCreationWindowStyle" />
+
+    <fund:FunDetectedWindow name="base-window" title-key="load-game-title" hide-close-button="true" class="character-selection-window">
+        <engine:VisualElement name="character-selection-bar" class="character-creation-bar" />
+        <fund:CharacterSelectionPanel name="character-selection-panel" />
+    </fund:FunDetectedWindow>
+</engine:UXML>

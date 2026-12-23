@@ -5,6 +5,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
     public class TitleScreenMainMenuController
     {
         private const string CHARACTER_CREATION_SCENE = "CharacterCreation";
+        private const string CHARACTER_LOAD_SCENE = "CharacterLoad";
 
         private ITitleScreenMainMenu titleScreenMainMenu;
         private ISceneLoader sceneLoader;
@@ -30,7 +31,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
 
         private void OnLoadCharacterClicked()
         {
-            // TODO: open the character selection once loading is implemented
+            sceneLoader.LoadScene(CHARACTER_LOAD_SCENE);
         }
 
         private void OnQuitClicked()

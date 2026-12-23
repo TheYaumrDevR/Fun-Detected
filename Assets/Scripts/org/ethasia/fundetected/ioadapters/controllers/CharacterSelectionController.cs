@@ -11,9 +11,16 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
 
         private ISceneLoader sceneLoader;
 
-        public CharacterSelectionController()
+        public CharacterSelectionController(ICharacterSelectionPanel characterSelectionPanel)
         {
             sceneLoader = TechnicalFactory.GetInstance().CreateSceneLoader();
+
+            characterSelectionPanel.CancelClicked += OnCancelClicked;
+        }
+
+        private void OnCancelClicked()
+        {
+            sceneLoader.LoadScene(TITLE_SCENE);
         }
     }
 }

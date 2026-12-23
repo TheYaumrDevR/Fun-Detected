@@ -1,6 +1,6 @@
 .character-selection-panel {
     width: 941px;
-    height: 518px;
+    height: 484px;
     flex-shrink: 0;
     background-color: #1f1f1f;
 }

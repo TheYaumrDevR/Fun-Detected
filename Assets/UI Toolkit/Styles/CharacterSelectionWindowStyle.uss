@@ -1,0 +1,6 @@
+.character-selection-window .fundetected-window {
+    width: 941px;
+    height: 554px;
+    flex-shrink: 0;
+    flex-grow: 0;
+}
