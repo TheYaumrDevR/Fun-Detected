@@ -27,8 +27,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             {
                 titleKey = value;
 
-                var localizationGateway = new DictionaryBasedLocalizationGateway();
-                Title = localizationGateway.GetLocalizedString(value);
+                Title = LocalizedTextProvider.GetText(value);
             }
         }
 
