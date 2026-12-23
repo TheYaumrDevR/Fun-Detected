@@ -1,3 +1,5 @@
+using UnityEngine;
+
 using Org.Ethasia.Fundetected.Core;
 using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.Interactors;
@@ -10,6 +12,11 @@ namespace Org.Ethasia.Fundetected
 
     public class Dependencies
     {
+
+#if UNITY_EDITOR
+        [UnityEditor.InitializeOnLoadMethod]
+#endif
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]        
         public static void Inject()
         {
             InteractorsFactoryForCore.SetInstance(new RealInteractorsFactoryForCore());

@@ -1,0 +1,66 @@
+.character-selection-panel {
+    width: 941px;
+    height: 518px;
+    flex-shrink: 0;
+    background-color: #1f1f1f;
+}
+
+.character-selection-list {
+    height: 391px;
+    flex-shrink: 0;
+    margin: 18px 18px 0 18px;
+    border-width: 3px;
+    border-color: #40403e;
+}
+
+.character-selection-list .unity-scroll-view__content-container {
+    padding-bottom: 9px;
+}
+
+.character-selection-item {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    height: 39px;
+    margin: 9px 11px 0 11px;
+    padding: 0 9px;
+}
+
+.character-selection-item-text {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+}
+
+.character-selection-item-name {
+    -unity-text-align: middle-left;
+}
+
+.character-selection-item-level {
+    -unity-text-align: middle-center;
+}
+
+.character-selection-item-map {
+    -unity-text-align: middle-right;
+}
+
+.fundetected-button.character-selection-item-selected,
+.fundetected-button.character-selection-item-selected:hover,
+.fundetected-button.character-selection-item-selected:active {
+    background-color: #5d6c7f;
+    border-color: #fcfdfe;
+}
+
+.character-selection-buttons {
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.character-selection-button {
+    width: 160px;
+    height: 39px;
+    margin: 0 9px;
+}

@@ -1,0 +1,13 @@
+<engine:UXML xmlns:engine="UnityEngine.UIElements" xmlns:fund="Org.Ethasia.Fundetected.Technical.UIToolkit" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/FunDetectedButtonStyle.uss?fileID=7433441132597879392&amp;guid=51c292469915fdc43ade8e868921c42d&amp;type=3#FunDetectedButtonStyle" />
+    <Style src="project://database/Assets/UI%20Toolkit/Styles/CharacterSelectionPanel.uss?fileID=7433441132597879392&amp;guid=f85514a4e8ed49a44995de6f7e6b4227&amp;type=3#CharacterSelectionPanel" />
+    
+    <engine:VisualElement name="character-selection-container" class="character-selection-panel">
+        <engine:ScrollView name="character-list" horizontal-scroller-visibility="Hidden" class="character-selection-list" />
+        <engine:VisualElement class="character-selection-buttons">
+            <fund:FunDetectedButton name="load-button" label-key="play-button-label" class="fundetected-button character-selection-button" />
+            <fund:FunDetectedButton name="delete-button" label-key="delete-button-label" class="fundetected-button fundetected-button-danger character-selection-button" />
+            <fund:FunDetectedButton name="cancel-button" label-key="cancel-button-label" class="fundetected-button fundetected-button-danger character-selection-button" />
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

@@ -20,6 +20,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
             { "ok-button-label", "OK" },
             { "cancel-button-label", "Cancel" },
+            { "delete-button-label", "Delete" },
             { "confirmation-dialog-no-button-label", "No" },
             { "confirmation-dialog-yes-button-label", "Yes" },
 
@@ -35,6 +36,10 @@ namespace Org.Ethasia.Fundetected.Technical
             
             { "save-game-confirmation-title", "Save Game" },
             { "save-game-confirmation-text", "Saving the game will overwrite your last save. Are you sure?" },
+
+            { "play-button-label", "Play" },
+
+            { "load-character-level-label", "Level: {0} {1}" },
             
             { "weapon-tooltip-phys-dam", "Physical Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-spell-dam", "Spell Damage: <b>{0}-{1}</b>" },
