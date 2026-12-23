@@ -37,37 +37,42 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
         public void ShowStats(CharacterCreationStatsResult stats)
         {
-            SetStats(
+            SetStats
+            (
                 new AttributeStats { Strength = stats.Strength, Agility = stats.Agility, Intelligence = stats.Intelligence },
                 new ResourceStats { MaxLife = stats.MaxLife, MaxMana = stats.MaxMana },
-                new CombatStats { Accuracy = stats.Accuracy, Evasion = stats.Evasion });
+                new CombatStats { Accuracy = stats.Accuracy, Evasion = stats.Evasion }
+            );
         }
 
         private void SetStats(AttributeStats attributes, ResourceStats resources, CombatStats combat)
         {
-            Show(strengthLabel, "character-creation-stats-strength", attributes.Strength.ToString());
-            Show(agilityLabel, "character-creation-stats-agility", attributes.Agility.ToString());
-            Show(intelligenceLabel, "character-creation-stats-intelligence", attributes.Intelligence.ToString());
-            Show(maxLifeLabel, "character-creation-stats-max-life", resources.MaxLife.ToString());
-            Show(maxManaLabel, "character-creation-stats-max-mana", resources.MaxMana.ToString());
-            Show(accuracyLabel, "character-creation-stats-accuracy", combat.Accuracy.ToString());
-            Show(evasionLabel, "character-creation-stats-evasion", combat.Evasion.ToString());
+            strengthLabel.text = attributes.Strength.ToString();
+            agilityLabel.text = attributes.Agility.ToString();
+            intelligenceLabel.text = attributes.Intelligence.ToString();
+            maxLifeLabel.text = resources.MaxLife.ToString();
+            maxManaLabel.text = resources.MaxMana.ToString();
+            accuracyLabel.text = combat.Accuracy.ToString();
+            evasionLabel.text = combat.Evasion.ToString();
         }
 
         private void ShowEmptyStats()
         {
-            Show(strengthLabel, "character-creation-stats-strength", EMPTY_VALUE);
-            Show(agilityLabel, "character-creation-stats-agility", EMPTY_VALUE);
-            Show(intelligenceLabel, "character-creation-stats-intelligence", EMPTY_VALUE);
-            Show(maxLifeLabel, "character-creation-stats-max-life", EMPTY_VALUE);
-            Show(maxManaLabel, "character-creation-stats-max-mana", EMPTY_VALUE);
-            Show(accuracyLabel, "character-creation-stats-accuracy", EMPTY_VALUE);
-            Show(evasionLabel, "character-creation-stats-evasion", EMPTY_VALUE);
-        }
+            Label[] statLabels = new[] 
+            { 
+                strengthLabel, 
+                agilityLabel, 
+                intelligenceLabel, 
+                maxLifeLabel, 
+                maxManaLabel, 
+                accuracyLabel, 
+                evasionLabel 
+            };
 
-        private static void Show(Label label, string key, string value)
-        {
-            label.text = string.Format(LocalizedTextProvider.GetText(key), value);
+            foreach (Label label in statLabels)
+            {
+                label.text = EMPTY_VALUE;
+            }
         }
     }
 }

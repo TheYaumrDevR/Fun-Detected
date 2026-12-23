@@ -6,13 +6,34 @@
         <fund:FunDetectedLabel name="stats-panel-title" label-key="character-creation-stats-title" class="character-creation-panel-title" />
         <engine:VisualElement name="stats-panel-divider" class="character-creation-panel-divider" />
         <engine:VisualElement name="stats-panel-content" class="stats-panel-content">
-            <engine:Label name="stats-strength" class="stats-panel-text" />
-            <engine:Label name="stats-agility" class="stats-panel-text" />
-            <engine:Label name="stats-intelligence" class="stats-panel-text" />
-            <engine:Label name="stats-max-life" class="stats-panel-text" />
-            <engine:Label name="stats-max-mana" class="stats-panel-text" />
-            <engine:Label name="stats-accuracy" class="stats-panel-text" />
-            <engine:Label name="stats-evasion" class="stats-panel-text" />
+            <engine:VisualElement class="stats-panel-row">
+                <fund:FunDetectedLabel label-key="character-creation-stats-strength" class="stats-panel-text stats-panel-description" />
+                <engine:Label name="stats-strength" class="stats-panel-text stats-panel-value" />
+            </engine:VisualElement>
+            <engine:VisualElement class="stats-panel-row">
+                <fund:FunDetectedLabel label-key="character-creation-stats-agility" class="stats-panel-text stats-panel-description" />
+                <engine:Label name="stats-agility" class="stats-panel-text stats-panel-value" />
+            </engine:VisualElement>
+            <engine:VisualElement class="stats-panel-row">
+                <fund:FunDetectedLabel label-key="character-creation-stats-intelligence" class="stats-panel-text stats-panel-description" />
+                <engine:Label name="stats-intelligence" class="stats-panel-text stats-panel-value" />
+            </engine:VisualElement>
+            <engine:VisualElement class="stats-panel-row">
+                <fund:FunDetectedLabel label-key="character-creation-stats-max-life" class="stats-panel-text stats-panel-description" />
+                <engine:Label name="stats-max-life" class="stats-panel-text stats-panel-value" />
+            </engine:VisualElement>
+            <engine:VisualElement class="stats-panel-row">
+                <fund:FunDetectedLabel label-key="character-creation-stats-max-mana" class="stats-panel-text stats-panel-description" />
+                <engine:Label name="stats-max-mana" class="stats-panel-text stats-panel-value" />
+            </engine:VisualElement>
+            <engine:VisualElement class="stats-panel-row">
+                <fund:FunDetectedLabel label-key="character-creation-stats-accuracy" class="stats-panel-text stats-panel-description" />
+                <engine:Label name="stats-accuracy" class="stats-panel-text stats-panel-value" />
+            </engine:VisualElement>
+            <engine:VisualElement class="stats-panel-row">
+                <fund:FunDetectedLabel label-key="character-creation-stats-evasion" class="stats-panel-text stats-panel-description" />
+                <engine:Label name="stats-evasion" class="stats-panel-text stats-panel-value" />
+            </engine:VisualElement>
         </engine:VisualElement>
     </engine:VisualElement>
 </engine:UXML>
