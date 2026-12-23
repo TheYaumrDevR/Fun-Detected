@@ -5,6 +5,7 @@ using UnityEngine;
 using UnityEngine.UIElements;
 
 using Org.Ethasia.Fundetected.Core.Map;
+using Org.Ethasia.Fundetected.IoAdapters;
 
 namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 {
@@ -42,6 +43,8 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             classDescriptionPanel = this.Q<InformationPanel>("class-description-panel");
             completionPanel = this.Q<CharacterCreationCompletionPanel>("character-creation-completion-panel");
 
+            CharacterNameValidationPresenter.CharacterCreationNameView = completionPanel;
+
             ApplyInitialState(classSelectionPanel, classDescriptionPanel, completionPanel);
             RegisterClassSelectionHandler();
             RegisterCharacterCreationConfirmationHandler();
@@ -54,7 +57,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
         private static void ApplyInitialState(ClassSelectionPanel classSelectionPanel, InformationPanel classDescriptionPanel, CharacterCreationCompletionPanel completionPanel)
         {
-            completionPanel.SetOkButtonEnabled(classSelectionPanel.HasSelection);
+            completionPanel.HasClassSelection = classSelectionPanel.HasSelection;
             classDescriptionPanel.Text = GetClassDescription(classSelectionPanel.SelectedClass);
         }
 
@@ -73,7 +76,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
         {
             classSelectionPanel.ClassSelected += characterClass =>
             {
-                completionPanel.SetOkButtonEnabled(true);
+                completionPanel.HasClassSelection = true;
                 classDescriptionPanel.Text = GetClassDescription(characterClass);
                 ClassSelected?.Invoke(characterClass);
             };

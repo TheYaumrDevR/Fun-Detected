@@ -51,6 +51,10 @@ namespace Org.Ethasia.Fundetected.Technical
             { "character-creation-class-description-title", "Class Description" },
             { "character-creation-character-name", "Character Name:" },
 
+            { "character-name-validation-empty", "Please enter a name for your mercenary." },
+            { "character-name-validation-too-long", "The name may not be longer than 20 characters." },
+            { "character-name-validation-invalid-characters", "The name may only contain letters and spaces." },
+
             { "class-name-jock", "Jock" },
             { "class-name-duelist", "Duelist" },
             { "class-name-battlemage", "Battlemage" },

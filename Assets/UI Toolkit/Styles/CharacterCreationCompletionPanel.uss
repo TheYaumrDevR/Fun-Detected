@@ -66,3 +66,17 @@
 .character-creation-completion-button-first {
     margin-right: 6px;
 }
+
+.character-name-validation-label {
+    display: none;
+    color: #e0675c;
+    font-size: 14px;
+    margin: 4px 0 0 0;
+    padding: 0;
+    -unity-text-align: middle-left;
+    flex-shrink: 0;
+}
+
+.character-name-validation-label--visible {
+    display: flex;
+}

@@ -1,10 +1,10 @@
 .character-creation-window .fundetected-window {
     width: 795px;
-    height: 540px;
+    height: 548px;
     max-width: 795px;
-    max-height: 540px;
+    max-height: 548px;
     min-width: 795px;
-    min-height: 540px;
+    min-height: 548px;
     flex-shrink: 0;
     flex-grow: 0;
 }

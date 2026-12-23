@@ -5,6 +5,7 @@ using Org.Ethasia.Fundetected.Interactors.Initialization;
 using Org.Ethasia.Fundetected.Interactors.Map;
 using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
+using Org.Ethasia.Fundetected.IoAdapters;
 
 namespace Org.Ethasia.Fundetected.Ioadapters
 {
@@ -31,6 +32,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
         private IInventoryPresenter inventoryPresenter;
         private IGamePersistenceService gamePersistenceService;
         private ICharacterCreationStatsPresenter characterCreationStatsPresenter;
+        private ICharacterNameValidationPresenter characterNameValidationPresenter;
 
         public override ICharacterClassMasterDataProvider GetCharacterClassMasterDataProviderInstance()
         {
@@ -80,6 +82,16 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             }
 
             return battleLogPrinter;
+        }
+
+        public override ICharacterNameValidationPresenter GetCharacterNameValidationPresenterInstance()
+        {
+            if (null == characterNameValidationPresenter)
+            {
+                characterNameValidationPresenter = new CharacterNameValidationPresenter();
+            }
+
+            return characterNameValidationPresenter;
         }
 
         public override IPlayerMovementController GetPlayerMovementControllerInstance()

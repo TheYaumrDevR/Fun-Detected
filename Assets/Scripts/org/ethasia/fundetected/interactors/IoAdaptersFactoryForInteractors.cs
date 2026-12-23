@@ -41,5 +41,6 @@ namespace Org.Ethasia.Fundetected.Interactors
         public abstract IInventoryPresenter GetInventoryPresenterInstance();
         public abstract IGamePersistenceService GetGamePersistenceServiceInstance();
         public abstract ICharacterCreationStatsPresenter GetCharacterCreationStatsPresenterInstance();
+        public abstract ICharacterNameValidationPresenter GetCharacterNameValidationPresenterInstance();
     }
 }
