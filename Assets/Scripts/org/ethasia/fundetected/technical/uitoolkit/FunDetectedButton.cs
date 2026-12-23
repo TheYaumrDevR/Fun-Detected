@@ -6,6 +6,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
     public partial class FunDetectedButton : Button
     {
         private string labelKey;
+        private string labelEnumKey;
 
         [UxmlAttribute]
         public string LabelKey
@@ -22,6 +23,25 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
                 if (!string.IsNullOrEmpty(value))
                 {
                     text = LocalizedTextProvider.GetText(value);
+                }
+            }
+        }
+
+        [UxmlAttribute]
+        public string LabelEnumKey
+        {
+            get
+            {
+                return labelEnumKey;
+            }
+
+            set
+            {
+                labelEnumKey = value;
+
+                if (!string.IsNullOrEmpty(value))
+                {
+                    text = LocalizedTextProvider.GetEnumTextByName(value);
                 }
             }
         }

@@ -46,8 +46,12 @@ namespace Org.Ethasia.Fundetected.Technical
 
         public string GetLocalizedEnumString<T>(T enumValue) where T : Enum
         {
-            var key = enumValue.ToString();
-            return localizedStrings.TryGetValue(key, out var value) ? value : key;
+            return GetLocalizedEnumStringByName(enumValue.ToString());
+        }
+
+        public string GetLocalizedEnumStringByName(string enumName)
+        {
+            return localizedStrings.TryGetValue(enumName, out var value) ? value : enumName;
         }
     }
 }

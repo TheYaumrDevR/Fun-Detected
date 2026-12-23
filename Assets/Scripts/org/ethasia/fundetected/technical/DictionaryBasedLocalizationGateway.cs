@@ -37,6 +37,7 @@ namespace Org.Ethasia.Fundetected.Technical
             { "save-game-confirmation-title", "Save Game" },
             { "save-game-confirmation-text", "Saving the game will overwrite your last save. Are you sure?" },
 
+            { "load-game-title", "Select Character" },
             { "play-button-label", "Play" },
 
             { "load-character-level-label", "Level: {0} {1}" },
@@ -59,13 +60,6 @@ namespace Org.Ethasia.Fundetected.Technical
             { "character-name-validation-empty", "Please enter a name for your mercenary." },
             { "character-name-validation-too-long", "The name may not be longer than 20 characters." },
             { "character-name-validation-invalid-characters", "The name may only contain letters and spaces." },
-
-            { "class-name-jock", "Jock" },
-            { "class-name-duelist", "Duelist" },
-            { "class-name-battlemage", "Battlemage" },
-            { "class-name-zoomer", "Zoomer" },
-            { "class-name-magician", "Magician" },
-            { "class-name-cuck", "Cuck" },
 
             { "character-creation-stats-strength", "Strength:" },
             { "character-creation-stats-agility", "Agility:" },

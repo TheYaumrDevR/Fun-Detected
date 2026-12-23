@@ -10,5 +10,10 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
         {
             return enumValue.ToString();
         }
+
+        public string GetLocalizedEnumStringByName(string enumName)
+        {
+            return enumName;
+        }
     }
 }

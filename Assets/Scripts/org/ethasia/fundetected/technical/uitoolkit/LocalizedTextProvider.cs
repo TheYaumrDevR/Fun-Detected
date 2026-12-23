@@ -24,5 +24,12 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
             return enumLocalizationGateway.GetLocalizedEnumString(enumValue);
         }
+
+        public static string GetEnumTextByName(string enumName)
+        {
+            enumLocalizationGateway ??= TechnicalFactory.GetInstance().CreateEnumLocalizationGateway();
+
+            return enumLocalizationGateway.GetLocalizedEnumStringByName(enumName);
+        }
     }
 }

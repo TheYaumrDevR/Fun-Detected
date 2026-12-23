@@ -7,12 +7,12 @@
         <fund:FunDetectedLabel name="class-selection-title" label-key="character-creation-choose-class-title" class="character-creation-panel-title" />
         <engine:VisualElement name="class-selection-divider" class="character-creation-panel-divider" />
         <engine:VisualElement name="class-selection-buttons" class="class-selection-buttons">
-            <fund:FunDetectedButton name="jock-button" label-key="class-name-jock" class="fundetected-button class-selection-button" />
-            <fund:FunDetectedButton name="duelist-button" label-key="class-name-duelist" class="fundetected-button class-selection-button" />
-            <fund:FunDetectedButton name="zoomer-button" label-key="class-name-zoomer" class="fundetected-button class-selection-button" />
-            <fund:FunDetectedButton name="cuck-button" label-key="class-name-cuck" class="fundetected-button class-selection-button" />
-            <fund:FunDetectedButton name="magician-button" label-key="class-name-magician" class="fundetected-button class-selection-button" />
-            <fund:FunDetectedButton name="battlemage-button" label-key="class-name-battlemage" class="fundetected-button class-selection-button class-selection-button-last" />
+            <fund:FunDetectedButton name="jock-button" label-enum-key="JOCK" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="duelist-button" label-enum-key="DUELIST" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="zoomer-button" label-enum-key="ZOOMER" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="cuck-button" label-enum-key="CUCK" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="magician-button" label-enum-key="MAGICIAN" class="fundetected-button class-selection-button" />
+            <fund:FunDetectedButton name="battlemage-button" label-enum-key="BATTLE_MAGE" class="fundetected-button class-selection-button class-selection-button-last" />
         </engine:VisualElement>
     </engine:VisualElement>
 </engine:UXML>
