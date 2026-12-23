@@ -11,7 +11,6 @@ namespace Org.Ethasia.Fundetected.Technical
     public class CharacterCreationScreen : MonoBehaviour
     {
         [SerializeField]
-        private ClassSelectionScreenController classSelectionScreenController;
         private CharacterCreationStatsInformationInteractor statsInteractor;
 
         void Start()
@@ -20,7 +19,6 @@ namespace Org.Ethasia.Fundetected.Technical
             CharacterCreationWindow characterCreationWindow = root.Q<CharacterCreationWindow>("CharacterCreationWindow");
             CharacterCreationStatsPanel statsPanel = root.Q<CharacterCreationStatsPanel>("character-creation-stats-panel");
 
-            characterCreationWindow.ClassConfirmed += classSelectionScreenController.OnClassConfirmed;
             CharacterCreationStatsPresenter.View = statsPanel;
 
             statsInteractor = new CharacterCreationStatsInformationInteractor();

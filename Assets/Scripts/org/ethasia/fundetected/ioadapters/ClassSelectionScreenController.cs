@@ -1,19 +1,21 @@
-using UnityEngine;
-using UnityEngine.SceneManagement;
-
 using Org.Ethasia.Fundetected.Core;
 using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.Interactors.Initialization;
+using Org.Ethasia.Fundetected.Ioadapters.Technical;
 
 namespace Org.Ethasia.Fundetected.Ioadapters
 {
-    public class ClassSelectionScreenController : MonoBehaviour
+    public class ClassSelectionScreenController
     {     
-        private StartGameInteractor startGameInteractor;
+        private const string MAIN_GAME_SCENE = "MainGame";
 
-        public void Start()
+        private StartGameInteractor startGameInteractor;
+        private ISceneLoader sceneLoader;
+
+        public ClassSelectionScreenController()
         {
             startGameInteractor = new StartGameInteractor();
+            sceneLoader = TechnicalFactory.GetInstance().CreateSceneLoader();
         }
 
         public void OnClassConfirmed(CharacterClasses characterClass, string characterName)
@@ -23,7 +25,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
                 return;
             }
 
-            SceneManager.LoadScene("MainGame");
+            sceneLoader.LoadScene(MAIN_GAME_SCENE);
             startGameInteractor.CreateCharacterAndStartGame(characterClass, characterName);
         }
     }

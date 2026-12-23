@@ -6,6 +6,7 @@ using UnityEngine.UIElements;
 
 using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.IoAdapters;
+using Org.Ethasia.Fundetected.Ioadapters;
 
 namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 {
@@ -26,7 +27,8 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
         private InformationPanel classDescriptionPanel;
         private CharacterCreationCompletionPanel completionPanel;
 
-        public event Action<CharacterClasses, string> ClassConfirmed;
+        private ClassSelectionScreenController classSelectionScreenController;
+
         public event Action<CharacterClasses> ClassSelected;
 
         protected override string GetBaseWindowName()
@@ -42,6 +44,8 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             classSelectionPanel = this.Q<ClassSelectionPanel>("ClassSelectionPanel");
             classDescriptionPanel = this.Q<InformationPanel>("class-description-panel");
             completionPanel = this.Q<CharacterCreationCompletionPanel>("character-creation-completion-panel");
+
+            classSelectionScreenController = new ClassSelectionScreenController();
 
             CharacterNameValidationPresenter.CharacterCreationNameView = completionPanel;
 
@@ -90,7 +94,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
                 if (selectedClass.HasValue)
                 {
-                    ClassConfirmed?.Invoke(selectedClass.Value, characterName);
+                    classSelectionScreenController.OnClassConfirmed(selectedClass.Value, characterName);
                 }
             };
         }
