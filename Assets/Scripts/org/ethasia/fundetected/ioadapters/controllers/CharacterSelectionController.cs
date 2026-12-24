@@ -37,7 +37,12 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
 
                 if (Enum.TryParse(player.CharacterClass, out CharacterClasses characterClass))
                 {
-                    result.Add(new CharacterListEntry(player.Name, player.Level, characterClass, player.AreaPosition.AreaId));
+                    result.Add(new CharacterListEntry.Builder()
+                        .SetCharacterName(player.Name)
+                        .SetLevel(player.Level)
+                        .SetCharacterClass(characterClass)
+                        .SetMapName(player.AreaPosition.AreaId)
+                        .Build());
                 }
             }
 

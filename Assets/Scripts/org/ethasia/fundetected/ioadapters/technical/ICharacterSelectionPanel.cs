@@ -7,14 +7,6 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
 {
     public struct CharacterListEntry
     {
-        public CharacterListEntry(string characterName, int level, CharacterClasses characterClass, string mapName)
-        {
-            CharacterName = characterName;
-            Level = level;
-            CharacterClass = characterClass;
-            MapName = mapName;
-        }
-
         public string CharacterName 
         { 
             get; 
@@ -37,6 +29,49 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
         { 
             get; 
             private set;
+        }
+
+        public class Builder
+        {
+            private string characterName;
+            private int level;
+            private CharacterClasses characterClass;
+            private string mapName;
+
+            public Builder SetCharacterName(string value)
+            {
+                characterName = value;
+                return this;
+            }
+
+            public Builder SetLevel(int value)
+            {
+                level = value;
+                return this;
+            }
+
+            public Builder SetCharacterClass(CharacterClasses value)
+            {
+                characterClass = value;
+                return this;
+            }
+
+            public Builder SetMapName(string value)
+            {
+                mapName = value;
+                return this;
+            }
+
+            public CharacterListEntry Build()
+            {
+                return new CharacterListEntry
+                {
+                    CharacterName = characterName,
+                    Level = level,
+                    CharacterClass = characterClass,
+                    MapName = mapName
+                };
+            }
         }
     }
 
