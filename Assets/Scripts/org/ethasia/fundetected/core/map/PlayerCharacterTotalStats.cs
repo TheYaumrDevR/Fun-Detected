@@ -141,6 +141,13 @@ namespace Org.Ethasia.Fundetected.Core.Map
             CurrentMana = MaximumMana;
         }
 
+        public void RestoreCurrentLifeAndMana(int life, int mana)
+        {
+            // A character saved while dead is revived with full life
+            CurrentLife = life > 0 ? System.Math.Min(life, MaximumLife) : MaximumLife;
+            CurrentMana = System.Math.Max(0, System.Math.Min(mana, MaximumMana));
+        }
+
         public void ReduceCurrentLifeBy(int damage)
         {
             CurrentLife -= damage;

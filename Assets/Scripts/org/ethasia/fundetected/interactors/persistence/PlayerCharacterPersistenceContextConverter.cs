@@ -10,7 +10,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
 {
     public class PlayerCharacterPersistenceContextConverter
     {
-        private const string AFFIX_TYPE_IMPLICIT = "IMPLICIT";
+        internal const string AFFIX_TYPE_IMPLICIT = "IMPLICIT";
         private const string AFFIX_TYPE_PREFIX = "PREFIX";
         private const string AFFIX_TYPE_SUFFIX = "SUFFIX";
 

@@ -9,43 +9,17 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
     {
         public static Weapon ConvertWeaponMasterDataToWeapon(WeaponMasterData weaponMasterData)
         {
-            Weapon.Builder weaponBuilder = new Weapon.Builder()
-                .SetMinToMaxPhysicalDamage(weaponMasterData.MinToMaxPhysicalDamage)
-                .SetMinToMaxSpellDamage(weaponMasterData.MinToMaxSpellDamage)
-                .SetSkillsPerSecond(weaponMasterData.SkillsPerSecond)
-                .SetCriticalStrikeChance(weaponMasterData.CriticalStrikeChance)
-                .SetWeaponRange(weaponMasterData.WeaponRange);
-
-            ConvertEquipmentFields(weaponBuilder, weaponMasterData);
-            ConvertItemFields(weaponBuilder, weaponMasterData);
-
-            return weaponBuilder.Build();
+            return CreateWeaponBuilder(weaponMasterData).Build();
         }
 
         public static Armor ConvertArmorMasterDataToArmor(ArmorMasterData armorMasterData)
         {
-            Armor.Builder armorBuilder = new Armor.Builder()
-                .SetArmorValue(armorMasterData.ArmorValue)
-                .SetMovementSpeedAddend(armorMasterData.MovementSpeedAddend);
-
-            ConvertEquipmentFields(armorBuilder, armorMasterData);
-            ConvertItemFields(armorBuilder, armorMasterData);
-
-            armorBuilder.SetFirstImplicit(armorMasterData.FirstImplicit?.ToRollableEquipmentAffix());
-
-            return armorBuilder.Build();
+            return CreateArmorBuilder(armorMasterData).Build();
         }
 
         public static Jewelry ConvertJewelryMasterDataToJewelry(JewelryMasterData jewelryMasterData)
         {
-            Jewelry.Builder jewelryBuilder = new Jewelry.Builder();
-
-            ConvertEquipmentFields(jewelryBuilder, jewelryMasterData);
-            ConvertItemFields(jewelryBuilder, jewelryMasterData);
-
-            jewelryBuilder.SetFirstImplicit(jewelryMasterData.FirstImplicit?.ToRollableEquipmentAffix());
-
-            return jewelryBuilder.Build();
+            return CreateJewelryBuilder(jewelryMasterData).Build();
         }
 
         public static RecoveryPotion ConvertRecoveryPotionMasterDataToPotion(RecoveryPotionMasterData potionMasterData)
@@ -61,6 +35,45 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             potionBuilder.SetMinimumItemLevel(potionMasterData.MinimumItemLevel);
 
             return potionBuilder.Build();
+        }
+
+        public static Weapon.Builder CreateWeaponBuilder(WeaponMasterData weaponMasterData)
+        {
+            Weapon.Builder result = new Weapon.Builder()
+                .SetMinToMaxPhysicalDamage(weaponMasterData.MinToMaxPhysicalDamage)
+                .SetMinToMaxSpellDamage(weaponMasterData.MinToMaxSpellDamage)
+                .SetSkillsPerSecond(weaponMasterData.SkillsPerSecond)
+                .SetCriticalStrikeChance(weaponMasterData.CriticalStrikeChance)
+                .SetWeaponRange(weaponMasterData.WeaponRange);
+
+            ConvertEquipmentFields(result, weaponMasterData);
+            ConvertItemFields(result, weaponMasterData);
+
+            return result;
+        }
+
+        public static Armor.Builder CreateArmorBuilder(ArmorMasterData armorMasterData)
+        {
+            Armor.Builder result = new Armor.Builder()
+                .SetArmorValue(armorMasterData.ArmorValue)
+                .SetMovementSpeedAddend(armorMasterData.MovementSpeedAddend);
+
+            ConvertEquipmentFields(result, armorMasterData);
+            ConvertItemFields(result, armorMasterData);
+            result.SetFirstImplicit(armorMasterData.FirstImplicit?.ToRollableEquipmentAffix());
+
+            return result;
+        }
+
+        public static Jewelry.Builder CreateJewelryBuilder(JewelryMasterData jewelryMasterData)
+        {
+            Jewelry.Builder result = new Jewelry.Builder();
+
+            ConvertEquipmentFields(result, jewelryMasterData);
+            ConvertItemFields(result, jewelryMasterData);
+            result.SetFirstImplicit(jewelryMasterData.FirstImplicit?.ToRollableEquipmentAffix());
+
+            return result;
         }
 
         private static void ConvertEquipmentFields<TBuilder>(Equipment.Builder<TBuilder> equipmentBuilder, ItemMasterData itemMasterData)

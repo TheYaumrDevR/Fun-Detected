@@ -1,6 +1,7 @@
 using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.Interactors.Combat;
 using Org.Ethasia.Fundetected.Interactors.Initialization;
+using Org.Ethasia.Fundetected.Interactors.Items;
 using Org.Ethasia.Fundetected.Interactors.Map;
 using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
@@ -42,5 +43,6 @@ namespace Org.Ethasia.Fundetected.Interactors
         public abstract IGamePersistenceService GetGamePersistenceServiceInstance();
         public abstract ICharacterCreationStatsPresenter GetCharacterCreationStatsPresenterInstance();
         public abstract ICharacterNameValidationPresenter GetCharacterNameValidationPresenterInstance();
+        public abstract IItemMasterDataProvider GetItemMasterDataProviderInstance();    
     }
 }

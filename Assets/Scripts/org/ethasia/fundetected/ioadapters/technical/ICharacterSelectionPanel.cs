@@ -7,6 +7,12 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
 {
     public struct CharacterListEntry
     {
+        public string Id
+        {
+            get;
+            private set;
+        }
+
         public string CharacterName 
         { 
             get; 
@@ -33,10 +39,17 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
 
         public class Builder
         {
+            private string id;
             private string characterName;
             private int level;
             private CharacterClasses characterClass;
             private string mapName;
+
+            public Builder SetId(string value)
+            {
+                id = value;
+                return this;
+            }
 
             public Builder SetCharacterName(string value)
             {
@@ -66,6 +79,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
             {
                 return new CharacterListEntry
                 {
+                    Id = id,
                     CharacterName = characterName,
                     Level = level,
                     CharacterClass = characterClass,

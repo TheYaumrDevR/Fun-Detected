@@ -57,6 +57,12 @@ namespace Org.Ethasia.Fundetected.Core.Items
             return ItemClass.CreateInventoryShape(this);
         }
 
+        public void RestoreIdentity(string uniqueId, int itemLevel)
+        {
+            UniqueId = uniqueId;
+            ItemLevel = itemLevel;
+        }
+
         public Item CloneWithItemLevel(int itemLevel)
         {
             Item result = Clone();

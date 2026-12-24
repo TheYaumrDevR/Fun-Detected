@@ -2,6 +2,7 @@ using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.Interactors;
 using Org.Ethasia.Fundetected.Interactors.Combat;
 using Org.Ethasia.Fundetected.Interactors.Initialization;
+using Org.Ethasia.Fundetected.Interactors.Items;
 using Org.Ethasia.Fundetected.Interactors.Map;
 using Org.Ethasia.Fundetected.Interactors.Persistence;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
@@ -33,6 +34,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
         private IGamePersistenceService gamePersistenceService;
         private ICharacterCreationStatsPresenter characterCreationStatsPresenter;
         private ICharacterNameValidationPresenter characterNameValidationPresenter;
+        private IItemMasterDataProvider itemMasterDataProvider;
 
         public override ICharacterClassMasterDataProvider GetCharacterClassMasterDataProviderInstance()
         {
@@ -252,6 +254,16 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             }
 
             return characterCreationStatsPresenter;
+        }
+
+        public override IItemMasterDataProvider GetItemMasterDataProviderInstance()
+        {
+            if (null == itemMasterDataProvider)
+            {
+                itemMasterDataProvider = new ItemMasterDataProvider();
+            }
+
+            return itemMasterDataProvider;
         }
     }
 }

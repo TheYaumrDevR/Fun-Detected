@@ -5,6 +5,13 @@ namespace Org.Ethasia.Fundetected.Ioadapters
 {
     public class PotionMasterDataProvider
     {
+        private const string ID_TINY_LIFE_POTION = "Masterdata/Item/Potion/TinyLifePotion";
+
+        public RecoveryPotionMasterData GetMasterDataByUniqueId(string uniqueId)
+        {
+            return uniqueId == ID_TINY_LIFE_POTION ? GetTinyLifePotionMasterData() : null;
+        }
+
         public RecoveryPotionMasterData GetTinyLifePotionMasterData()
         {
             RecoveryPotionMasterData.Builder builder = new RecoveryPotionMasterData.Builder()
@@ -14,6 +21,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
                 .SetRecoveryAmount(70)
                 .SetUses(3);
 
+            builder.SetUniqueId(ID_TINY_LIFE_POTION);
             builder.SetCollisionShapeDistanceToLeftEdgeFromCenter(1);
             builder.SetCollisionShapeDistanceToRightEdgeFromCenter(2);
             builder.SetCollisionShapeDistanceToTopEdgeFromCenter(5);
