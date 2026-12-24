@@ -8,6 +8,9 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
     {
         private static GuiWindowsControllerMock guiWindowsControllerMockInstance = new GuiWindowsControllerMock();
         private MainMenuWindowMock mainMenuWindowMock = new MainMenuWindowMock();
+        private FileStoreMock fileStoreMock = new FileStoreMock();
+        private JsonSerializerMock jsonSerializerMock = new JsonSerializerMock();
+        private SaveLocationProviderMock saveLocationProviderMock = new SaveLocationProviderMock();
 
         public ApplicationQuitActionMock LastCreatedApplicationQuitAction
         {
@@ -117,17 +120,17 @@ namespace Org.Ethasia.Fundetected.Technical.Mocks
 
         public override IFileStore GetFileStoreInstance()
         {
-            return null;
+            return fileStoreMock;
         }
 
         public override IJsonSerializer GetJsonSerializerInstance()
         {
-            return null;
+            return jsonSerializerMock;
         }
 
         public override ISaveLocationProvider GetSaveLocationProviderInstance()
         {
-            return null;
+            return saveLocationProviderMock;
         }
 
         public override IApplicationQuitAction CreateApplicationQuitAction()
