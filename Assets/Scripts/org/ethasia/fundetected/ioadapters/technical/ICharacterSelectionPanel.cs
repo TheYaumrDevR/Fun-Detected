@@ -7,6 +7,14 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
 {
     public struct CharacterListEntry
     {
+        public CharacterListEntry(string characterName, int level, CharacterClasses characterClass, string mapName)
+        {
+            CharacterName = characterName;
+            Level = level;
+            CharacterClass = characterClass;
+            MapName = mapName;
+        }
+
         public string CharacterName 
         { 
             get; 

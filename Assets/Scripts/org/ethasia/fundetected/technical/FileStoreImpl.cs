@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.IO;
 
 using Org.Ethasia.Fundetected.Ioadapters.Technical;
@@ -22,6 +23,23 @@ namespace Org.Ethasia.Fundetected.Technical
             }
 
             File.Move(temporaryPath, finalPath);
+        }
+
+        public List<string> LoadAll(string directory, string fileExtension)
+        {
+            List<string> result = new List<string>();
+
+            if (!Directory.Exists(directory))
+            {
+                return result;
+            }
+
+            foreach (string filePath in Directory.GetFiles(directory, "*" + fileExtension))
+            {
+                result.Add(File.ReadAllText(filePath));
+            }
+
+            return result;
         }
     }
 }
