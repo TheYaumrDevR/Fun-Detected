@@ -1,12 +1,12 @@
 .character-selection-panel {
-    width: 941px;
-    height: 484px;
+    width: 700px;
+    height: 380px;
     flex-shrink: 0;
     background-color: #1f1f1f;
 }
 
 .character-selection-list {
-    height: 391px;
+    height: 287px;
     flex-shrink: 0;
     margin: 18px 18px 0 18px;
     border-width: 3px;
