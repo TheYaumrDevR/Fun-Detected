@@ -40,7 +40,7 @@ namespace Org.Ethasia.Fundetected.Technical
             { "load-game-title", "Select Character" },
             { "play-button-label", "Play" },
 
-            { "load-character-level-label", "Level: {0} {1}" },
+            { "load-character-level-label", "Level {0} {1}" },
             
             { "weapon-tooltip-phys-dam", "Physical Damage: <b>{0}-{1}</b>" },
             { "weapon-tooltip-spell-dam", "Spell Damage: <b>{0}-{1}</b>" },
