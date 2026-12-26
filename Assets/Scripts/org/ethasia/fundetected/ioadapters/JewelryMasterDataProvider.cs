@@ -74,6 +74,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
                 .SetName("Diamond Band")
                 .SetItemClass(ItemClass.RING)
                 .SetMinimumItemLevel(5)
+                .SetMaterial(ItemMaterials.METAL_RING)
                 .SetFirstImplicit(implicitsMasterDataProvider.CreateIncPhysicalDamageWithAttacksPercentDiamondBand());
 
             builder.SetUniqueId("Masterdata/Item/Equipment/Jewelry/Ring/DiamondBand");
@@ -108,6 +109,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
                 .SetName("Ironspike Band")
                 .SetItemClass(ItemClass.RING)
                 .SetMinimumItemLevel(1)
+                .SetMaterial(ItemMaterials.METAL_RING)
                 .SetFirstImplicit(implicitsMasterDataProvider.CreatePlusGlobalMinMaxDamageToAttacksIronspikeBand());
 
             builder.SetUniqueId("Masterdata/Item/Equipment/Jewelry/Ring/IronspikeBand");

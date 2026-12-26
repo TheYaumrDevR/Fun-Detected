@@ -33,6 +33,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
         public AudioClip metalWeaponItemMaterialSound;
         public AudioClip leatherArmorItemMaterialSound;
+        public AudioClip metalRingItemMaterialSound;
 
         public static SoundPlayer GetInstance()
         {
@@ -52,7 +53,8 @@ namespace Org.Ethasia.Fundetected.Technical
             itemMaterialSoundsByName = new Dictionary<string, AudioClip>
             {
                 { "METAL_WEAPON", metalWeaponItemMaterialSound },
-                { "LEATHER_ARMOR", leatherArmorItemMaterialSound }
+                { "LEATHER_ARMOR", leatherArmorItemMaterialSound },
+                { "METAL_RING", metalRingItemMaterialSound }
             };
         }
 
