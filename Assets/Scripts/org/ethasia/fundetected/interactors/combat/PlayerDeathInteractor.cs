@@ -13,6 +13,9 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat
 
             Tombstone tombstone = Area.ActiveArea.AddTombstoneAtPlayerPosition();
             tombstone.PhysicsBody.RegisterStopFallingEventObserver(new TombstoneLandedDeathNotificationObserver(lostExperiencePoints));
+
+            ISoundPresenter soundPresenter = IoAdaptersFactoryForCore.GetInstance().GetSoundPresenterInstance();
+            soundPresenter.PlayPlayerDeathSound();
         }
 
         public void NotifyPlayerTombstoneLanded(int lostExperiencePoints)

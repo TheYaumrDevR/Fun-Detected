@@ -30,6 +30,7 @@ namespace Org.Ethasia.Fundetected.Technical
         public AudioClip droppedItemPickedUpSound;
         public AudioClip inventoryGrabItemSound;
         public AudioClip levelUpSound;
+        public AudioClip playerDeathSound;
         public AudioClip playerGraveStoneGroundHitSound;
 
         public AudioClip metalWeaponItemMaterialSound;
@@ -157,6 +158,11 @@ namespace Org.Ethasia.Fundetected.Technical
         public void PlayLevelUpSound()
         {
             globalAudioSource.PlayOneShot(levelUpSound);
+        }
+
+        public void PlayPlayerDeathSound()
+        {
+            globalAudioSource.PlayOneShot(playerDeathSound);
         }
 
         public void PlayPlayerGraveStoneGroundHitSound()

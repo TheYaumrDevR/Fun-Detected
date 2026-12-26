@@ -106,6 +106,16 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             }
         }
 
+        public void PlayPlayerDeathSound()
+        {
+            ISoundPlayer soundPlayer = TechnicalFactory.GetInstance().GetSoundPlayerInstance();
+
+            if (null != soundPlayer)
+            {
+                soundPlayer.PlayPlayerDeathSound();
+            }
+        }
+
         public void PlayPlayerGraveStoneGroundHitSound()
         {
             ISoundPlayer soundPlayer = TechnicalFactory.GetInstance().GetSoundPlayerInstance();

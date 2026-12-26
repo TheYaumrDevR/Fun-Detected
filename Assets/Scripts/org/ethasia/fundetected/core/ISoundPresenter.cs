@@ -14,6 +14,7 @@ namespace Org.Ethasia.Fundetected.Core
         void PlayDroppedItemPickedUpSound();
         void PlayInventoryGrabItemSound();
         void PlayLevelUpSound();
+        void PlayPlayerDeathSound();
         void PlayPlayerGraveStoneGroundHitSound();
         void PlayItemMaterialSound(ItemMaterials itemMaterial);
     }
