@@ -54,6 +54,10 @@ namespace Org.Ethasia.Fundetected.Core.Mocks
         {
         }
 
+        public void PlayPlayerGraveStoneGroundHitSound()
+        {
+        }
+
         public void PlayItemMaterialSound(ItemMaterials itemMaterial)
         {
         }

@@ -1,3 +1,4 @@
+using Org.Ethasia.Fundetected.Core;
 using Org.Ethasia.Fundetected.Core.Combat;
 using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.Interactors.Presentation;
@@ -18,6 +19,9 @@ namespace Org.Ethasia.Fundetected.Interactors.Combat
         {
             IGuiWindowsPresenter guiWindowsPresenter = IoAdaptersFactoryForInteractors.GetInstance().GetGuiWindowsPresenterInstance();
             guiWindowsPresenter.ShowDeathOverlay(lostExperiencePoints);
+
+            ISoundPresenter soundPresenter = IoAdaptersFactoryForCore.GetInstance().GetSoundPresenterInstance();
+            soundPresenter.PlayPlayerGraveStoneGroundHitSound();
         }
 
         public bool IsPlayerDead()
