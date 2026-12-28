@@ -11,11 +11,14 @@ namespace Org.Ethasia.Fundetected.Technical
 
         private const string ITEM_BEAM_RESOURCE_PATH = "Images/Items/ItemBeam";
         private const string ITEM_BEAM_MATERIAL_RESOURCE_PATH = "Materials/ItemBeamPulse";
+        private const string ITEM_BOB_MATERIAL_RESOURCE_PATH = "Materials/ItemBobSprite";
 
         private static readonly int itemBeamPulsePhaseId = Shader.PropertyToID("_PulsePhase");
+        private static readonly int bobStartTimeId = Shader.PropertyToID("_BobStartTime");
 
         private Material itemBeamMaterial;
         private MaterialPropertyBlock itemBeamPropertyBlock;
+        private Material itemBobMaterial;
 
         private Dictionary<string, GameObject> renderedItemById = new Dictionary<string, GameObject>();
         private Dictionary<string, GameObject> renderedItemLabelById = new Dictionary<string, GameObject>();
@@ -113,7 +116,7 @@ namespace Org.Ethasia.Fundetected.Technical
                 renderedItemLabelById.Add(renderData.Id, itemLabel);
 
                 RenderItemBeam(renderData, droppedItem);
-                StopSpinning(renderData.Id);
+                StartBobbing(renderData.Id);
             }
         }
 
@@ -182,6 +185,33 @@ namespace Org.Ethasia.Fundetected.Technical
             }  
         }
 
+        private void StartBobbing(string itemId)
+        {
+            SpriteRenderer spriteRenderer = renderedItemById[itemId].GetComponent<SpriteRenderer>();
+
+            if (null == itemBobMaterial)
+            {
+                itemBobMaterial = Resources.Load<Material>(ITEM_BOB_MATERIAL_RESOURCE_PATH);
+            }
+
+            MaterialPropertyBlock block = new MaterialPropertyBlock();
+            spriteRenderer.GetPropertyBlock(block);
+
+            if (null != itemBobMaterial)
+            {
+                // The spin material was created for this item only, so free it.
+                Destroy(spriteRenderer.sharedMaterial);
+                spriteRenderer.sharedMaterial = itemBobMaterial;
+                block.SetFloat(bobStartTimeId, Time.timeSinceLevelLoad);
+            }
+            else
+            {
+                block.SetFloat("_Speed", 0f);
+            }
+
+            spriteRenderer.SetPropertyBlock(block);
+        }
+
         private static void AlignBeamBottomWithItemBottom(SpriteRenderer beamRenderer, SpriteRenderer itemRenderer)
         {
             float itemBottom = itemRenderer.bounds.min.y;
@@ -199,18 +229,6 @@ namespace Org.Ethasia.Fundetected.Technical
                 Destroy(renderedItem);
                 dictionary.Remove(itemId);
             }
-        }
-
-        private void StopSpinning(string itemId)
-        {
-            GameObject droppedItem = renderedItemById[itemId];
-            SpriteRenderer spriteRenderer = droppedItem.GetComponent<SpriteRenderer>();
-
-            MaterialPropertyBlock block = new MaterialPropertyBlock();
-
-            spriteRenderer.GetPropertyBlock(block);
-            block.SetFloat("_Speed", 0f);
-            spriteRenderer.SetPropertyBlock(block);
         }
     }
 }
