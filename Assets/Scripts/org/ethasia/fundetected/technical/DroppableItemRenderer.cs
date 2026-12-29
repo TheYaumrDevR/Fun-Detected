@@ -16,9 +16,11 @@ namespace Org.Ethasia.Fundetected.Technical
         private static readonly int itemBeamPulsePhaseId = Shader.PropertyToID("_PulsePhase");
         private static readonly int bobStartTimeId = Shader.PropertyToID("_BobStartTime");
 
+        private Material itemSpinMaterial;
         private Material itemBeamMaterial;
-        private MaterialPropertyBlock itemBeamPropertyBlock;
         private Material itemBobMaterial;
+
+        private MaterialPropertyBlock itemBeamPropertyBlock;
 
         private Dictionary<string, GameObject> renderedItemById = new Dictionary<string, GameObject>();
         private Dictionary<string, GameObject> renderedItemLabelById = new Dictionary<string, GameObject>();
@@ -39,6 +41,14 @@ namespace Org.Ethasia.Fundetected.Technical
         void Awake()
         {
             instance = this;
+
+            itemSpinMaterial = new Material(Shader.Find("Unlit/VertexSpinSprite"));
+            itemSpinMaterial.SetFloat("_Speed", 15.0f);
+        }
+
+        void OnDestroy()
+        {
+            Destroy(itemSpinMaterial);
         }
 
         public void ClearRenderedDroppedItems()
@@ -59,15 +69,11 @@ namespace Org.Ethasia.Fundetected.Technical
 
             Sprite sprite = Resources.Load<Sprite>(renderData.RenderImageName);
 
-            Shader shader = Shader.Find("Unlit/VertexSpinSprite");
-            Material material = new Material(shader);
-            material.SetFloat("_Speed", 15.0f);
-
             SpriteRenderer spriteRenderer = droppedItem.AddComponent<SpriteRenderer>();
             spriteRenderer.sprite = sprite;
             spriteRenderer.sortingLayerName = "Sprites";
             spriteRenderer.sortingOrder = 1;
-            spriteRenderer.material = material;
+            spriteRenderer.material = itemSpinMaterial;
 
             droppedItem.transform.position = new Vector3(renderData.PosX, renderData.PosY, 0.0f);
             droppedItem.transform.SetParent(transform);
@@ -199,8 +205,6 @@ namespace Org.Ethasia.Fundetected.Technical
 
             if (null != itemBobMaterial)
             {
-                // The spin material was created for this item only, so free it.
-                Destroy(spriteRenderer.sharedMaterial);
                 spriteRenderer.sharedMaterial = itemBobMaterial;
                 block.SetFloat(bobStartTimeId, Time.timeSinceLevelLoad);
             }
