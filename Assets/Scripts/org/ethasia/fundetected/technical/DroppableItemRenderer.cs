@@ -119,6 +119,8 @@ namespace Org.Ethasia.Fundetected.Technical
                 itemLabel.transform.position = new Vector3(droppedItem.transform.position.x, droppedItem.transform.position.y + 0.5f, 0);
                 itemLabel.transform.SetParent(transform);
 
+                LabelStackLayout.PlaceWithoutOverlap(itemLabel, renderedItemLabelById.Values);
+
                 renderedItemLabelById.Add(renderData.Id, itemLabel);
 
                 RenderItemBeam(renderData, droppedItem);
