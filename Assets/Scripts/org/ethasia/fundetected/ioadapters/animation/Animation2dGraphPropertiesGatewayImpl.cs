@@ -22,7 +22,10 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Animation
 
         public Animation2dGraphNodeProperties LoadAnimation2dGraph(string animationGraphName)
         {
-            string fileName = animationGraphName.Replace(" ", "") + "Animations";
+            string fileNameWithoutSpace = animationGraphName.Replace(" ", "");
+            string fileNameWithoutMasterdataPrefix = fileNameWithoutSpace.Replace("Masterdata/", "");
+
+            string fileName = fileNameWithoutMasterdataPrefix + "Animations";
             Animation2dGraphNodeProperties result = new Animation2dGraphNodeProperties();
 
             XmlElement animationPropertiesRoot = xmlFiles.TryToLoadXmlRoot("/Animations/" + fileName + ".xml");

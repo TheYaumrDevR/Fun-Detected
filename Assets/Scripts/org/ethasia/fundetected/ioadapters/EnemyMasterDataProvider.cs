@@ -23,10 +23,10 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             enemyIdByRenderMasterDataProductionFunction = new Dictionary<string, Func<string, EnemyMasterDataForRendering>>();
 
             enemyIdByProductionFunction["Drowned Zombie"] = CreateDrownedZombieMasterData;
-            enemyIdByProductionFunction["Animated Thornbush"] = CreateAnimatedThornBushMasterData;
+            enemyIdByProductionFunction["Masterdata/NPC/Enemy/Regular/AnimatedThornbush"] = CreateAnimatedThornBushMasterData;
 
             enemyIdByRenderMasterDataProductionFunction["Drowned Zombie"] = CreateDrownedZombieMasterDataForRendering;
-            enemyIdByRenderMasterDataProductionFunction["Animated Thornbush"] = CreateAnimatedThornBushMasterDataForRendering;
+            enemyIdByRenderMasterDataProductionFunction["Masterdata/NPC/Enemy/Regular/AnimatedThornbush"] = CreateAnimatedThornBushMasterDataForRendering;
         }
 
         public EnemyMasterData CreateEnemyMasterDataById(string id)

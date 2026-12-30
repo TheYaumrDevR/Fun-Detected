@@ -104,6 +104,6 @@
         </chunk> 
     </chunks>
     <spawnedMonsters>
-        <monster name="Animated Thornbush" spawnChance="1000"/>
+        <monster name="Masterdata/NPC/Enemy/Regular/AnimatedThornbush" spawnChance="1000"/>
     </spawnedMonsters>    
 </mapDefinition>
