@@ -7,10 +7,12 @@ namespace Org.Ethasia.Fundetected.Technical
     public class InteractableLabelFactory
     {
         private const int DEFAULT_FONT_SIZE = 28;
-        private const int PIXELS_PER_UNIT = 100;
+        private const float HORIZONTAL_PADDING_IN_UNITS = 0.1f;
         private const float BORDER_THICKNESS_IN_UNITS = 0.02f;
 
         private static readonly Color DEFAULT_BACKGROUND_COLOR = new Color(0.0f, 0.0f, 0.0f, 0.7f);
+
+        private static Sprite unitSquareSprite;
 
         public static GameObject CreateInteractableLabel(string labelText, string labelObjectName)
         {
@@ -79,36 +81,38 @@ namespace Org.Ethasia.Fundetected.Technical
             GameObject result = new GameObject(objectName);
 
             SpriteRenderer spriteRenderer = result.AddComponent<SpriteRenderer>();
-
-            Texture2D texture = CreateRectangleTexture(specification, PIXELS_PER_UNIT);
-
-            Rect spriteRect = new Rect(0, 0, texture.width, texture.height);
-            Vector2 pivot = new Vector2(0.5f, 0.5f);
-            spriteRenderer.sprite = Sprite.Create(texture, spriteRect, pivot, PIXELS_PER_UNIT);
-
+            spriteRenderer.sprite = CreateUnitSquareSprite();
+            spriteRenderer.color = specification.Color;
             spriteRenderer.sortingLayerName = "IngameLabels";
             spriteRenderer.sortingOrder = sortingOrder;
+
+            result.transform.localScale = CalculateRectangleScale(specification);
 
             return result;
         }
 
-        private static Texture2D CreateRectangleTexture(RectangleCreationProperties specification, int pixelsPerUnit)
+        private static Sprite CreateUnitSquareSprite()
         {
-            int textureWidth = (int)((specification.TextSize.x + 0.1f + specification.ExtraSizeInUnits * 2) * pixelsPerUnit);
-            int textureHeight = (int)((specification.TextSize.y + specification.ExtraSizeInUnits * 2) * pixelsPerUnit);
-
-            Texture2D result = new Texture2D(textureWidth, textureHeight);
-
-            Color[] pixels = new Color[textureWidth * textureHeight];
-            for (int i = 0; i < pixels.Length; i++)
+            if (null == unitSquareSprite)
             {
-                pixels[i] = specification.Color;
+                Texture2D texture = Texture2D.whiteTexture;
+                Rect spriteRect = new Rect(0, 0, texture.width, texture.height);
+                Vector2 pivot = new Vector2(0.5f, 0.5f);
+
+                float pixelsPerUnit = texture.width;
+
+                unitSquareSprite = Sprite.Create(texture, spriteRect, pivot, pixelsPerUnit);
             }
 
-            result.SetPixels(pixels);
-            result.Apply();
+            return unitSquareSprite;
+        }
 
-            return result;
+        private static Vector3 CalculateRectangleScale(RectangleCreationProperties specification)
+        {
+            float width = specification.TextSize.x + HORIZONTAL_PADDING_IN_UNITS + specification.ExtraSizeInUnits * 2;
+            float height = specification.TextSize.y + specification.ExtraSizeInUnits * 2;
+
+            return new Vector3(width, height, 1f);
         }
 
         private readonly struct LabelStyle
