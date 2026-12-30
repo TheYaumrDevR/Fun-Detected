@@ -47,6 +47,7 @@ namespace Org.Ethasia.Fundetected.Technical
         {
             soundMethodsById = new Dictionary<string, Action<string>>();
             soundMethodsById.Add("PlayRandomSwingSound", PlayRandomSwingSound);
+            soundMethodsById.Add("PlayAnimatedThornbushDeathSound", PlayAnimatedThornbushDeathSound);
         }
 
         void Awake()
@@ -222,6 +223,11 @@ namespace Org.Ethasia.Fundetected.Technical
                     audioSource.PlayOneShot(swingSoundTwo);
                 }
             }
+        }
+
+        private void PlayAnimatedThornbushDeathSound(string audioSourceId)
+        {
+            PlaySoundFromPath("Sounds/NPC/Enemy/Regular/Death/AnimatedThornbush", audioSourceId);
         }
 
         private AudioSource GetAudioSourceById(string audioSourceId)
