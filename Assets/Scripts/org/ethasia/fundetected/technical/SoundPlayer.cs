@@ -15,6 +15,7 @@ namespace Org.Ethasia.Fundetected.Technical
         private Dictionary<string, AudioSource> permanentAudioSourcesById;
         private Dictionary<string, Action<string>> soundMethodsById;
         private Dictionary<string, AudioClip> itemMaterialSoundsByName;
+        private readonly Dictionary<string, AudioClip> loadedClipsByPath = new Dictionary<string, AudioClip>();
 
         public AudioSource globalAudioSource;
         public AudioClip enemyHitSound;
@@ -83,6 +84,23 @@ namespace Org.Ethasia.Fundetected.Technical
         public void ClearAudioSources()
         {
             audioSourcesById?.Clear();
+        }
+
+        public void PlaySoundFromPath(string soundFilePath, string audioSourceId)
+        {
+            AudioSource audioSource = GetAudioSourceById(audioSourceId);
+
+            if (null == audioSource)
+            {
+                return;
+            }
+
+            AudioClip clip = GetOrLoadClip(soundFilePath);
+
+            if (null != clip)
+            {
+                audioSource.PlayOneShot(clip);
+            }
         }
 
         public void PlayEnemyHitSound(string audioSourceId)
@@ -218,6 +236,25 @@ namespace Org.Ethasia.Fundetected.Technical
             }
 
             return null;
+        }
+
+        private AudioClip GetOrLoadClip(string soundFilePath)
+        {
+            if (loadedClipsByPath.TryGetValue(soundFilePath, out AudioClip cachedClip))
+            {
+                return cachedClip;
+            }
+
+            AudioClip result = Resources.Load<AudioClip>(soundFilePath);
+
+            if (null == result)
+            {
+                Debug.LogWarning($"No AudioClip found at Resources path '{soundFilePath}'");
+                return null;
+            }
+
+            loadedClipsByPath.Add(soundFilePath, result);
+            return result;
         }
     }
 }

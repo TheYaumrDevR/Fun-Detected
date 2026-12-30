@@ -5,6 +5,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Technical
         void PlayEnemyHitSound(string individualEnemyId);
         void PlayPortalTransitionSound();
         void CallSoundMethodById(string soundMethodId, string audioSourceId);
+        void PlaySoundFromPath(string soundFilePath, string audioSourceId);
         void PlayHealingWellUseSound(string audioSourceId);
         void PlayUiWindowOpenSound();
         void PlayMouseClickSound();
