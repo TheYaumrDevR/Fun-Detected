@@ -82,7 +82,7 @@ namespace Org.Ethasia.Fundetected.Technical
 
         public void ClearAudioSources()
         {
-            audioSourcesById.Clear();
+            audioSourcesById?.Clear();
         }
 
         public void PlayEnemyHitSound(string audioSourceId)
