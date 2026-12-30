@@ -12,7 +12,10 @@ Shader "Unlit/VertexSpinSprite"
         { 
             "Queue" = "Transparent" 
             "RenderType" = "Transparent"
+            "IgnoreProjector" = "True"
+            "PreviewType" = "Plane"
             "CanUseSpriteAtlas" = "True"
+            "DisableBatching" = "True"
         }
 
 		Cull Off
