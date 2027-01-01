@@ -122,5 +122,10 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Mocks
         {
             return null;
         }
+
+        public override ISceneSwitcher GetSceneSwitcherInstance()
+        {
+            return new SceneSwitcherMock();
+        }
     }
 }

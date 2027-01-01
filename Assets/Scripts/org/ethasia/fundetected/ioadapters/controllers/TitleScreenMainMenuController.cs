@@ -4,11 +4,8 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
 {
     public class TitleScreenMainMenuController
     {
-        private const string CHARACTER_CREATION_SCENE = "CharacterCreation";
-        private const string CHARACTER_LOAD_SCENE = "CharacterLoad";
-
         private ITitleScreenMainMenu titleScreenMainMenu;
-        private ISceneLoader sceneLoader;
+        private SceneSwitcher sceneSwitcher;
         private IApplicationQuitAction applicationQuitAction;
 
         public TitleScreenMainMenuController()
@@ -16,7 +13,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
             TechnicalFactory factory = TechnicalFactory.GetInstance();
 
             titleScreenMainMenu = factory.GetTitleScreenMainMenuInstance();
-            sceneLoader = factory.CreateSceneLoader();
+            sceneSwitcher = new SceneSwitcher();
             applicationQuitAction = factory.CreateApplicationQuitAction();
 
             titleScreenMainMenu.NewCharacterClicked += OnNewCharacterClicked;
@@ -26,12 +23,12 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
 
         private void OnNewCharacterClicked()
         {
-            sceneLoader.LoadScene(CHARACTER_CREATION_SCENE);
+            sceneSwitcher.SwitchToCharacterCreation();
         }
 
         private void OnLoadCharacterClicked()
         {
-            sceneLoader.LoadScene(CHARACTER_LOAD_SCENE);
+            sceneSwitcher.SwitchToCharacterSelection();
         }
 
         private void OnQuitClicked()

@@ -24,7 +24,8 @@ namespace Org.Ethasia.Fundetected.Ioadapters
         public void SetCharacterTransform(Transform transform)
         {
             playerTransform = transform;
-        }
+            cameraTransform.position = new Vector3(transform.position.x, transform.position.y, -1);
+        } 
 
         public void SetSpriteRenderer(SpriteRenderer spriteRenderer)
         {
@@ -78,7 +79,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
 
             playerTransform.position = new Vector3(playerPosX, playerPosY, 0);
             cameraTransform.position = new Vector3(playerPosX, playerPosY, -1);
-        }
+        }       
 
         public static PlayerMovementControllerImpl GetInstance()
         {

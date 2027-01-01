@@ -19,6 +19,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Initialization
 
             playerCharacter.TotalStats.FullHeal();
 
+            IoAdaptersFactoryForInteractors.GetInstance().GetSceneSwitcherInstance().SwitchToGame();
             spawner.SpawnAndPresent(playerCharacter);
         }
     }

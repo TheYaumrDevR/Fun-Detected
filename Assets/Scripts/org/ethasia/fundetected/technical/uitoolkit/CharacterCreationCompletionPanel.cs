@@ -3,6 +3,7 @@ using UnityEngine;
 using UnityEngine.UIElements;
 
 using Org.Ethasia.Fundetected.Interactors.Initialization;
+using Org.Ethasia.Fundetected.Ioadapters;
 using Org.Ethasia.Fundetected.Ioadapters.Technical;
 
 namespace Org.Ethasia.Fundetected.Technical.UIToolkit
@@ -12,7 +13,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
     {
         private const string VALIDATION_LABEL_VISIBLE_CLASS = "character-name-validation-label--visible";
 
-        private ISceneLoader sceneLoader;
+        private SceneSwitcher sceneSwitcher;
 
         private Label validationLabel;
         private TextField nameInput;
@@ -55,7 +56,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
             var visualTree = Resources.Load<VisualTreeAsset>("UIElements/CharacterCreationCompletionPanel");
             visualTree.CloneTree(this);
 
-            sceneLoader = TechnicalFactory.GetInstance().CreateSceneLoader();
+            sceneSwitcher = new SceneSwitcher();
 
             nameInput = this.Q<TextField>("character-name-input");
             okButton = this.Q<Button>("character-creation-completion-ok-button");
@@ -77,7 +78,7 @@ namespace Org.Ethasia.Fundetected.Technical.UIToolkit
 
         public void OnCancelButtonClicked()
         {
-            sceneLoader.LoadScene("MainMenu");
+            sceneSwitcher.SwitchToMainMenu();
         }
 
         public void ShowNameValidation(bool isValid, string messageKey)

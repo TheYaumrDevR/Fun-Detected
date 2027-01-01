@@ -24,20 +24,10 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
 
         public static RecoveryPotion ConvertRecoveryPotionMasterDataToPotion(RecoveryPotionMasterData potionMasterData)
         {
-            RecoveryPotion.Builder potionBuilder = new RecoveryPotion.Builder()
-                .SetRecoveryAmount(potionMasterData.RecoveryAmount);
-
-            ConvertItemFields(potionBuilder, potionMasterData);
-
-            potionBuilder.SetName(potionMasterData.Name);
-            potionBuilder.SetUses(potionMasterData.Uses);
-            potionBuilder.SetItemClass(potionMasterData.ItemClass);
-            potionBuilder.SetMinimumItemLevel(potionMasterData.MinimumItemLevel);
-
-            return potionBuilder.Build();
+            return CreateRecoveryPotionBuilder(potionMasterData).Build();
         }
 
-        public static Weapon.Builder CreateWeaponBuilder(WeaponMasterData weaponMasterData)
+        internal static Weapon.Builder CreateWeaponBuilder(WeaponMasterData weaponMasterData)
         {
             Weapon.Builder result = new Weapon.Builder()
                 .SetMinToMaxPhysicalDamage(weaponMasterData.MinToMaxPhysicalDamage)
@@ -52,7 +42,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             return result;
         }
 
-        public static Armor.Builder CreateArmorBuilder(ArmorMasterData armorMasterData)
+        internal static Armor.Builder CreateArmorBuilder(ArmorMasterData armorMasterData)
         {
             Armor.Builder result = new Armor.Builder()
                 .SetArmorValue(armorMasterData.ArmorValue)
@@ -65,13 +55,28 @@ namespace Org.Ethasia.Fundetected.Interactors.Items
             return result;
         }
 
-        public static Jewelry.Builder CreateJewelryBuilder(JewelryMasterData jewelryMasterData)
+        internal static Jewelry.Builder CreateJewelryBuilder(JewelryMasterData jewelryMasterData)
         {
             Jewelry.Builder result = new Jewelry.Builder();
 
             ConvertEquipmentFields(result, jewelryMasterData);
             ConvertItemFields(result, jewelryMasterData);
             result.SetFirstImplicit(jewelryMasterData.FirstImplicit?.ToRollableEquipmentAffix());
+
+            return result;
+        }
+
+        internal static RecoveryPotion.Builder CreateRecoveryPotionBuilder(RecoveryPotionMasterData potionMasterData)
+        {
+            RecoveryPotion.Builder result = new RecoveryPotion.Builder()
+                .SetRecoveryAmount(potionMasterData.RecoveryAmount);
+
+            ConvertItemFields(result, potionMasterData);
+
+            result.SetName(potionMasterData.Name);
+            result.SetUses(potionMasterData.Uses);
+            result.SetItemClass(potionMasterData.ItemClass);
+            result.SetMinimumItemLevel(potionMasterData.MinimumItemLevel);
 
             return result;
         }

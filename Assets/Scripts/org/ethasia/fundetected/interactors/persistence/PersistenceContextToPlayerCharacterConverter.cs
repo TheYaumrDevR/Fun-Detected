@@ -6,6 +6,7 @@ using Org.Ethasia.Fundetected.Core.Combat;
 using Org.Ethasia.Fundetected.Core.Equipment;
 using Org.Ethasia.Fundetected.Core.Equipment.Affixes;
 using Org.Ethasia.Fundetected.Core.Items;
+using Org.Ethasia.Fundetected.Core.Items.Potions;
 using Org.Ethasia.Fundetected.Core.Map;
 using Org.Ethasia.Fundetected.Interactors.Items;
 
@@ -38,7 +39,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
             FillInventory(result, context.InventoryItems);
 
             result.RecalculateTotalStats();
-            result.TotalStats.RestoreCurrentLifeAndMana(context.CurrentLife, context.CurrentMana);
+            result.TotalStats.RestoreLifeAndManaFromLoadedValues(context.CurrentLife, context.CurrentMana);
 
             return result;
         }
@@ -117,43 +118,30 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
 
         private Item CreateItem(ItemPersistenceContext context)
         {
-            string masterDataId = context.MasterDataId;
-
-            // Saves written before potions had an ID
-            if (string.IsNullOrEmpty(masterDataId) && context.Name == "Tiny Life Potion")
-            {
-                masterDataId = "Masterdata/Item/Potion/TinyLifePotion";
-            }
-
-            Item result;
-
-            switch (itemMasterDataProvider.FindMasterDataByUniqueId(masterDataId))
+            switch (itemMasterDataProvider.FindMasterDataByUniqueId(context.MasterDataId))
             {
                 case WeaponMasterData weaponMasterData:
                     Weapon.Builder weaponBuilder = ItemMasterDataToItemConverter.CreateWeaponBuilder(weaponMasterData);
+                    SetIdentity(weaponBuilder, context);
                     RestoreAffixes(weaponBuilder, weaponMasterData, context.Affixes);
-                    result = weaponBuilder.Build();
-                    break;
+                    return weaponBuilder.Build();
                 case ArmorMasterData armorMasterData:
                     Armor.Builder armorBuilder = ItemMasterDataToItemConverter.CreateArmorBuilder(armorMasterData);
+                    SetIdentity(armorBuilder, context);
                     RestoreAffixes(armorBuilder, armorMasterData, context.Affixes);
-                    result = armorBuilder.Build();
-                    break;
+                    return armorBuilder.Build();
                 case JewelryMasterData jewelryMasterData:
                     Jewelry.Builder jewelryBuilder = ItemMasterDataToItemConverter.CreateJewelryBuilder(jewelryMasterData);
+                    SetIdentity(jewelryBuilder, context);
                     RestoreAffixes(jewelryBuilder, jewelryMasterData, context.Affixes);
-                    result = jewelryBuilder.Build();
-                    break;
+                    return jewelryBuilder.Build();
                 case RecoveryPotionMasterData potionMasterData:
-                    result = ItemMasterDataToItemConverter.ConvertRecoveryPotionMasterDataToPotion(potionMasterData);
-                    break;
+                    RecoveryPotion.Builder potionBuilder = ItemMasterDataToItemConverter.CreateRecoveryPotionBuilder(potionMasterData);
+                    SetIdentity(potionBuilder, context);
+                    return potionBuilder.Build();
                 default:
                     throw new InvalidOperationException("Unknown item master data: " + context.MasterDataId);
             }
-
-            result.RestoreIdentity(context.UniqueId, context.ItemLevel);
-
-            return result;
         }
 
         private void RestoreAffixes<TBuilder>(Equipment.Builder<TBuilder> builder, ItemMasterData masterData, List<AffixPersistenceContext> affixes)
@@ -166,7 +154,7 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
                     RollableEquipmentAffix implicitAffix = masterData.FirstImplicit?.ToRollableEquipmentAffix()
                         ?? throw new InvalidOperationException("Item has no implicit anymore: " + masterData.Name);
 
-                    RestoreValues(implicitAffix, affix.Values);
+                    RestoreAffixValues(implicitAffix, affix.Values);
                     builder.SetFirstImplicit(implicitAffix);
                 }
                 else
@@ -178,14 +166,21 @@ namespace Org.Ethasia.Fundetected.Interactors.Persistence
 
                     // The master data instance is shared, so it must not be modified
                     RollableEquipmentAffix rollableAffix = entry.RollableAffix.Clone();
-                    RestoreValues(rollableAffix, affix.Values);
+                    RestoreAffixValues(rollableAffix, affix.Values);
                     builder.AddAffix(rollableAffix);
                 }
             }
         }
 
+        private static void SetIdentity<TBuilder>(Item.Builder<TBuilder> builder, ItemPersistenceContext context)
+            where TBuilder : Item.Builder<TBuilder>
+        {
+            builder.SetUniqueId(context.UniqueId);
+            builder.SetItemLevel(context.ItemLevel);
+        }
+
         // Rerolling within a range where min equals max yields exactly the saved value
-        private void RestoreValues(RollableEquipmentAffix affix, List<int> values)
+        private void RestoreAffixValues(RollableEquipmentAffix affix, List<int> values)
         {
             if (values.Count == 1)
             {

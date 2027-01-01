@@ -14,15 +14,13 @@ namespace Org.Ethasia.Fundetected.Interactors.Initialization
         public void SpawnAndPresent(PlayerCharacter playerCharacter)
         {
             new AreaSwitchingInteractor().SpawnPlayerIntoNewMap(START_MAP, playerCharacter);
+            Present(playerCharacter);
+        }
 
-            Position playerPosition = new Position(Area.ActiveArea.GetPlayerPositionX(), Area.ActiveArea.GetPlayerPositionY());
-
-            AnimationPresentationContext animationContext = new AnimationPresentationContext
-            {
-                AnimationSpeedMultiplierStatProvider = binding => GetPlayerStatValueForAnimationSpeedBinding(playerCharacter, binding)
-            };
-
-            IoAdaptersFactoryForInteractors.GetInstance().GetPlayerCharacterPresenterInstance().PresentPlayer(playerCharacter.Name, playerPosition, animationContext);
+        public void SpawnAtPortalAndPresent(PlayerCharacter playerCharacter, string mapId, string portalId)
+        {
+            new AreaSwitchingInteractor().PortalPlayerIntoNewMap(mapId, portalId, playerCharacter);
+            Present(playerCharacter);
         }
 
         public MeleeHitArcProperties CreateMeleeHitArcProperties()
@@ -54,6 +52,18 @@ namespace Org.Ethasia.Fundetected.Interactors.Initialization
                 .SetDistanceToTopEdge(masterData.DistanceToTopEdge)
                 .SetDistanceToBottomEdge(masterData.DistanceToBottomEdge)
                 .Build();
+        }
+
+        private void Present(PlayerCharacter playerCharacter)
+        {
+            Position playerPosition = new Position(Area.ActiveArea.GetPlayerPositionX(), Area.ActiveArea.GetPlayerPositionY());
+
+            AnimationPresentationContext animationContext = new AnimationPresentationContext
+            {
+                AnimationSpeedMultiplierStatProvider = binding => GetPlayerStatValueForAnimationSpeedBinding(playerCharacter, binding)
+            };
+
+            IoAdaptersFactoryForInteractors.GetInstance().GetPlayerCharacterPresenterInstance().PresentPlayer(playerCharacter.Name, playerPosition, animationContext);
         }
 
         private float GetPlayerStatValueForAnimationSpeedBinding(PlayerCharacter playerCharacter, AnimationSpeedStatBindings binding)

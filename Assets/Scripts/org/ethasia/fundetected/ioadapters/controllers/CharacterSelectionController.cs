@@ -9,15 +9,12 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
 {
     public class CharacterSelectionController
     {
-        private const string TITLE_SCENE = "MainMenu";
-        private const string GAME_SCENE = "MainGame";
-
-        private ISceneLoader sceneLoader;
+        private SceneSwitcher sceneSwitcher;
         private Dictionary<string, PlayerCharacterPersistenceContext> saveGamesById = new Dictionary<string, PlayerCharacterPersistenceContext>();
 
         public CharacterSelectionController(ICharacterSelectionPanel characterSelectionPanel)
         {
-            sceneLoader = TechnicalFactory.GetInstance().CreateSceneLoader();
+            sceneSwitcher = new SceneSwitcher();
 
             characterSelectionPanel.LoadClicked += OnLoadClicked;
             characterSelectionPanel.CancelClicked += OnCancelClicked;
@@ -32,16 +29,12 @@ namespace Org.Ethasia.Fundetected.Ioadapters.Controllers
                 return;
             }
 
-            LoadGameInteractor loadGameInteractor = new LoadGameInteractor();
-            PlayerCharacter playerCharacter = loadGameInteractor.RestorePlayerCharacter(saveGamesById[selectedCharacter.Value.Id]);
-
-            sceneLoader.LoadScene(GAME_SCENE);
-            loadGameInteractor.StartGame(playerCharacter);
+            new LoadGameInteractor().LoadCharacterAndStartGame(saveGamesById[selectedCharacter.Value.Id]);
         }
 
         private void OnCancelClicked()
         {
-            sceneLoader.LoadScene(TITLE_SCENE);
+            sceneSwitcher.SwitchToMainMenu();
         }
 
         private List<CharacterListEntry> LoadCharacterListEntries()

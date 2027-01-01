@@ -35,6 +35,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
         private ICharacterCreationStatsPresenter characterCreationStatsPresenter;
         private ICharacterNameValidationPresenter characterNameValidationPresenter;
         private IItemMasterDataProvider itemMasterDataProvider;
+        private ISceneSwitcher sceneSwitcher;
 
         public override ICharacterClassMasterDataProvider GetCharacterClassMasterDataProviderInstance()
         {
@@ -264,6 +265,16 @@ namespace Org.Ethasia.Fundetected.Ioadapters
             }
 
             return itemMasterDataProvider;
+        }
+
+        public override ISceneSwitcher GetSceneSwitcherInstance()
+        {
+            if (null == sceneSwitcher)
+            {
+                sceneSwitcher = new SceneSwitcher();
+            }
+
+            return sceneSwitcher;
         }
     }
 }

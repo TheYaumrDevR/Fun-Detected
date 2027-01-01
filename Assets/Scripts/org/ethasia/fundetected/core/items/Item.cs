@@ -57,12 +57,6 @@ namespace Org.Ethasia.Fundetected.Core.Items
             return ItemClass.CreateInventoryShape(this);
         }
 
-        public void RestoreIdentity(string uniqueId, int itemLevel)
-        {
-            UniqueId = uniqueId;
-            ItemLevel = itemLevel;
-        }
-
         public Item CloneWithItemLevel(int itemLevel)
         {
             Item result = Clone();
@@ -102,6 +96,7 @@ namespace Org.Ethasia.Fundetected.Core.Items
         public abstract class Builder<TBuilder> where TBuilder : Builder<TBuilder>
         {
             private string masterDataId;
+            private string uniqueId;
             private string name;
             private ItemClass itemClass;
             private int minimumItemLevel;
@@ -119,6 +114,12 @@ namespace Org.Ethasia.Fundetected.Core.Items
                 this.masterDataId = value;
                 return Self;
             }
+
+            public TBuilder SetUniqueId(string value)
+            {
+                this.uniqueId = value;
+                return Self;
+            }            
 
             public TBuilder SetName(string value)
             {
@@ -185,6 +186,7 @@ namespace Org.Ethasia.Fundetected.Core.Items
                     .Build();
 
                 statlessItem.MasterDataId = masterDataId;
+                statlessItem.UniqueId = uniqueId;
                 statlessItem.Name = name;
                 statlessItem.ItemClass = itemClass;
                 statlessItem.MinimumItemLevel = minimumItemLevel;

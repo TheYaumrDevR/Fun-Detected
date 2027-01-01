@@ -44,5 +44,6 @@ namespace Org.Ethasia.Fundetected.Interactors
         public abstract ICharacterCreationStatsPresenter GetCharacterCreationStatsPresenterInstance();
         public abstract ICharacterNameValidationPresenter GetCharacterNameValidationPresenterInstance();
         public abstract IItemMasterDataProvider GetItemMasterDataProviderInstance();    
+        public abstract ISceneSwitcher GetSceneSwitcherInstance();
     }
 }

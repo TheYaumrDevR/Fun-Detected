@@ -5,7 +5,7 @@ namespace Org.Ethasia.Fundetected.Ioadapters
 {
     public class PotionMasterDataProvider
     {
-        private const string ID_TINY_LIFE_POTION = "Masterdata/Item/Potion/TinyLifePotion";
+        private const string ID_TINY_LIFE_POTION = "Masterdata/Item/Potion/RecoveryPotion/TinyLifePotion";
 
         public RecoveryPotionMasterData GetMasterDataByUniqueId(string uniqueId)
         {

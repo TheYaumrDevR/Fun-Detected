@@ -1,3 +1,5 @@
+using Org.Ethasia.Fundetected.Core.Maths;
+
 namespace Org.Ethasia.Fundetected.Core.Map
 {
     public class PlayerCharacterTotalStats
@@ -141,11 +143,10 @@ namespace Org.Ethasia.Fundetected.Core.Map
             CurrentMana = MaximumMana;
         }
 
-        public void RestoreCurrentLifeAndMana(int life, int mana)
+        public void RestoreLifeAndManaFromLoadedValues(int life, int mana)
         {
-            // A character saved while dead is revived with full life
-            CurrentLife = life > 0 ? System.Math.Min(life, MaximumLife) : MaximumLife;
-            CurrentMana = System.Math.Max(0, System.Math.Min(mana, MaximumMana));
+            CurrentLife = FastMath.Max(0, FastMath.Min(life, MaximumLife));
+            CurrentMana = FastMath.Max(0, FastMath.Min(mana, MaximumMana));
         }
 
         public void ReduceCurrentLifeBy(int damage)
